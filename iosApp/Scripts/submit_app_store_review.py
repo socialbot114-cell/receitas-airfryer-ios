@@ -40,13 +40,16 @@ RELEASE_NOTES = {
         "• Despensa: marque o que tem em casa e veja o que dá para fazer.\n"
         "• Novo modo cozinhar em tela cheia, com timer circular, botão +1 minuto e tela sempre acesa.\n"
         "• Continue de onde parou direto pela tela inicial.\n"
-        "• Busca melhor, novos filtros, lista de ingredientes marcável e compartilhamento de receitas."
+        "• Busca melhor, novos filtros, lista de ingredientes marcável e compartilhamento de receitas.\n"
+        "• Receitas revisadas: tempos e instruções de preparo corrigidos.\n"
+        "• Telas adaptadas para quem usa letra grande."
     ),
     "en-US": (
         "Receitas Airfryer 2.0: a completely refreshed, more elegant design with dark mode. "
         "New onboarding, a pantry that suggests recipes from what you have, a full-screen cooking "
         "mode with a circular timer and +1 minute, resume where you left off, better search and "
-        "filters, an ingredient checklist and recipe sharing."
+        "filters, an ingredient checklist and recipe sharing. Recipe times and instructions were "
+        "reviewed, and screens now adapt to large text sizes."
     ),
 }
 
