@@ -2,14 +2,25 @@ name: Airfryer iOS Screenshots
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: macOS runner image (use macos-15 when macos-26 has no capacity)
+        required: true
+        type: choice
+        options:
+          - macos-26
+          - macos-15
+        default: macos-26
 
 permissions:
   contents: read
 
 jobs:
   screenshots:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 45
     strategy:
+      fail-fast: false
       matrix:
         device:
           - name: iPhone 17
@@ -18,6 +29,12 @@ jobs:
             slug: ipad
     steps:
       - uses: actions/checkout@v4
+      - name: Select newest Xcode 26
+        run: |
+          set -euo pipefail
+          xcode=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Generate project
@@ -30,7 +47,7 @@ jobs:
           xcodebuild test \
             -project ReceitasAirfryer.xcodeproj \
             -scheme ReceitasAirfryer \
-            -destination 'platform=iOS Simulator,name=${{ matrix.device.name }},OS=26.5' \
+            -destination 'platform=iOS Simulator,name=${{ matrix.device.name }}' \
             -resultBundlePath "$RUNNER_TEMP/airfryer-${{ matrix.device.slug }}.xcresult" \
             CODE_SIGNING_ALLOWED=NO
           mkdir -p "$RUNNER_TEMP/airfryer-screenshots"
@@ -38,6 +55,7 @@ jobs:
             --path "$RUNNER_TEMP/airfryer-${{ matrix.device.slug }}.xcresult" \
             --output-path "$RUNNER_TEMP/airfryer-screenshots-${{ matrix.device.slug }}"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: airfryer-ios-screenshots-${{ matrix.device.slug }}
           path: ${{ runner.temp }}/airfryer-screenshots-${{ matrix.device.slug }}
