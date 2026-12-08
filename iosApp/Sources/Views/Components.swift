@@ -253,7 +253,9 @@ struct RecipeCard: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ink)
                     .multilineTextAlignment(.leading)
-                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? 4 : 2, reservesSpace: true)
+                    // Two-column cards reserve both lines to stay aligned; large text
+                    // uses one column, where that would only leave a gap.
+                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? 4 : 2, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
                 RecipeMeta(recipe: recipe)
             }
             .padding(10)

@@ -15,7 +15,11 @@ enum CookingTimerNotifier {
         return String(identifier.dropFirst(identifierPrefix.count))
     }
 
-    private static var isUITesting: Bool { ProcessInfo.processInfo.arguments.contains("-ui-testing") }
+    /// UI tests skip the system dialog, except the one that checks the alert itself.
+    private static var isUITesting: Bool {
+        let arguments = ProcessInfo.processInfo.arguments
+        return arguments.contains("-ui-testing") && !arguments.contains("-allow-notifications")
+    }
 
     /// Asks for permission (iOS only shows the dialog the first time) and reports
     /// on the main queue whether alerts are allowed.

@@ -5,11 +5,12 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         continueAfterFailure = false
     }
 
-    private func launch(skippingOnboarding: Bool, largeText: Bool = false) -> XCUIApplication {
+    private func launch(skippingOnboarding: Bool, largeText: Bool = false, notifications: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = ["-ui-testing", "-reset-data", "-AppleLanguages", "(pt-BR)", "-AppleLocale", "pt_BR"]
         // A launch argument overrides the stored flag for this run only.
         if skippingOnboarding { app.launchArguments += ["-hasCompletedOnboarding", "YES"] }
+        if notifications { app.launchArguments.append("-allow-notifications") }
         if largeText {
             app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]
         }
@@ -119,7 +120,7 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
 
     /// Leaves the app with a running timer and waits for the real notification.
     func testTimerNotificationArrivesInBackground() {
-        let app = launch(skippingOnboarding: true)
+        let app = launch(skippingOnboarding: true, notifications: true)
         openRecipe("batata crocante", label: "Batata crocante,", in: app)
         app.buttons["Começar a cozinhar"].tap()
         app.buttons["Próximo"].tap()
@@ -130,7 +131,7 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
 
         let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
         let allow = springboard.buttons.matching(NSPredicate(format: "label IN %@", ["Allow", "Permitir"])).firstMatch
-        if allow.waitForExistence(timeout: 8) { allow.tap() }
+        if allow.waitForExistence(timeout: 15) { allow.tap() }
         XCTAssertTrue(app.buttons["Pausar"].waitForExistence(timeout: 5))
         XCUIDevice.shared.press(.home)
 

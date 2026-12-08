@@ -18,6 +18,10 @@ struct HomeView: View {
                 case .loaded: content
                 }
             }
+            // There is no navigation bar here, so keep scrolled text from running under the clock.
+            .safeAreaInset(edge: .top, spacing: 0) {
+                Color.clear.frame(height: 0).background(ReceitasTheme.background)
+            }
             .background(ReceitasTheme.background.ignoresSafeArea())
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Recipe.self) { RecipeDetailView(recipe: $0) }
