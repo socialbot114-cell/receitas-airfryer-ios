@@ -78,15 +78,15 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         let searchField = app.textFields["Buscar receita ou ingrediente"]
         XCTAssertTrue(searchField.waitForExistence(timeout: 5))
         searchField.tap()
-        searchField.typeText("batata-doce\n")
+        searchField.typeText("batata crocante\n")
 
-        let recipe = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] %@", "Batata-doce em palitos")).firstMatch
+        let recipe = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] %@", "Batata crocante,")).firstMatch
         XCTAssertTrue(recipe.waitForExistence(timeout: 5))
         for _ in 0..<5 where !recipe.isHittable { app.swipeUp() }
         XCTAssertTrue(recipe.isHittable)
         capture(app, named: "11-busca")
         recipe.tap()
-        XCTAssertTrue(app.staticTexts["Batata-doce em palitos"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Batata crocante"].waitForExistence(timeout: 5))
         capture(app, named: "07-receita")
 
         let startCooking = app.buttons["Começar a cozinhar"]

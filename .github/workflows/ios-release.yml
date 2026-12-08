@@ -4,11 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: Upload a new build, inspect App Store Connect, or submit a processed build for App Review
+        description: Upload a build, prepare the draft version (texts and screenshots), inspect, or submit for App Review
         required: true
         type: choice
         options:
           - upload
+          - prepare
           - inspect
           - submit
         default: upload
@@ -158,6 +159,28 @@ jobs:
           printf '%s' "$APPLE_API_KEY_P8" > "$HOME/private_keys/AuthKey_${APPLE_API_KEY_ID}.p8"
           ipa=("$RUNNER_TEMP"/export/*.ipa)
           xcrun altool --upload-app --type ios --file "${ipa[0]}" --apiKey "$APPLE_API_KEY_ID" --apiIssuer "$APPLE_API_ISSUER_ID"
+
+  app-store-draft:
+    if: ${{ inputs.action == 'prepare' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install App Store Connect JWT dependency
+        run: python -m pip install --disable-pip-version-check 'PyJWT[crypto]'
+
+      - name: Update draft texts and screenshots
+        run: python iosApp/Scripts/prepare_app_store_version.py
+        env:
+          ASC_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
+          ASC_P8: ${{ secrets.APPLE_API_KEY_P8 }}
+          APP_STORE_VERSION: ${{ inputs.app_version }}
 
   app-store-submission:
     if: ${{ inputs.action == 'inspect' || inputs.action == 'submit' }}

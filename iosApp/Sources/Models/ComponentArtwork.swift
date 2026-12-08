@@ -94,7 +94,7 @@ enum ComponentArtwork {
         (["pizza", "pizzas", "bruschetta"], "component_dish_torrada_caprese"),
         (["bolinho", "bolinhos", "almondega", "almondegas", "croquete", "croquetes"], "component_dish_bolinhos"),
         (["bolo"], "component_dish_bolo"),
-        (["batata frita", "batatas fritas", "palitos"], "component_dish_fritas"),
+        (["batata frita", "batatas fritas", "batata palito"], "component_dish_fritas"),
         (["batata", "batatas"], "component_dish_batata_crocante"),
         (["frango", "galeto"], "component_dish_frango_assado"),
         (["tilapia", "salmao", "peixe", "merluza", "bacalhau", "pescada"], "component_dish_tilapia"),
