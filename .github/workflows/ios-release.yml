@@ -16,7 +16,7 @@ on:
         description: App Store version to inspect or submit
         required: true
         type: string
-        default: "1.2.0"
+        default: "2.0.0"
       build_number:
         description: Already uploaded App Store build number
         required: true
@@ -97,7 +97,7 @@ jobs:
             PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
             DEVELOPMENT_TEAM="$TEAM_ID" \
             CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
-            MARKETING_VERSION=1.2.0
+            MARKETING_VERSION=2.0.0
 
       - name: Export IPA
         run: |

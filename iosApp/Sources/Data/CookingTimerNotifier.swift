@@ -10,11 +10,27 @@ enum CookingTimerNotifier {
         identifierPrefix + recipeID
     }
 
+    static func recipeID(from identifier: String) -> String? {
+        guard identifier.hasPrefix(identifierPrefix) else { return nil }
+        return String(identifier.dropFirst(identifierPrefix.count))
+    }
+
     private static var isUITesting: Bool { ProcessInfo.processInfo.arguments.contains("-ui-testing") }
 
-    static func requestAuthorization() {
-        guard !isUITesting else { return }
-        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
+    /// Asks for permission (iOS only shows the dialog the first time) and reports
+    /// on the main queue whether alerts are allowed.
+    static func requestAuthorization(completion: @escaping (Bool) -> Void = { _ in }) {
+        guard !isUITesting else { completion(false); return }
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { granted, _ in
+            DispatchQueue.main.async { completion(granted) }
+        }
+    }
+
+    static func authorizationStatus(completion: @escaping (UNAuthorizationStatus) -> Void) {
+        UNUserNotificationCenter.current().getNotificationSettings { settings in
+            let status = settings.authorizationStatus
+            DispatchQueue.main.async { completion(status) }
+        }
     }
 
     static func content(recipeName: String, stepNumber: Int) -> UNMutableNotificationContent {
@@ -38,5 +54,31 @@ enum CookingTimerNotifier {
         let requestID = identifier(for: recipeID)
         center.removePendingNotificationRequests(withIdentifiers: [requestID])
         center.removeDeliveredNotifications(withIdentifiers: [requestID])
+    }
+}
+
+/// Shows timer alerts while the app is open and reports which recipe the user
+/// tapped, so the app can return straight to cooking mode.
+final class CookingNotificationDelegate: NSObject, ObservableObject, UNUserNotificationCenterDelegate {
+    @Published var openedRecipeID: String?
+
+    func userNotificationCenter(
+        _ center: UNUserNotificationCenter,
+        willPresent notification: UNNotification,
+        withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void
+    ) {
+        completionHandler([.banner, .sound])
+    }
+
+    func userNotificationCenter(
+        _ center: UNUserNotificationCenter,
+        didReceive response: UNNotificationResponse,
+        withCompletionHandler completionHandler: @escaping () -> Void
+    ) {
+        let recipeID = CookingTimerNotifier.recipeID(from: response.notification.request.identifier)
+        DispatchQueue.main.async { [weak self] in
+            self?.openedRecipeID = recipeID
+            completionHandler()
+        }
     }
 }

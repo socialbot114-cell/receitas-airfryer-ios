@@ -22,7 +22,7 @@ extension String {
 }
 
 struct CookingTimer: Codable, Equatable {
-    let duration: Int
+    private(set) var duration: Int
     private(set) var remainingSeconds: Int
     private(set) var endDate: Date?
 
@@ -51,6 +51,21 @@ struct CookingTimer: Codable, Equatable {
     mutating func reset(startingAt date: Date? = nil) {
         remainingSeconds = duration
         endDate = date.map { $0.addingTimeInterval(TimeInterval(duration)) }
+    }
+
+    /// Adds cooking time. A finished timer starts again with the extra time.
+    mutating func add(seconds: Int, at date: Date) {
+        guard seconds > 0 else { return }
+        let wasRunning = isRunning
+        let wasFinished = remaining(at: date) == 0
+        remainingSeconds = remaining(at: date) + seconds
+        duration = max(duration + seconds, remainingSeconds)
+        endDate = wasRunning || wasFinished ? date.addingTimeInterval(TimeInterval(remainingSeconds)) : nil
+    }
+
+    /// Fraction of the time still to run, from 1 (full) to 0 (done).
+    var remainingFraction: Double {
+        duration > 0 ? min(1, Double(remainingSeconds) / Double(duration)) : 0
     }
 
     @discardableResult

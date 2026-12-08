@@ -1,5 +1,4 @@
-import SwiftUI
-import UIKit
+import Foundation
 
 struct IngredientArtwork: Identifiable, Hashable {
     let id: String
@@ -16,17 +15,6 @@ struct KitchenToolArtwork: Identifiable, Hashable {
 }
 
 enum ComponentArtwork {
-    static let featuredDish = "component_dish_pastel"
-    static let brandPlaque = "component_ui_brand_plaque"
-    static let woodenHeart = "component_ui_heart_wood"
-    static let quickBadge = "component_ui_badge_rapidinho"
-    static let star = "component_ui_star"
-    static let heart = "component_ui_heart_red"
-    static let favoriteMedal = "component_ui_medal_mais_amada"
-    static let crispyBadge = "component_ui_badge_crocante"
-    static let ornateFrame = "component_ui_ornate_frame"
-    static let ribbon = "component_ui_ribbon"
-    static let rosemary = "component_ui_rosemary"
     static let recipeDishes: [String: String] = [
         "pao-queijo": "component_dish_pao_queijo",
         "batata-crocante": "component_dish_batata_crocante",
@@ -85,8 +73,7 @@ enum ComponentArtwork {
             "component_dish_frango_assado", "component_dish_pastel", "component_dish_bolinhos",
             "component_dish_legumes", "component_dish_torrada_caprese", "component_dish_tilapia", "component_dish_bolo",
         ]
-        let interface = [brandPlaque, woodenHeart, quickBadge, star, heart, favoriteMedal, crispyBadge, ornateFrame, ribbon, rosemary]
-        return dishes + ingredients.map(\.assetName) + kitchenTools.map(\.assetName) + interface
+        return dishes + ingredients.map(\.assetName) + kitchenTools.map(\.assetName)
     }
 
     static func ingredientMatches(_ ingredients: [String]) -> [IngredientArtwork] {
@@ -99,8 +86,28 @@ enum ComponentArtwork {
         return ingredients.first { normalized.contains($0.searchTerm.normalized) }
     }
 
+    /// Dish artwork that clearly matches a word in the recipe name, used before
+    /// the broader category fallback. Order matters: the first match wins.
+    private static let nameArtwork: [(words: [String], asset: String)] = [
+        (["pao de queijo"], "component_dish_pao_queijo"),
+        (["coxinha"], "component_dish_coxinha_asa"),
+        (["pastel", "empanada", "esfiha"], "component_dish_pastel"),
+        (["pizza", "bruschetta", "torrada"], "component_dish_torrada_caprese"),
+        (["bolinho", "almondega", "quibe", "croquete"], "component_dish_bolinhos"),
+        (["bolo", "brownie", "muffin", "cupcake"], "component_dish_bolo"),
+        (["batata"], "component_dish_batata_crocante"),
+        (["frango", "galeto"], "component_dish_frango_assado"),
+        (["tilapia", "salmao", "peixe", "merluza", "bacalhau", "pescada"], "component_dish_tilapia"),
+        (["legumes", "abobrinha", "berinjela", "brocolis", "couve"], "component_dish_legumes"),
+    ]
+
     static func recipeImageName(for recipe: Recipe) -> String {
-        recipeDishes[recipe.id] ?? categoryArtwork[recipe.category] ?? recipe.imageName ?? ""
+        if let dish = recipeDishes[recipe.id] { return dish }
+        let words = " " + recipe.name.normalized.replacingOccurrences(of: "-", with: " ")
+        if let match = nameArtwork.first(where: { entry in entry.words.contains { words.contains(" " + $0) } }) {
+            return match.asset
+        }
+        return categoryArtwork[recipe.category] ?? recipe.imageName ?? ""
     }
 
     /// True when the recipe has its own dish image instead of the category fallback.
@@ -108,13 +115,6 @@ enum ComponentArtwork {
     /// so only `recipeDishes` counts.
     static func hasSpecificArtwork(_ recipe: Recipe) -> Bool {
         recipeDishes[recipe.id] != nil
-    }
-
-    static func badgeNames(for recipe: Recipe) -> [String] {
-        var badges: [String] = []
-        if recipe.minutes <= 15 { badges.append(quickBadge) }
-        if recipe.name.normalized.contains("crocante") { badges.append(crispyBadge) }
-        return badges
     }
 
     static func tool(for instruction: String) -> KitchenToolArtwork {
@@ -127,26 +127,5 @@ enum ComponentArtwork {
         if text.contains("sirva") || text.contains("prato") { return kitchenTools[7] }
         if text.contains("misture") || text.contains("combine") { return kitchenTools[0] }
         return kitchenTools[4]
-    }
-}
-
-struct ComponentArtworkView: View {
-    let name: String
-    var contentMode: ContentMode = .fit
-
-    var body: some View {
-        Group {
-            if let image = RecipeBundleImage.load(name: name) {
-                Image(uiImage: image)
-                    .resizable()
-                    .aspectRatio(contentMode: contentMode)
-            } else {
-                Image(systemName: "fork.knife")
-                    .resizable()
-                    .scaledToFit()
-                    .foregroundStyle(ReceitasTheme.ember)
-            }
-        }
-        .accessibilityHidden(true)
     }
 }

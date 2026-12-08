@@ -35,17 +35,18 @@ VERSION_LOCALIZATION_FIELDS = (
 )
 RELEASE_NOTES = {
     "pt-BR": (
-        "Timer com notificação mesmo com o app fechado ou a tela bloqueada. "
-        "Guia rápido com tempos e temperaturas para 15 alimentos. "
-        "Sugestões de receitas diferentes a cada dia. "
-        "Agora as receitas mostram calorias estimadas, dificuldade, pré-aquecimento, "
-        "se precisa virar e o tempo de cada passo."
+        "Receitas Airfryer 2.0: visual totalmente novo e mais elegante, com modo escuro.\n\n"
+        "• Nova introdução para deixar o app do seu jeito.\n"
+        "• Despensa: marque o que tem em casa e veja o que dá para fazer.\n"
+        "• Novo modo cozinhar em tela cheia, com timer circular, botão +1 minuto e tela sempre acesa.\n"
+        "• Continue de onde parou direto pela tela inicial.\n"
+        "• Busca melhor, novos filtros, lista de ingredientes marcável e compartilhamento de receitas."
     ),
     "en-US": (
-        "Timer notifications now work with the app closed or the screen locked. "
-        "Added a quick guide with times and temperatures for 15 foods, daily recipe "
-        "suggestions, and more recipe details including estimated calories, difficulty, "
-        "preheating, turning, and step timing."
+        "Receitas Airfryer 2.0: a completely refreshed, more elegant design with dark mode. "
+        "New onboarding, a pantry that suggests recipes from what you have, a full-screen cooking "
+        "mode with a circular timer and +1 minute, resume where you left off, better search and "
+        "filters, an ingredient checklist and recipe sharing."
     ),
 }
 
@@ -460,8 +461,8 @@ def submit_review(token: str, app_version: dict, build: dict, submissions: list[
 
 def main() -> None:
     mode = os.environ.get("SUBMISSION_MODE", "inspect")
-    version_string = os.environ.get("APP_STORE_VERSION", "1.2.0")
-    build_number = os.environ.get("APP_STORE_BUILD_NUMBER", "8")
+    version_string = os.environ.get("APP_STORE_VERSION", "2.0.0")
+    build_number = os.environ.get("APP_STORE_BUILD_NUMBER", "9")
     if mode not in {"inspect", "submit"}:
         raise RuntimeError("SUBMISSION_MODE must be 'inspect' or 'submit'.")
 

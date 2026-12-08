@@ -195,4 +195,85 @@ final class RecipeFoundationTests: XCTestCase {
             CookingTimerNotifier.identifier(for: "banana-canela")
         )
     }
+
+    func testAddingTimeExtendsRunningAndPausedTimers() {
+        let start = Date(timeIntervalSince1970: 1_000)
+        var timer = CookingTimer(duration: 120)
+        timer.add(seconds: 60, at: start)
+        XCTAssertEqual(timer.remainingSeconds, 180)
+        XCTAssertFalse(timer.isRunning)
+
+        timer.start(at: start)
+        timer.add(seconds: 60, at: start.addingTimeInterval(30))
+        XCTAssertEqual(timer.remaining(at: start.addingTimeInterval(30)), 210)
+        XCTAssertTrue(timer.isRunning)
+    }
+
+    func testAddingTimeRestartsAFinishedTimer() {
+        let start = Date(timeIntervalSince1970: 1_000)
+        var timer = CookingTimer(duration: 60)
+        timer.start(at: start)
+        timer.refresh(at: start.addingTimeInterval(90))
+
+        timer.add(seconds: 60, at: start.addingTimeInterval(90))
+        XCTAssertTrue(timer.isRunning)
+        XCTAssertEqual(timer.remaining(at: start.addingTimeInterval(90)), 60)
+    }
+
+    func testPantryMatchesPutRecipesWithFewestMissingIngredientsFirst() throws {
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        XCTAssertTrue(repository.pantryMatches([]).isEmpty)
+
+        let potato = try XCTUnwrap(repository.recipe(id: "batata-crocante"))
+        let matches = repository.pantryMatches(Set(potato.pantryKeys))
+        XCTAssertTrue(try XCTUnwrap(matches.first).isComplete)
+        XCTAssertTrue(matches.contains { $0.recipe.id == potato.id && $0.isComplete })
+        XCTAssertEqual(matches.map(\.missingKeys.count), matches.map(\.missingKeys.count).sorted())
+    }
+
+    func testPickerIngredientsExistInTheCatalog() {
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        let known = Set(repository.payload.recipes.flatMap(\.pantryKeys))
+        let offered = PantryCatalog.groups.flatMap(\.keys) + PantryCatalog.starterKeys
+        XCTAssertEqual(offered.filter { !known.contains($0) }, [])
+    }
+
+    func testSearchMatchesEveryWordAndRanksNameMatchesFirst() throws {
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        let results = repository.search("limao frango")
+        XCTAssertFalse(results.isEmpty)
+        XCTAssertTrue(try XCTUnwrap(repository.search("batata").first).name.normalized.contains("batata"))
+
+        let easy = repository.search("", under30Only: true, easyOnly: true)
+        XCTAssertFalse(easy.isEmpty)
+        XCTAssertTrue(easy.allSatisfy { $0.minutes <= 30 && $0.difficulty == "Fácil" })
+    }
+
+    func testNotificationIdentifierMapsBackToTheRecipe() {
+        let identifier = CookingTimerNotifier.identifier(for: "quibe")
+        XCTAssertEqual(CookingTimerNotifier.recipeID(from: identifier), "quibe")
+        XCTAssertNil(CookingTimerNotifier.recipeID(from: "other"))
+    }
+
+    @MainActor
+    func testActiveCookingAndPreferencesPersist() throws {
+        let suiteName = "PreferencesTests.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        let store = RecipeStore(defaults: defaults, repository: repository)
+        store.togglePantry("ovo")
+        store.togglePreferredCategory("Doces")
+        store.markViewed("quibe")
+        store.markViewed("batata-crocante")
+        store.markViewed("quibe")
+        store.saveCookingSession(CookingSession(recipeID: "quibe", stepIndex: 0, timer: CookingTimer(duration: 60)))
+
+        let restored = RecipeStore(defaults: defaults, repository: repository)
+        XCTAssertEqual(restored.pantry, ["ovo"])
+        XCTAssertEqual(restored.preferredCategories, ["Doces"])
+        XCTAssertEqual(restored.recentRecipeIDs, ["quibe", "batata-crocante"])
+        XCTAssertEqual(restored.activeCooking?.recipe.id, "quibe")
+    }
 }

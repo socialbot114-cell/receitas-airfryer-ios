@@ -5,8 +5,11 @@ Native SwiftUI foundation for App Store ID `6813681707`.
 - Bundle identifier: `br.com.receitasairfyer`
 - Offline JSON catalog generated from Android `RecipeCatalog.kt`
 - 300 recipes, 15 guide entries, favorites in `UserDefaults`
-- Home with daily rotating suggestions, Discover, Favorites, Profile, cooking guide, recipe detail
-- Cooking sessions and step timers that restore after app relaunch and alert with local notifications
+- First-run onboarding (tastes, pantry, timer alerts), replayable from Settings
+- Tabs: Home, Discover, Pantry (cook with what you have), Guide, Favorites; Settings as a sheet
+- Full-screen cooking mode; sessions and step timers survive closing the screen or
+  relaunching the app and alert with local notifications
+- Light and dark mode
 - Native iPhone and iPad layouts with Dynamic Type and VoiceOver support
 - No network permission, account, analytics, or embedded credentials
 
@@ -32,7 +35,7 @@ dispatched on the selected branch):
   attachment manifest maps the generated filenames to screen names.
 - `Receitas iOS TestFlight` signs and archives the app, exports and validates
   the IPA, then uploads it to App Store Connect using the configured API key.
-  The release workflow sets marketing version `1.2.0`; its build number is
+  The release workflow sets marketing version `2.0.0`; its build number is
   `GITHUB_RUN_NUMBER`.
 - `iOS CI` can also trigger the connected Xcode Cloud workflow after its
   simulator tests pass. Manually dispatch it with `run_xcode_cloud` enabled;
