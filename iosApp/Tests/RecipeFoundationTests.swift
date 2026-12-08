@@ -296,4 +296,30 @@ final class RecipeFoundationTests: XCTestCase {
         let wings = try XCTUnwrap(repository.recipe(id: "coxinha-asa"))
         XCTAssertEqual(ComponentArtwork.recipeImageName(for: wings), "component_dish_asas")
     }
+
+    func testTimesAndTurnTagAgreeWithTheInstructions() throws {
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        for recipe in repository.payload.recipes {
+            XCTAssertEqual(recipe.minutes, recipe.steps.map(\.minutes).reduce(0, +), recipe.id)
+        }
+        for id in ["bolo-cenoura-chocolate", "brigadeirao-airfryer", "pudim-pao-passas"] {
+            XCTAssertFalse(try XCTUnwrap(repository.recipe(id: id)).turn, id)
+        }
+        for id in ["batata-crocante", "churros-canela", "coxinha-asa"] {
+            XCTAssertTrue(try XCTUnwrap(repository.recipe(id: id)).turn, id)
+        }
+    }
+
+    @MainActor
+    func testReviewIsRequestedFromTheSecondRecipeOncePerVersion() throws {
+        let suiteName = "ReviewTests.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let store = RecipeStore(defaults: defaults, repository: RecipeRepository(bundle: Bundle(for: Self.self)))
+        XCTAssertFalse(store.registerCompletion(appVersion: "2.0.0"))
+        XCTAssertTrue(store.registerCompletion(appVersion: "2.0.0"))
+        XCTAssertFalse(store.registerCompletion(appVersion: "2.0.0"))
+        XCTAssertTrue(store.registerCompletion(appVersion: "2.1.0"))
+    }
 }

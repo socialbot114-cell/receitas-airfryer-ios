@@ -53,6 +53,11 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    if let url = URL(string: "https://apps.apple.com/app/id6813681707?action=write-review") {
+                        Link(destination: url) {
+                            Label("Avaliar na App Store", systemImage: "star")
+                        }
+                    }
                     LabeledContent("Versão", value: versionDescription)
                 } header: {
                     Text("Sobre")

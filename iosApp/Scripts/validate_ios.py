@@ -21,6 +21,30 @@ assert all(100 <= recipe["temperature"] <= 205 and recipe["minutes"] > 0 for rec
 assert all(step["instruction"] and step["minutes"] >= 0 for recipe in recipes for step in recipe["steps"])
 assert len(payload["guide"]) == 15
 
+# What the screens promise must match the instructions the cook reads.
+flip_words = re.compile(r"\b(vire|virar|virando|revire|agite|agitar|agitando|sacuda|sacudindo)\b")
+stir_words = re.compile(r"\b(mexa|mexer|mexendo)\b")
+
+
+def needs_turning(steps):
+    for step in steps:
+        text = step["instruction"].lower()
+        if flip_words.search(text) and "sem virar" not in text:
+            return True
+        # Stirring only counts while cooking, not while mixing a batter.
+        if step["minutes"] > 0 and stir_words.search(text) and "sem mexer" not in text:
+            return True
+    return False
+
+
+for recipe in recipes:
+    steps = recipe["steps"]
+    assert recipe["minutes"] == sum(step["minutes"] for step in steps), f"Total time differs from the steps: {recipe['id']}"
+    assert recipe["turn"] == needs_turning(steps), f"Turn flag differs from the steps: {recipe['id']}"
+    if recipe["preheat"]:
+        assert any("preaque" in step["instruction"].lower() for step in steps), f"Missing preheat step: {recipe['id']}"
+    assert not any(step["minutes"] and step["instruction"].startswith("Sirva") for step in steps), f"Timer on serving: {recipe['id']}"
+
 # Allergy/diet metadata is intentionally not presented: incomplete positive or
 # negative claims are unsafe without supplier and cross-contamination data.
 for recipe in recipes:

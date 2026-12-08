@@ -30,7 +30,9 @@ struct PrimaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.headline)
+            .multilineTextAlignment(.center)
             .foregroundStyle(.white)
+            .padding(.vertical, 6)
             .frame(maxWidth: .infinity, minHeight: 54)
             .padding(.horizontal, 12)
             .background(ReceitasTheme.emberFill, in: Capsule())
@@ -44,7 +46,9 @@ struct SecondaryButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.headline)
+            .multilineTextAlignment(.center)
             .foregroundStyle(ReceitasTheme.ink)
+            .padding(.vertical, 6)
             .frame(maxWidth: .infinity, minHeight: 54)
             .padding(.horizontal, 12)
             .background(ReceitasTheme.tint, in: Capsule())
@@ -78,13 +82,25 @@ struct Chip: View {
 }
 
 struct SectionHeader: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let title: String
     var subtitle: String?
     var actionTitle: String?
     var action: (() -> Void)?
 
+    init(title: String, subtitle: String? = nil, actionTitle: String? = nil, action: (() -> Void)? = nil) {
+        self.title = title
+        self.subtitle = subtitle
+        self.actionTitle = actionTitle
+        self.action = action
+    }
+
     var body: some View {
-        HStack(alignment: .lastTextBaseline, spacing: 12) {
+        // With large text the action goes below the title instead of squeezing it.
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
+            : AnyLayout(HStackLayout(alignment: .lastTextBaseline, spacing: 12))
+        layout {
             VStack(alignment: .leading, spacing: 3) {
                 Text(title)
                     .font(ReceitasTheme.serif(.title2))
@@ -94,7 +110,9 @@ struct SectionHeader: View {
                     Text(subtitle).font(.subheadline).foregroundStyle(ReceitasTheme.inkSecondary)
                 }
             }
-            Spacer(minLength: 0)
+            if !dynamicTypeSize.isAccessibilitySize {
+                Spacer(minLength: 0)
+            }
             if let actionTitle, let action {
                 Button(actionTitle, action: action)
                     .font(.subheadline.weight(.semibold))
@@ -186,10 +204,18 @@ struct FavoriteButton: View {
 }
 
 struct RecipeMeta: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let recipe: Recipe
 
+    init(recipe: Recipe) {
+        self.recipe = recipe
+    }
+
     var body: some View {
-        HStack(spacing: 10) {
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
+            : AnyLayout(HStackLayout(spacing: 10))
+        layout {
             Label("\(recipe.minutes) min", systemImage: "clock")
             Label("\(recipe.temperature)°C", systemImage: "thermometer.medium")
         }
@@ -210,8 +236,14 @@ struct CompactLabelStyle: LabelStyle {
 }
 
 struct RecipeCard: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let recipe: Recipe
     var imageHeight: CGFloat = 140
+
+    init(recipe: Recipe, imageHeight: CGFloat = 140) {
+        self.recipe = recipe
+        self.imageHeight = imageHeight
+    }
 
     var body: some View {
         NavigationLink(value: recipe) {
@@ -221,7 +253,7 @@ struct RecipeCard: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ink)
                     .multilineTextAlignment(.leading)
-                    .lineLimit(2, reservesSpace: true)
+                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? 4 : 2, reservesSpace: true)
                 RecipeMeta(recipe: recipe)
             }
             .padding(10)
@@ -238,6 +270,7 @@ struct RecipeCard: View {
 
 struct RecipeGrid: View {
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let recipes: [Recipe]
 
     init(recipes: [Recipe]) {
@@ -246,7 +279,9 @@ struct RecipeGrid: View {
 
     var body: some View {
         let isRegular = horizontalSizeClass == .regular
-        LazyVGrid(columns: [GridItem(.adaptive(minimum: isRegular ? 220 : 150), spacing: 14)], spacing: 14) {
+        // Large text needs the whole row on iPhone.
+        let minimum: CGFloat = dynamicTypeSize.isAccessibilitySize ? 300 : (isRegular ? 220 : 150)
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: minimum), spacing: 14)], spacing: 14) {
             ForEach(recipes) { recipe in
                 RecipeCard(recipe: recipe, imageHeight: isRegular ? 180 : 128)
             }
@@ -256,13 +291,18 @@ struct RecipeGrid: View {
 
 /// Horizontal strip of compact cards.
 struct RecipeCarousel: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let recipes: [Recipe]
+
+    init(recipes: [Recipe]) {
+        self.recipes = recipes
+    }
 
     var body: some View {
         ScrollView(.horizontal) {
             LazyHStack(alignment: .top, spacing: 14) {
                 ForEach(recipes) { recipe in
-                    RecipeCard(recipe: recipe, imageHeight: 118).frame(width: 168)
+                    RecipeCard(recipe: recipe, imageHeight: 118).frame(width: dynamicTypeSize.isAccessibilitySize ? 260 : 168)
                 }
             }
             .padding(.horizontal, 20)
@@ -301,7 +341,7 @@ struct FlowLayout: Layout {
         for row in arrange(subviews, maxWidth: bounds.width) {
             var x = bounds.minX
             for index in row.indices {
-                let size = subviews[index].sizeThatFits(.unspecified)
+                let size = fittedSize(subviews[index], maxWidth: bounds.width)
                 subviews[index].place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(size))
                 x += size.width + spacing
             }
@@ -309,12 +349,18 @@ struct FlowLayout: Layout {
         }
     }
 
+    private func fittedSize(_ subview: LayoutSubview, maxWidth: CGFloat) -> CGSize {
+        let ideal = subview.sizeThatFits(.unspecified)
+        guard ideal.width > maxWidth else { return ideal }
+        return subview.sizeThatFits(ProposedViewSize(width: maxWidth, height: nil))
+    }
+
     private struct Row { var indices: [Int] = []; var width: CGFloat = 0; var height: CGFloat = 0 }
 
     private func arrange(_ subviews: Subviews, maxWidth: CGFloat) -> [Row] {
         var rows: [Row] = [Row()]
         for index in subviews.indices {
-            let size = subviews[index].sizeThatFits(.unspecified)
+            let size = fittedSize(subviews[index], maxWidth: maxWidth)
             let needed = rows[rows.count - 1].indices.isEmpty ? size.width : rows[rows.count - 1].width + spacing + size.width
             if needed > maxWidth, !rows[rows.count - 1].indices.isEmpty {
                 rows.append(Row())

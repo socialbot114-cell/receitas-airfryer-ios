@@ -55,6 +55,7 @@ struct CookingGuideView: View {
 }
 
 private struct GuideCard: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let item: GuideItem
 
     var body: some View {
@@ -67,7 +68,10 @@ private struct GuideCard: View {
                     .font(.subheadline)
                     .foregroundStyle(ReceitasTheme.inkSecondary)
             }
-            HStack(spacing: 10) {
+            let layout = dynamicTypeSize.isAccessibilitySize
+                ? AnyLayout(VStackLayout(spacing: 10))
+                : AnyLayout(HStackLayout(spacing: 10))
+            layout {
                 value("\(item.temperature)°C", caption: "Temperatura", color: ReceitasTheme.ember)
                 value(item.time, caption: "Tempo", color: ReceitasTheme.ink)
             }

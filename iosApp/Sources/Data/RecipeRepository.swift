@@ -110,7 +110,9 @@ enum RecipeCatalogState: Equatable {
         static let pantry = "pantryKeys"
         static let tastes = "preferredCategories"
         static let recents = "recentRecipeIDs"
-        static let all = [favorites, sessions, lastCooking, pantry, tastes, recents]
+        static let completions = "completedRecipeCount"
+        static let reviewVersion = "reviewRequestedVersion"
+        static let all = [favorites, sessions, lastCooking, pantry, tastes, recents, completions, reviewVersion]
     }
 
     @Published private(set) var favorites: Set<String>
@@ -178,6 +180,16 @@ enum RecipeCatalogState: Equatable {
 
     var recentRecipes: [Recipe] {
         recentRecipeIDs.compactMap { repository.recipe(id: $0) }
+    }
+
+    /// Counts a finished recipe and says whether it is a good moment to ask for a
+    /// rating: from the second one on, at most once per app version.
+    func registerCompletion(appVersion: String) -> Bool {
+        let completions = defaults.integer(forKey: Key.completions) + 1
+        defaults.set(completions, forKey: Key.completions)
+        guard completions >= 2, defaults.string(forKey: Key.reviewVersion) != appVersion else { return false }
+        defaults.set(appVersion, forKey: Key.reviewVersion)
+        return true
     }
 
     func cookingSession(for recipeID: String) -> CookingSession? { cookingSessions[recipeID] }

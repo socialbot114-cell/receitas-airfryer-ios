@@ -5,11 +5,14 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         continueAfterFailure = false
     }
 
-    private func launch(skippingOnboarding: Bool) -> XCUIApplication {
+    private func launch(skippingOnboarding: Bool, largeText: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = ["-ui-testing", "-reset-data", "-AppleLanguages", "(pt-BR)", "-AppleLocale", "pt_BR"]
         // A launch argument overrides the stored flag for this run only.
         if skippingOnboarding { app.launchArguments += ["-hasCompletedOnboarding", "YES"] }
+        if largeText {
+            app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityL"]
+        }
         app.launch()
         return app
     }
@@ -102,7 +105,96 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         capture(app, named: "08-modo-cozinhar")
 
         app.buttons["Fechar modo cozinhar"].tap()
-        XCTAssertTrue(app.buttons["Continuar no passo 3"].waitForExistence(timeout: 5))
+        let resume = app.buttons["Continuar no passo 3"]
+        XCTAssertTrue(resume.waitForExistence(timeout: 5))
+        resume.tap()
+        app.buttons["Próximo"].tap()
+        app.buttons["Próximo"].tap()
+        app.buttons["Concluir"].tap()
+        XCTAssertTrue(app.staticTexts["Receita concluída"].waitForExistence(timeout: 5))
+        capture(app, named: "12-concluida")
+        app.buttons["Fechar"].tap()
+        XCTAssertTrue(app.buttons["Começar a cozinhar"].waitForExistence(timeout: 5))
+    }
+
+    /// Leaves the app with a running timer and waits for the real notification.
+    func testTimerNotificationArrivesInBackground() {
+        let app = launch(skippingOnboarding: true)
+        openRecipe("batata crocante", label: "Batata crocante,", in: app)
+        app.buttons["Começar a cozinhar"].tap()
+        app.buttons["Próximo"].tap()
+        app.buttons["Próximo"].tap()
+        let startTimer = app.buttons["Iniciar timer"]
+        XCTAssertTrue(startTimer.waitForExistence(timeout: 5))
+        startTimer.tap()
+
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let allow = springboard.buttons.matching(NSPredicate(format: "label IN %@", ["Allow", "Permitir"])).firstMatch
+        if allow.waitForExistence(timeout: 8) { allow.tap() }
+        XCTAssertTrue(app.buttons["Pausar"].waitForExistence(timeout: 5))
+        XCUIDevice.shared.press(.home)
+
+        // The preheat step lasts three minutes.
+        let banner = springboard.descendants(matching: .any)
+            .matching(NSPredicate(format: "label CONTAINS %@", "Tempo concluído"))
+            .firstMatch
+        XCTAssertTrue(banner.waitForExistence(timeout: 240), "The timer notification never arrived")
+        capture(app, named: "13-aviso-do-timer")
+        banner.tap()
+        XCTAssertTrue(app.staticTexts["Passo 3 de 5"].waitForExistence(timeout: 10))
+    }
+
+    func testLargeTextScreenshots() {
+        let app = launch(skippingOnboarding: true, largeText: true)
+        XCTAssertTrue(app.staticTexts["O que vamos preparar?"].waitForExistence(timeout: 10))
+        capture(app, named: "20-grande-inicio")
+        app.swipeUp()
+        capture(app, named: "21-grande-inicio-abaixo")
+        app.swipeUp()
+        capture(app, named: "22-grande-inicio-fim")
+
+        openTab("Guia", in: app)
+        XCTAssertTrue(app.navigationBars["Quanto tempo?"].waitForExistence(timeout: 5))
+        capture(app, named: "23-grande-guia")
+
+        openRecipe("batata crocante", label: "Batata crocante,", in: app)
+        capture(app, named: "24-grande-receita")
+        app.swipeUp()
+        capture(app, named: "25-grande-receita-abaixo")
+
+        app.buttons["Começar a cozinhar"].tap()
+        XCTAssertTrue(app.staticTexts["Passo 1 de 5"].waitForExistence(timeout: 5))
+        app.buttons["Próximo"].tap()
+        app.buttons["Próximo"].tap()
+        capture(app, named: "26-grande-cozinhar")
+        app.swipeUp()
+        capture(app, named: "27-grande-timer")
+    }
+
+    func testLargeTextOnboardingScreenshots() {
+        let app = launch(skippingOnboarding: false, largeText: true)
+        let begin = app.buttons["Vamos começar"]
+        XCTAssertTrue(begin.waitForExistence(timeout: 10))
+        capture(app, named: "28-grande-boas-vindas")
+        begin.tap()
+        XCTAssertTrue(app.staticTexts["Do que você gosta?"].waitForExistence(timeout: 5))
+        capture(app, named: "29-grande-gostos")
+        app.buttons["Continuar"].tap()
+        XCTAssertTrue(app.staticTexts["O que tem na sua cozinha?"].waitForExistence(timeout: 5))
+        capture(app, named: "30-grande-despensa")
+    }
+
+    private func openRecipe(_ query: String, label: String, in app: XCUIApplication) {
+        openTab("Descobrir", in: app)
+        let searchField = app.textFields["Buscar receita ou ingrediente"]
+        XCTAssertTrue(searchField.waitForExistence(timeout: 5))
+        searchField.tap()
+        searchField.typeText("\(query)\n")
+        let recipe = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] %@", label)).firstMatch
+        XCTAssertTrue(recipe.waitForExistence(timeout: 5))
+        for _ in 0..<8 where !recipe.isHittable { app.swipeUp() }
+        recipe.tap()
+        XCTAssertTrue(app.buttons["Começar a cozinhar"].waitForExistence(timeout: 5))
     }
 
     private func openTab(_ name: String, in app: XCUIApplication) {

@@ -115,7 +115,7 @@
       "description": "Filé úmido, cítrico e pronto para um jantar rápido.",
       "category": "Peixes",
       "mainIngredient": "Peixe",
-      "minutes": 14,
+      "minutes": 12,
       "temperature": 180,
       "servings": 2,
       "calories": 331,
@@ -479,7 +479,7 @@
       "description": "Sobremesa quente, caramelizada e sem açúcar refinado.",
       "category": "Doces",
       "mainIngredient": "Banana",
-      "minutes": 10,
+      "minutes": 8,
       "temperature": 180,
       "servings": 2,
       "calories": 167,
@@ -629,7 +629,7 @@
       "description": "Barquinhas leves com carne, tomate e queijo gratinado.",
       "category": "Fit",
       "mainIngredient": "Abobrinha",
-      "minutes": 22,
+      "minutes": 20,
       "temperature": 180,
       "servings": 2,
       "calories": 294,
@@ -838,7 +838,7 @@
       "description": "Quibe úmido com hortelã e superfície bem tostada.",
       "category": "Lanches",
       "mainIngredient": "Carne",
-      "minutes": 20,
+      "minutes": 18,
       "temperature": 190,
       "servings": 4,
       "calories": 318,
@@ -892,7 +892,7 @@
       "description": "Pão crocante, tomate suculento e queijo derretido.",
       "category": "Lanches",
       "mainIngredient": "Pão",
-      "minutes": 8,
+      "minutes": 6,
       "temperature": 180,
       "servings": 2,
       "calories": 263,
@@ -1078,7 +1078,7 @@
           "minutes": 13
         },
         {
-          "instruction": "Vire e asse por mais 10 minutos.",
+          "instruction": "Vire e asse por mais 10 minutos, até a carne atingir 71°C junto ao osso.",
           "minutes": 10
         },
         {
@@ -1097,7 +1097,7 @@
       "description": "Rodelas sequinhas com parmesão, ótimas como entrada.",
       "category": "Vegetarianas",
       "mainIngredient": "Berinjela",
-      "minutes": 17,
+      "minutes": 15,
       "temperature": 190,
       "servings": 3,
       "calories": 198,
@@ -1215,7 +1215,7 @@
       "description": "Cookie macio no centro, com bordas douradas.",
       "category": "Doces",
       "mainIngredient": "Aveia",
-      "minutes": 14,
+      "minutes": 13,
       "temperature": 170,
       "servings": 8,
       "calories": 156,
@@ -1252,6 +1252,10 @@
           "minutes": 0
         },
         {
+          "instruction": "Preaqueça a Air Fryer a 170°C.",
+          "minutes": 3
+        },
+        {
           "instruction": "Asse a 170°C por 10 minutos, em lotes, até dourar as bordas.",
           "minutes": 10
         }
@@ -1273,7 +1277,7 @@
       "description": "Pudim cremoso em ramequins, com calda dourada.",
       "category": "Doces",
       "mainIngredient": "Leite",
-      "minutes": 25,
+      "minutes": 20,
       "temperature": 160,
       "servings": 4,
       "calories": 286,
@@ -1328,13 +1332,13 @@
       "description": "Massa fina e crocante com banana e canela.",
       "category": "Doces",
       "mainIngredient": "Banana",
-      "minutes": 12,
+      "minutes": 13,
       "temperature": 180,
       "servings": 6,
       "calories": 142,
       "difficulty": "Fácil",
       "preheat": true,
-      "turn": false,
+      "turn": true,
       "ingredients": [
         "6 discos de massa para pastel",
         "2 bananas maduras em rodelas",
@@ -1360,6 +1364,10 @@
           "minutes": 0
         },
         {
+          "instruction": "Preaqueça a Air Fryer a 180°C.",
+          "minutes": 3
+        },
+        {
           "instruction": "Asse a 180°C, virando na metade, até dourar.",
           "minutes": 10
         }
@@ -1377,7 +1385,7 @@
       "description": "Mini cheesecake assado com cobertura brilhante de goiabada.",
       "category": "Doces",
       "mainIngredient": "Goiabada",
-      "minutes": 24,
+      "minutes": 21,
       "temperature": 160,
       "servings": 4,
       "calories": 302,
@@ -1414,6 +1422,10 @@
           "minutes": 0
         },
         {
+          "instruction": "Preaqueça a Air Fryer a 160°C.",
+          "minutes": 3
+        },
+        {
           "instruction": "Asse a 160°C até o centro firmar.",
           "minutes": 18
         },
@@ -1439,7 +1451,7 @@
       "description": "Cocada dourada nas bordas e cremosa no centro.",
       "category": "Doces",
       "mainIngredient": "Coco",
-      "minutes": 16,
+      "minutes": 13,
       "temperature": 170,
       "servings": 6,
       "calories": 196,
@@ -1499,7 +1511,7 @@
       "calories": 268,
       "difficulty": "Fácil",
       "preheat": true,
-      "turn": true,
+      "turn": false,
       "ingredients": [
         "1 folha de massa folhada de trigo",
         "2 peras em cubos",
@@ -1552,13 +1564,13 @@
       "description": "Palitos dourados para finalizar com açúcar e canela.",
       "category": "Doces",
       "mainIngredient": "Farinha",
-      "minutes": 20,
+      "minutes": 19,
       "temperature": 190,
       "servings": 4,
       "calories": 224,
       "difficulty": "Intermediário",
       "preheat": true,
-      "turn": false,
+      "turn": true,
       "ingredients": [
         "1 xícara de água",
         "1 colher (sopa) de manteiga",
@@ -1584,6 +1596,10 @@
         {
           "instruction": "Modele tiras com saco de confeitar e pincele óleo.",
           "minutes": 0
+        },
+        {
+          "instruction": "Preaqueça a Air Fryer a 190°C.",
+          "minutes": 3
         },
         {
           "instruction": "Asse a 190°C, virando na metade, até dourar.",
@@ -1644,6 +1660,10 @@
         {
           "instruction": "Divida em seis forminhas, preenchendo até dois terços.",
           "minutes": 0
+        },
+        {
+          "instruction": "Preaqueça a Air Fryer a 170°C.",
+          "minutes": 3
         },
         {
           "instruction": "Asse a 170°C até dourar e o palito sair limpo.",
@@ -2062,7 +2082,7 @@
       "name": "Sobrecoxa de laranja e alecrim",
       "description": "Frango perfumado com cítricos e ervas, com pele dourada e carne macia.",
       "category": "Frango", "mainIngredient": "Frango", "minutes": 36, "temperature": 190, "servings": 4, "calories": 374,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 sobrecoxas de frango", "Suco de 1 laranja", "1 colher (chá) de mostarda", "1 ramo de alecrim", "Alho, sal e pimenta"],
       "pantryKeys": ["frango", "laranja", "mostarda", "alecrim", "alho"],
       "steps": [
@@ -2079,7 +2099,7 @@
       "name": "Frango ao pesto com tomate-cereja",
       "description": "Peito de frango coberto com pesto e tomates assados no próprio suco.",
       "category": "Frango", "mainIngredient": "Frango", "minutes": 24, "temperature": 180, "servings": 2, "calories": 328,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 filés grossos de peito de frango", "2 colheres (sopa) de pesto com parmesão", "150 g de tomate-cereja", "1 colher (chá) de azeite", "Sal e pimenta"],
       "pantryKeys": ["frango", "tomate", "azeite"],
       "steps": [
@@ -2120,7 +2140,7 @@
         { "instruction": "Seque os filés e misture a farinha de rosca com tomilho, sal e pimenta.", "minutes": 0 },
         { "instruction": "Pincele mostarda nos dois lados e pressione a mistura de ervas sobre a superfície.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Borrife azeite e asse em uma camada até a crosta dourar e o centro atingir 74°C.", "minutes": 19 },
+        { "instruction": "Borrife azeite e asse em uma camada até a crosta dourar e o centro atingir 74°C. Vire com cuidado na metade do tempo.", "minutes": 19 },
         { "instruction": "Descanse por 2 minutos antes de cortar.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN"]
@@ -2232,7 +2252,7 @@
       "name": "Rocambole de carne com queijo",
       "description": "Carne moída enrolada com espinafre e queijo, dourada por fora e fatiada após descansar.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 36, "temperature": 180, "servings": 4, "calories": 408,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["500 g de carne moída", "1 ovo", "3 colheres (sopa) de farinha de rosca", "80 g de muçarela", "Espinafre, sal e pimenta"],
       "pantryKeys": ["carne", "ovo", "farinha", "queijo", "espinafre"],
       "steps": [
@@ -2300,7 +2320,7 @@
       "name": "Linguiça recheada com queijo",
       "description": "Gomos abertos e recheados com tomate, muçarela e ervas.",
       "category": "Carnes", "mainIngredient": "Linguiça", "minutes": 24, "temperature": 190, "servings": 4, "calories": 426,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 linguiças toscanas", "1 tomate sem sementes", "80 g de muçarela", "Orégano e pimenta-do-reino"],
       "pantryKeys": ["linguica", "tomate", "queijo"],
       "steps": [
@@ -2333,7 +2353,7 @@
       "id": "salmao-maracuja", "name": "Salmão com molho de maracujá",
       "description": "Filés dourados acompanhados de molho agridoce de maracujá preparado à parte.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 18, "temperature": 180, "servings": 2, "calories": 352,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de salmão de 180 g", "Polpa de 1 maracujá", "1 colher (chá) de mel", "1 colher (chá) de azeite", "Sal e pimenta"],
       "pantryKeys": ["peixe", "maracuja", "mel", "azeite"],
       "steps": [
@@ -2349,7 +2369,7 @@
       "id": "salmao-gergelim-shoyu", "name": "Salmão com gergelim e shoyu",
       "description": "Cobertura de gergelim tostado e shoyu para um filé rápido com sabor oriental.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 16, "temperature": 180, "servings": 2, "calories": 338,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de salmão", "1 colher (sopa) de shoyu", "1 colher (chá) de mel", "1 colher (chá) de óleo de gergelim", "1 colher (sopa) de gergelim"],
       "pantryKeys": ["peixe", "shoyu", "mel", "gergelim"],
       "steps": [
@@ -2365,7 +2385,7 @@
       "id": "merluza-ervas-panko", "name": "Merluza com crosta de ervas",
       "description": "Filé delicado protegido por uma crosta leve de panko, limão e salsinha.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 20, "temperature": 190, "servings": 2, "calories": 294,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 filés de merluza", "1/2 xícara de farinha panko", "1 colher (sopa) de azeite", "Raspas de 1/2 limão", "Salsinha, sal e pimenta"],
       "pantryKeys": ["peixe", "farinha", "azeite", "limao"],
       "steps": [
@@ -2436,7 +2456,7 @@
         { "instruction": "Seque os camarões e tempere com sal e pimenta.", "minutes": 0 },
         { "instruction": "Passe no ovo batido e empane na mistura de coco e farinha de rosca.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Borrife azeite e asse em camada única até o empanado dourar e o camarão ficar opaco.", "minutes": 15 },
+        { "instruction": "Borrife azeite e asse em camada única até o empanado dourar e o camarão ficar opaco. Vire com cuidado na metade do tempo.", "minutes": 15 },
         { "instruction": "Sirva imediatamente com molho de limão e iogurte.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["CRUSTACEOS", "GLUTEN", "OVO"]
@@ -2452,7 +2472,7 @@
         { "instruction": "Seque muito bem os anéis de lula com papel-toalha.", "minutes": 0 },
         { "instruction": "Passe no ovo batido e envolva na farinha temperada com páprica, sal e pimenta.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Borrife azeite e asse em lotes pequenos até a cobertura dourar, sem cozinhar demais.", "minutes": 17 },
+        { "instruction": "Borrife azeite e asse em lotes pequenos até a cobertura dourar, sem cozinhar demais. Agite o cesto na metade do tempo.", "minutes": 17 },
         { "instruction": "Sirva com limão e molho de iogurte.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["MOLUSCOS", "GLUTEN", "OVO"]
@@ -2493,7 +2513,7 @@
       "id": "batata-recheada-brocolis", "name": "Batata recheada com brócolis",
       "description": "Batatas assadas com recheio cremoso de brócolis e queijo gratinado.",
       "category": "Batatas", "mainIngredient": "Batata", "minutes": 32, "temperature": 190, "servings": 2, "calories": 328,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 batatas grandes", "1 xícara de brócolis picado", "2 colheres (sopa) de requeijão", "50 g de queijo ralado", "Sal e pimenta"],
       "pantryKeys": ["batata", "brocolis", "queijo"],
       "steps": [
@@ -2548,7 +2568,7 @@
         { "instruction": "Retire as sementes e corte a abóbora em cubos com casca.", "minutes": 0 },
         { "instruction": "Misture com azeite, alecrim, páprica, sal e pimenta.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Asse em camada única até a polpa ficar macia e as bordas dourarem.", "minutes": 19 },
+        { "instruction": "Asse em camada única até a polpa ficar macia e as bordas dourarem. Mexa na metade do tempo.", "minutes": 19 },
         { "instruction": "Finalize com alecrim fresco e sirva quente.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA"], "allergens": []
@@ -2596,7 +2616,7 @@
         { "instruction": "Quebre ou corte as pontas fibrosas e seque os aspargos.", "minutes": 0 },
         { "instruction": "Misture com azeite, sal e pimenta sem quebrar as hastes.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Asse em uma camada até ficarem macios, mantendo uma leve firmeza.", "minutes": 9 },
+        { "instruction": "Asse em uma camada até ficarem macios, mantendo uma leve firmeza. Agite o cesto na metade do tempo.", "minutes": 9 },
         { "instruction": "Finalize com parmesão e raspas de limão.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA"], "allergens": ["LEITE"]
@@ -2701,7 +2721,7 @@
       "id": "empada-palmito", "name": "Empada de palmito",
       "description": "Massa amanteigada em forminhas individuais com recheio temperado de palmito.",
       "category": "Lanches", "mainIngredient": "Palmito", "minutes": 28, "temperature": 180, "servings": 6, "calories": 312,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "60 g de manteiga gelada", "1 gema", "1 xícara de palmito picado", "Tomate, cebola e azeitona"],
       "pantryKeys": ["farinha", "manteiga", "ovo", "palmito", "tomate"],
       "steps": [
@@ -2717,7 +2737,7 @@
       "id": "empanada-carne", "name": "Empanada de carne",
       "description": "Pastéis assados com recheio suculento de carne, cebola e páprica.",
       "category": "Lanches", "mainIngredient": "Carne", "minutes": 25, "temperature": 190, "servings": 6, "calories": 324,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 discos de massa de farinha de trigo para empanada", "250 g de carne moída", "1/2 cebola", "1/2 pimentão", "Cominho, páprica, sal e azeitonas"],
       "pantryKeys": ["farinha", "carne", "cebola", "pimentao"],
       "steps": [
@@ -2733,7 +2753,7 @@
       "id": "mini-pizza-margherita", "name": "Mini pizza margherita",
       "description": "Discos pequenos com tomate, muçarela e manjericão, gratinados em poucos minutos.",
       "category": "Lanches", "mainIngredient": "Queijo", "minutes": 14, "temperature": 190, "servings": 4, "calories": 268,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 discos pequenos de massa de farinha de trigo para pizza", "120 g de muçarela", "2 tomates sem sementes", "Molho de tomate", "Manjericão e orégano"],
       "pantryKeys": ["farinha", "queijo", "tomate", "manjericao"],
       "steps": [
@@ -2749,7 +2769,7 @@
       "id": "focaccia-tomate-alecrim", "name": "Focaccia de tomate e alecrim",
       "description": "Pão achatado com azeite, tomates-cereja e alecrim, assado em porções pequenas.",
       "category": "Lanches", "mainIngredient": "Farinha", "minutes": 30, "temperature": 180, "servings": 6, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["250 g de farinha de trigo", "1 colher (chá) de fermento biológico", "150 ml de água morna", "Tomate-cereja", "Azeite, alecrim e sal grosso"],
       "pantryKeys": ["farinha", "tomate", "azeite", "alecrim"],
       "steps": [
@@ -2788,7 +2808,7 @@
         { "instruction": "Seque muito bem os legumes e corte em pedaços finos.", "minutes": 0 },
         { "instruction": "Bata ovo com farinha e água gelada até formar uma massa leve e pouco homogênea.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Mergulhe os legumes na massa e asse em pequenos lotes sem sobrepor.", "minutes": 19 },
+        { "instruction": "Mergulhe os legumes na massa e asse em pequenos lotes sem sobrepor. Vire com cuidado na metade do tempo.", "minutes": 19 },
         { "instruction": "Sirva com molho de soja e limão.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": ["VEGETARIANA"], "allergens": ["GLUTEN", "OVO"]
@@ -2861,7 +2881,7 @@
       "id": "esfiha-carne", "name": "Esfiha aberta de carne",
       "description": "Massa macia com cobertura temperada de carne, tomate e limão.",
       "category": "Lanches", "mainIngredient": "Carne", "minutes": 24, "temperature": 190, "servings": 6, "calories": 298,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 discos pequenos de massa de farinha de trigo para esfiha", "250 g de carne moída", "1 tomate picado", "1/2 cebola", "Hortelã, limão, sal e pimenta"],
       "pantryKeys": ["farinha", "carne", "tomate", "cebola", "limao"],
       "steps": [
@@ -2877,7 +2897,7 @@
       "id": "pao-batata-frango", "name": "Pão de batata recheado com frango",
       "description": "Pãezinhos macios com recheio de frango desfiado e ervas.",
       "category": "Lanches", "mainIngredient": "Frango", "minutes": 28, "temperature": 180, "servings": 6, "calories": 316,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 pães de batata feitos com farinha de trigo", "250 g de frango cozido e desfiado", "2 colheres (sopa) de requeijão", "1 gema", "Salsinha e sal"],
       "pantryKeys": ["pao", "batata", "frango", "queijo", "ovo"],
       "steps": [
@@ -2893,7 +2913,7 @@
       "id": "cuscuz-individual", "name": "Cuscuz de milho individual",
       "description": "Porções de cuscuz úmido com tomate e cebolinha, feitas em ramequins.",
       "category": "Café da manhã", "mainIngredient": "Milho", "minutes": 18, "temperature": 180, "servings": 2, "calories": 186,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de flocão de milho", "1/2 xícara de água", "1 tomate picado", "2 ovos", "Cebolinha, sal e azeite"],
       "pantryKeys": ["milho", "tomate", "ovo", "cebolinha"],
       "steps": [
@@ -2909,7 +2929,7 @@
       "id": "waffle-salgado-queijo", "name": "Waffle salgado de queijo",
       "description": "Waffles dourados de queijo e ervas preparados em forma própria para Air Fryer.",
       "category": "Café da manhã", "mainIngredient": "Queijo", "minutes": 18, "temperature": 180, "servings": 4, "calories": 248,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1 ovo", "3/4 xícara de leite", "50 g de queijo ralado", "Fermento, orégano e sal"],
       "pantryKeys": ["farinha", "ovo", "leite", "queijo"],
       "steps": [
@@ -2925,7 +2945,7 @@
       "id": "pao-milho-airfryer", "name": "Pão de milho na Air Fryer",
       "description": "Pão caseiro macio com fubá fino e miolo levemente adocicado.",
       "category": "Café da manhã", "mainIngredient": "Milho", "minutes": 28, "temperature": 170, "servings": 6, "calories": 284,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1/2 xícara de fubá", "1 ovo", "1/2 xícara de leite", "2 colheres (sopa) de açúcar, fermento e manteiga"],
       "pantryKeys": ["farinha", "fuba", "ovo", "leite", "manteiga"],
       "steps": [
@@ -2941,7 +2961,7 @@
       "id": "quiche-alho-poro", "name": "Quiche de alho-poró",
       "description": "Recheio cremoso de alho-poró em base amanteigada assada em forma pequena.",
       "category": "Lanches", "mainIngredient": "Alho-poró", "minutes": 30, "temperature": 170, "servings": 4, "calories": 326,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 base pequena de massa de farinha de trigo para torta", "2 ovos", "1/3 xícara de creme de leite", "1 alho-poró fatiado", "Queijo, sal e noz-moscada"],
       "pantryKeys": ["farinha", "ovo", "leite", "alho-poro", "queijo"],
       "steps": [
@@ -2957,7 +2977,7 @@
       "id": "croissant-presunto-queijo", "name": "Croissant de presunto e queijo",
       "description": "Croissants recheados, dourados por fora e com queijo derretido no centro.",
       "category": "Café da manhã", "mainIngredient": "Pão", "minutes": 14, "temperature": 180, "servings": 4, "calories": 302,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 croissants pequenos de farinha de trigo", "4 fatias de presunto", "4 fatias de queijo", "Mostarda suave opcional"],
       "pantryKeys": ["pao", "presunto", "queijo"],
       "steps": [
@@ -2973,7 +2993,7 @@
       "id": "bolo-cenoura-chocolate", "name": "Bolo de cenoura com chocolate",
       "description": "Bolo pequeno e úmido de cenoura coberto com ganache brilhante.",
       "category": "Doces", "mainIngredient": "Cenoura", "minutes": 28, "temperature": 170, "servings": 6, "calories": 324,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 cenoura média ralada", "2 ovos", "3/4 xícara de farinha de trigo", "1/2 xícara de açúcar", "Óleo, fermento e chocolate ao leite para cobertura"],
       "pantryKeys": ["cenoura", "ovo", "farinha", "leite", "chocolate"],
       "steps": [
@@ -2989,7 +3009,7 @@
       "id": "brigadeirao-airfryer", "name": "Brigadeirão na Air Fryer",
       "description": "Sobremesa de chocolate cremosa em forma pequena, desenformada depois de gelar.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 30, "temperature": 160, "servings": 6, "calories": 346,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 lata de leite condensado", "1 xícara de leite", "3 ovos", "3 colheres (sopa) de cacau", "1 colher (sopa) de manteiga e granulado"],
       "pantryKeys": ["leite", "ovo", "chocolate", "manteiga"],
       "steps": [
@@ -3005,7 +3025,7 @@
       "id": "pudim-pao-passas", "name": "Pudim de pão com passas",
       "description": "Pudim assado de pão amanhecido, baunilha e passas em porções individuais.",
       "category": "Doces", "mainIngredient": "Pão", "minutes": 30, "temperature": 160, "servings": 4, "calories": 288,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 pães franceses de farinha de trigo amanhecidos", "2 ovos", "1 xícara de leite", "1/3 xícara de açúcar", "Uvas-passas e baunilha"],
       "pantryKeys": ["pao", "ovo", "leite", "passas"],
       "steps": [
@@ -3021,7 +3041,7 @@
       "id": "pastel-nata-airfryer", "name": "Pastel de nata na Air Fryer",
       "description": "Massa folhada em cestinhas com creme de baunilha e topo levemente caramelizado.",
       "category": "Doces", "mainIngredient": "Leite", "minutes": 18, "temperature": 190, "servings": 6, "calories": 294,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "1/2 xícara de leite", "2 gemas", "2 colheres (sopa) de açúcar", "Amido de milho e baunilha"],
       "pantryKeys": ["farinha", "leite", "ovo"],
       "steps": [
@@ -3037,7 +3057,7 @@
       "id": "cinnamon-rolls-mini", "name": "Mini rolinhos de canela",
       "description": "Rolinhos macios com açúcar mascavo e canela, finalizados com glacê simples.",
       "category": "Doces", "mainIngredient": "Farinha", "minutes": 25, "temperature": 170, "servings": 8, "calories": 248,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 massa de pão doce de farinha de trigo", "2 colheres (sopa) de manteiga", "3 colheres (sopa) de açúcar mascavo", "1 colher (chá) de canela", "Açúcar de confeiteiro e leite para glacê"],
       "pantryKeys": ["farinha", "manteiga", "canela", "leite"],
       "steps": [
@@ -3053,7 +3073,7 @@
       "id": "banana-pao-nozes", "name": "Pão de banana com nozes",
       "description": "Bolo úmido de banana madura com nozes tostadas e especiarias.",
       "category": "Doces", "mainIngredient": "Banana", "minutes": 30, "temperature": 160, "servings": 6, "calories": 312,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 bananas maduras amassadas", "1 ovo", "1 xícara de farinha de trigo", "1/3 xícara de açúcar mascavo", "Nozes picadas, manteiga e canela"],
       "pantryKeys": ["banana", "ovo", "farinha", "nozes", "manteiga"],
       "steps": [
@@ -3069,7 +3089,7 @@
       "id": "abacaxi-coco-assado", "name": "Abacaxi assado com coco",
       "description": "Fatias de abacaxi caramelizadas com açúcar mascavo, coco e limão.",
       "category": "Doces", "mainIngredient": "Abacaxi", "minutes": 18, "temperature": 190, "servings": 4, "calories": 164,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 rodelas grossas de abacaxi", "1 colher (sopa) de açúcar mascavo", "2 colheres (sopa) de coco ralado", "Raspas de limão", "Canela a gosto"],
       "pantryKeys": ["abacaxi", "coco", "limao", "canela"],
       "steps": [
@@ -3085,7 +3105,7 @@
       "id": "manga-mel-gengibre", "name": "Manga assada com mel e gengibre",
       "description": "Gomos de manga tostados com gengibre fresco e um fio de mel cítrico.",
       "category": "Doces", "mainIngredient": "Manga", "minutes": 14, "temperature": 190, "servings": 3, "calories": 146,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 mangas firmes", "1 colher (sopa) de mel", "1 colher (chá) de gengibre ralado", "Suco de 1/2 limão", "Hortelã para finalizar"],
       "pantryKeys": ["manga", "mel", "gengibre", "limao"],
       "steps": [
@@ -3101,7 +3121,7 @@
       "id": "bolinho-chuva-canela", "name": "Bolinho de chuva com canela",
       "description": "Bolinhos pequenos com miolo macio e cobertura clássica de açúcar e canela.",
       "category": "Doces", "mainIngredient": "Farinha", "minutes": 22, "temperature": 180, "servings": 6, "calories": 266,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1 ovo", "1/3 xícara de leite", "2 colheres (sopa) de açúcar", "Fermento, canela e açúcar para finalizar"],
       "pantryKeys": ["farinha", "ovo", "leite", "canela"],
       "steps": [
@@ -3117,7 +3137,7 @@
       "id": "goiabada-folhada", "name": "Folhado de goiabada e queijo",
       "description": "Quadrados de massa folhada com goiabada e queijo minas derretido.",
       "category": "Doces", "mainIngredient": "Goiabada", "minutes": 14, "temperature": 190, "servings": 6, "calories": 238,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "120 g de goiabada em cubos", "100 g de queijo minas", "1 gema para pincelar", "Canela opcional"],
       "pantryKeys": ["farinha", "goiabada", "queijo", "ovo"],
       "steps": [
@@ -3132,15 +3152,15 @@
     {
       "id": "banoffee-tarteletes", "name": "Tarteletes de banoffee",
       "description": "Mini tortinhas com base de biscoito, banana e doce de leite.",
-      "category": "Doces", "mainIngredient": "Banana", "minutes": 22, "temperature": 170, "servings": 6, "calories": 318,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "category": "Doces", "mainIngredient": "Banana", "minutes": 11, "temperature": 170, "servings": 6, "calories": 318,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["100 g de biscoito maisena triturado", "40 g de manteiga", "2 bananas", "4 colheres (sopa) de doce de leite", "Creme batido para finalizar"],
       "pantryKeys": ["biscoito", "manteiga", "banana", "leite"],
       "steps": [
         { "instruction": "Misture biscoito triturado e manteiga e pressione nas forminhas.", "minutes": 0 },
-        { "instruction": "Asse as bases até firmarem e deixe esfriar antes de rechear.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 170°C.", "minutes": 3 },
-        { "instruction": "Coloque doce de leite e rodelas de banana nas bases e asse brevemente para aquecer.", "minutes": 19 },
+        { "instruction": "Asse as bases até firmarem.", "minutes": 8 },
+        { "instruction": "Deixe esfriar completamente e recheie com doce de leite e rodelas de banana.", "minutes": 0 },
         { "instruction": "Finalize com creme batido e sirva logo.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": ["DOCES"], "allergens": ["GLUTEN", "LEITE"]
@@ -3165,7 +3185,7 @@
       "id": "lava-cake-cacau", "name": "Petit gâteau de cacau",
       "description": "Bolinhos individuais com casquinha assada e centro cremoso de chocolate.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 16, "temperature": 170, "servings": 4, "calories": 326,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["100 g de chocolate meio amargo", "80 g de manteiga", "2 ovos", "2 colheres (sopa) de açúcar", "2 colheres (sopa) de farinha de trigo"],
       "pantryKeys": ["chocolate", "manteiga", "ovo", "farinha"],
       "steps": [
@@ -3181,7 +3201,7 @@
       "id": "muffin-blueberry-limao", "name": "Muffin de mirtilo e limão",
       "description": "Muffins leves com mirtilos suculentos e raspas de limão.",
       "category": "Doces", "mainIngredient": "Mirtilo", "minutes": 18, "temperature": 170, "servings": 6, "calories": 224,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1 ovo", "1/3 xícara de iogurte natural", "1/2 xícara de mirtilos", "Açúcar, fermento e raspas de limão"],
       "pantryKeys": ["farinha", "ovo", "iogurte", "mirtilo", "limao"],
       "steps": [
@@ -3197,7 +3217,7 @@
       "id": "bolo-limao-iogurte", "name": "Bolo de limão com iogurte",
       "description": "Bolo pequeno de miolo úmido e aroma fresco de limão.",
       "category": "Doces", "mainIngredient": "Limão", "minutes": 25, "temperature": 160, "servings": 6, "calories": 284,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "2 ovos", "1/2 xícara de iogurte", "1/2 xícara de açúcar", "Raspas de limão, óleo e fermento"],
       "pantryKeys": ["farinha", "ovo", "iogurte", "limao"],
       "steps": [
@@ -3213,7 +3233,7 @@
       "id": "bolo-milho-coco", "name": "Bolo de milho com coco",
       "description": "Bolinhos de milho e coco em porções individuais, com miolo úmido.",
       "category": "Doces", "mainIngredient": "Milho", "minutes": 20, "temperature": 170, "servings": 6, "calories": 246,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de milho cozido", "2 ovos", "1/2 xícara de leite condensado", "1/2 xícara de fubá", "Coco ralado e fermento"],
       "pantryKeys": ["milho", "ovo", "leite", "fuba", "coco"],
       "steps": [
@@ -3245,7 +3265,7 @@
       "id": "arroz-doce-gratinado", "name": "Arroz-doce gratinado",
       "description": "Arroz-doce cremoso em ramequins com superfície dourada de canela.",
       "category": "Doces", "mainIngredient": "Arroz", "minutes": 28, "temperature": 160, "servings": 4, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de arroz cozido", "1 xícara de leite", "1/2 lata de leite condensado", "1 ovo", "Canela e raspas de limão"],
       "pantryKeys": ["arroz", "leite", "ovo", "canela", "limao"],
       "steps": [
@@ -3261,7 +3281,7 @@
       "id": "bolo-fuba-goiabada", "name": "Bolo de fubá com goiabada",
       "description": "Bolo de fubá macio com pedaços de goiabada distribuídos pela massa.",
       "category": "Doces", "mainIngredient": "Milho", "minutes": 26, "temperature": 170, "servings": 8, "calories": 296,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1/2 xícara de fubá", "1/2 xícara de farinha de trigo", "2 ovos", "1/2 xícara de leite", "Goiabada em cubos, açúcar, óleo e fermento"],
       "pantryKeys": ["fuba", "farinha", "ovo", "leite", "goiabada"],
       "steps": [
@@ -3277,7 +3297,7 @@
       "id": "bolo-formigueiro-airfryer", "name": "Bolo formigueiro na Air Fryer",
       "description": "Bolo de baunilha com granulado de chocolate em fatias macias para o café.",
       "category": "Doces", "mainIngredient": "Farinha", "minutes": 20, "temperature": 170, "servings": 6, "calories": 278,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1 ovo", "1/2 xícara de leite", "1/3 xícara de açúcar", "Granulado de chocolate, manteiga e fermento"],
       "pantryKeys": ["farinha", "ovo", "leite", "chocolate", "manteiga"],
       "steps": [
@@ -3293,7 +3313,7 @@
       "id": "truta-amendoas", "name": "Truta com amêndoas e dill",
       "description": "Filés delicados com amêndoas tostadas, dill fresco e molho de limão.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 18, "temperature": 180, "servings": 2, "calories": 342,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de truta", "2 colheres (sopa) de amêndoas laminadas", "1 colher (chá) de azeite", "Dill ou endro fresco", "Limão, sal e pimenta"],
       "pantryKeys": ["peixe", "amendoa", "azeite", "limao"],
       "steps": [
@@ -3325,7 +3345,7 @@
       "id": "bacalhau-portugues-batata", "name": "Bacalhau à portuguesa",
       "description": "Bacalhau assado com batatas, cebola, pimentão e azeitonas em uma única forma.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 28, "temperature": 190, "servings": 4, "calories": 364,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["500 g de bacalhau dessalgado em postas", "400 g de batata bolinha cozida", "1 cebola em pétalas", "1/2 pimentão", "Azeitonas, azeite e salsinha"],
       "pantryKeys": ["peixe", "batata", "cebola", "pimentao", "azeite"],
       "steps": [
@@ -3412,7 +3432,7 @@
         { "instruction": "Misture manteiga, alho e salsinha, forme um pequeno cilindro e gele até firmar.", "minutes": 0 },
         { "instruction": "Abra os filés, envolva a manteiga no centro e feche; empane no ovo e na panko.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Asse sem sobrepor até a crosta dourar e o frango atingir 74°C no centro.", "minutes": 22 },
+        { "instruction": "Asse sem sobrepor até a crosta dourar e o frango atingir 74°C no centro. Vire com cuidado na metade do tempo.", "minutes": 22 },
         { "instruction": "Descanse por 3 minutos antes de abrir para manter o recheio no interior.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -3428,7 +3448,7 @@
         { "instruction": "Seque o frango e corte em cubos de tamanho uniforme.", "minutes": 0 },
         { "instruction": "Misture iogurte, garam masala, páprica, limão, alho, gengibre e sal e envolva o frango.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Retire o excesso de marinada e asse os cubos em camada única até atingirem 74°C.", "minutes": 21 },
+        { "instruction": "Retire o excesso de marinada e asse os cubos em camada única até atingirem 74°C. Vire na metade do tempo.", "minutes": 21 },
         { "instruction": "Finalize com limão e coentro.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": [], "allergens": ["LEITE"]
@@ -3469,7 +3489,7 @@
       "id": "joelho-porco-crocante", "name": "Joelho de porco crocante",
       "description": "Joelho pré-cozido finalizado na Air Fryer até a pele ficar bem dourada.",
       "category": "Carnes", "mainIngredient": "Carne suína", "minutes": 28, "temperature": 200, "servings": 4, "calories": 446,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 joelho suíno pré-cozido de até 1 kg", "2 dentes de alho", "1 colher (chá) de páprica", "1 colher (chá) de vinagre", "Sal, pimenta e mostarda"],
       "pantryKeys": ["carne", "alho", "paprica", "vinagre", "mostarda"],
       "steps": [
@@ -3549,7 +3569,7 @@
       "id": "peixe-parmegiana", "name": "Peixe à parmegiana na Air Fryer",
       "description": "Filés empanados cobertos com molho de tomate e queijo derretido.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 22, "temperature": 190, "servings": 3, "calories": 346,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 filés de tilápia", "1 ovo", "1/2 xícara de farinha panko", "1/2 xícara de molho de tomate", "80 g de queijo muçarela e orégano"],
       "pantryKeys": ["peixe", "ovo", "farinha", "tomate", "queijo"],
       "steps": [
@@ -3565,7 +3585,7 @@
       "id": "salmao-funcho-laranja", "name": "Salmão com erva-doce e laranja",
       "description": "Filés aromatizados com erva-doce e raspas de laranja, sem molho pesado.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 16, "temperature": 180, "servings": 2, "calories": 318,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de salmão", "1/2 bulbo de erva-doce fatiado fino", "Raspas de 1 laranja", "1 colher (chá) de azeite", "Sal e pimenta"],
       "pantryKeys": ["peixe", "erva-doce", "laranja", "azeite"],
       "steps": [
@@ -3645,7 +3665,7 @@
       "id": "couve-flor-gratinada-airfryer", "name": "Couve-flor gratinada",
       "description": "Floretes macios cobertos por molho branco leve e queijo dourado.",
       "category": "Vegetarianas", "mainIngredient": "Couve-flor", "minutes": 23, "temperature": 180, "servings": 4, "calories": 208,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["500 g de couve-flor em floretes", "1/2 xícara de creme de leite", "1 colher (sopa) de farinha de trigo", "60 g de queijo ralado", "Noz-moscada, sal e pimenta"],
       "pantryKeys": ["couve-flor", "leite", "farinha", "queijo"],
       "steps": [
@@ -3693,7 +3713,7 @@
       "id": "tomate-confit-airfryer", "name": "Tomate confit na Air Fryer",
       "description": "Tomates-cereja lentamente assados em azeite com alho e tomilho.",
       "category": "Acompanhamentos", "mainIngredient": "Tomate", "minutes": 25, "temperature": 160, "servings": 4, "calories": 142,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["400 g de tomate-cereja", "3 dentes de alho", "3 colheres (sopa) de azeite", "Tomilho fresco", "Sal e pimenta"],
       "pantryKeys": ["tomate", "alho", "azeite", "tomilho"],
       "steps": [
@@ -3709,7 +3729,7 @@
       "id": "rabanete-tostado", "name": "Rabanete tostado com mel",
       "description": "Rabanetes assados ficam suaves e levemente adocicados, com folhas frescas no final.",
       "category": "Vegetarianas", "mainIngredient": "Rabanete", "minutes": 14, "temperature": 190, "servings": 3, "calories": 102,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["400 g de rabanetes", "1 colher (chá) de azeite", "1 colher (chá) de mel", "Suco de limão", "Sal e pimenta"],
       "pantryKeys": ["rabanete", "azeite", "mel", "limao"],
       "steps": [
@@ -3732,7 +3752,7 @@
         { "instruction": "Separe os cogumelos em tufos pequenos e corte a base dura.", "minutes": 0 },
         { "instruction": "Misture com manteiga derretida, alho e pimenta.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Asse em recipiente raso até os cogumelos murcharem e começarem a dourar.", "minutes": 11 },
+        { "instruction": "Asse em recipiente raso até os cogumelos murcharem e começarem a dourar. Mexa na metade do tempo.", "minutes": 11 },
         { "instruction": "Regue com shoyu e finalize com cebolinha.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["LEITE", "SOJA"]
@@ -3741,7 +3761,7 @@
       "id": "pimentao-quinoa-recheado", "name": "Pimentão recheado com quinoa",
       "description": "Metades de pimentão assadas com quinoa, feijão-preto e milho.",
       "category": "Vegetarianas", "mainIngredient": "Pimentão", "minutes": 28, "temperature": 180, "servings": 4, "calories": 248,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 pimentões grandes", "1 xícara de quinoa cozida", "1/2 xícara de feijão-preto cozido", "1/2 xícara de milho", "Tomate, cominho e coentro"],
       "pantryKeys": ["pimentao", "quinoa", "feijao", "milho", "tomate"],
       "steps": [
@@ -3757,7 +3777,7 @@
       "id": "tomate-recheado-arroz", "name": "Tomate recheado com arroz e ervas",
       "description": "Tomates firmes recheados com arroz, azeitonas e ervas frescas.",
       "category": "Vegetarianas", "mainIngredient": "Tomate", "minutes": 20, "temperature": 180, "servings": 4, "calories": 178,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 tomates grandes firmes", "1 xícara de arroz cozido", "2 colheres (sopa) de azeitonas picadas", "Salsinha e cebolinha", "Azeite, sal e pimenta"],
       "pantryKeys": ["tomate", "arroz", "azeitona", "azeite"],
       "steps": [
@@ -3780,7 +3800,7 @@
         { "instruction": "Retire os talos e rasgue as folhas em pedaços grandes; seque completamente.", "minutes": 0 },
         { "instruction": "Massageie com azeite, gergelim, alho em pó e pouco sal.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 180°C.", "minutes": 3 },
-        { "instruction": "Asse em pequenos lotes, observando de perto para as folhas não queimarem.", "minutes": 9 },
+        { "instruction": "Asse em pequenos lotes, observando de perto para as folhas não queimarem. Agite o cesto na metade do tempo.", "minutes": 9 },
         { "instruction": "Deixe esfriar no cesto para ficarem crocantes.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": ["GERGELIM"]
@@ -3796,7 +3816,7 @@
         { "instruction": "Corte cada espiga no sentido do comprimento em quatro tiras usando faca firme.", "minutes": 0 },
         { "instruction": "Misture azeite, páprica, raspas de limão, sal e pimenta e pincele o milho.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse as tiras até as pontas curvarem e os grãos ficarem dourados.", "minutes": 15 },
+        { "instruction": "Asse as tiras até as pontas curvarem e os grãos ficarem dourados. Vire na metade do tempo.", "minutes": 15 },
         { "instruction": "Esprema limão por cima e sirva quente.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": [], "allergens": []
@@ -3869,7 +3889,7 @@
       "id": "chuchu-gratinado", "name": "Chuchu gratinado com ervas",
       "description": "Fatias de chuchu cobertas com molho cremoso e queijo tostado.",
       "category": "Vegetarianas", "mainIngredient": "Chuchu", "minutes": 23, "temperature": 180, "servings": 4, "calories": 188,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 chuchus cozidos em fatias", "1/2 xícara de creme de leite", "1 colher (sopa) de farinha de trigo", "50 g de queijo ralado", "Noz-moscada, sal e pimenta"],
       "pantryKeys": ["chuchu", "leite", "farinha", "queijo"],
       "steps": [
@@ -3901,7 +3921,7 @@
       "id": "portobello-alho-balsamico", "name": "Portobello com alho e balsâmico",
       "description": "Cogumelos portobello assados com alho, ervas e toque de vinagre balsâmico.",
       "category": "Vegetarianas", "mainIngredient": "Cogumelo", "minutes": 16, "temperature": 190, "servings": 3, "calories": 128,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 cogumelos portobello", "1 colher (sopa) de azeite", "1 dente de alho", "1 colher (chá) de vinagre balsâmico", "Tomilho, sal e pimenta"],
       "pantryKeys": ["cogumelo", "azeite", "alho", "vinagre", "tomilho"],
       "steps": [
@@ -3933,7 +3953,7 @@
       "id": "biscoito-polvilho", "name": "Biscoito de polvilho",
       "description": "Biscoitos leves e ocos, com casca crocante e interior delicado.",
       "category": "Lanches", "mainIngredient": "Polvilho", "minutes": 22, "temperature": 180, "servings": 6, "calories": 196,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de polvilho azedo", "1 ovo", "1/3 xícara de leite quente", "1 colher (sopa) de óleo", "Sal"],
       "pantryKeys": ["polvilho", "ovo", "leite", "oleo"],
       "steps": [
@@ -3949,7 +3969,7 @@
       "id": "pao-integral-sementes", "name": "Pão integral com sementes",
       "description": "Pãezinhos integrais com sementes tostadas e miolo macio.",
       "category": "Café da manhã", "mainIngredient": "Farinha", "minutes": 30, "temperature": 170, "servings": 6, "calories": 284,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha integral", "1 xícara de farinha de trigo", "1 colher (chá) de fermento biológico", "1 colher (sopa) de sementes de girassol", "Água morna, azeite e sal"],
       "pantryKeys": ["farinha", "sementes", "azeite"],
       "steps": [
@@ -4045,7 +4065,7 @@
       "id": "lasanha-rolinhos", "name": "Rolinhos de lasanha",
       "description": "Massa recheada com ricota e espinafre, gratinada em porções individuais.",
       "category": "Lanches", "mainIngredient": "Massa", "minutes": 26, "temperature": 180, "servings": 4, "calories": 324,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["8 folhas de massa de lasanha de trigo cozida", "150 g de ricota", "1 xícara de espinafre", "1/2 xícara de molho de tomate", "Muçarela e orégano"],
       "pantryKeys": ["massa", "farinha", "queijo", "espinafre", "tomate"],
       "steps": [
@@ -4061,7 +4081,7 @@
       "id": "cestinha-tortilha-ovo", "name": "Cestinha de tortilha com ovo",
       "description": "Tortilhas assadas em forminhas com ovo, feijão e tomate.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 16, "temperature": 180, "servings": 4, "calories": 226,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 tortilhas de milho pequenas", "4 ovos", "1/2 xícara de feijão-preto cozido", "1 tomate picado", "Coentro, sal e pimenta"],
       "pantryKeys": ["milho", "ovo", "feijao", "tomate", "coentro"],
       "steps": [
@@ -4100,7 +4120,7 @@
         { "instruction": "Refogue palmito, cebola, azeitonas e salsinha e deixe esfriar.", "minutes": 0 },
         { "instruction": "Envolva porções do recheio com a mandioca e modele coxinhas pequenas.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Pincele azeite, passe em flocos de milho triturados e asse até dourarem.", "minutes": 21 },
+        { "instruction": "Pincele azeite, passe em flocos de milho triturados e asse até dourarem. Vire com cuidado na metade do tempo.", "minutes": 21 },
         { "instruction": "Sirva com molho de pimenta.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": []
@@ -4125,7 +4145,7 @@
       "id": "pao-cebola", "name": "Pão de cebola",
       "description": "Pãezinhos macios com cebola dourada e ervas incorporadas à massa.",
       "category": "Café da manhã", "mainIngredient": "Farinha", "minutes": 28, "temperature": 170, "servings": 6, "calories": 278,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de farinha de trigo", "1 cebola pequena refogada", "1 ovo", "1/2 xícara de leite morno", "Fermento, manteiga e sal"],
       "pantryKeys": ["farinha", "cebola", "ovo", "leite", "manteiga"],
       "steps": [
@@ -4141,7 +4161,7 @@
       "id": "tartelete-ratatouille", "name": "Tartelete de ratatouille",
       "description": "Mini tortas de massa folhada com abobrinha, berinjela e tomate.",
       "category": "Lanches", "mainIngredient": "Legumes", "minutes": 20, "temperature": 190, "servings": 4, "calories": 258,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "1/2 abobrinha", "1/2 berinjela", "1 tomate", "Azeite, tomilho e sal"],
       "pantryKeys": ["farinha", "abobrinha", "berinjela", "tomate", "azeite"],
       "steps": [
@@ -4189,7 +4209,7 @@
       "id": "palitos-queijo-gergelim", "name": "Palitos de queijo com gergelim",
       "description": "Palitos de massa folhada recheados com queijo e cobertos com sementes.",
       "category": "Lanches", "mainIngredient": "Queijo", "minutes": 16, "temperature": 190, "servings": 4, "calories": 298,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "100 g de queijo meia-cura", "1 gema", "1 colher (sopa) de gergelim", "Pimenta-do-reino"],
       "pantryKeys": ["farinha", "queijo", "ovo", "gergelim"],
       "steps": [
@@ -4205,7 +4225,7 @@
       "id": "mini-quiche-espinafre-tomate", "name": "Mini quiche de espinafre e tomate",
       "description": "Quiches individuais com espinafre, tomate-cereja e recheio de ovos.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 24, "temperature": 170, "servings": 4, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 discos pequenos de massa de farinha de trigo", "2 ovos", "1/3 xícara de creme de leite", "Espinafre e tomate-cereja", "Queijo, sal e noz-moscada"],
       "pantryKeys": ["farinha", "ovo", "leite", "espinafre", "tomate", "queijo"],
       "steps": [
@@ -4221,7 +4241,7 @@
       "id": "enroladinho-linguica-folhada", "name": "Enroladinho de linguiça folhada",
       "description": "Linguiça temperada envolta em massa folhada, assada até ficar crocante.",
       "category": "Lanches", "mainIngredient": "Linguiça", "minutes": 20, "temperature": 190, "servings": 6, "calories": 328,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 linguiças finas", "1 folha de massa folhada de trigo com manteiga", "1 gema", "Mostarda", "Gergelim opcional"],
       "pantryKeys": ["linguica", "farinha", "manteiga", "ovo", "mostarda"],
       "steps": [
@@ -4236,15 +4256,16 @@
     {
       "id": "patacon-recheado-carne", "name": "Patacón recheado com carne",
       "description": "Copinhos crocantes de banana-da-terra com carne desfiada e pico de gallo.",
-      "category": "Lanches", "mainIngredient": "Banana", "minutes": 26, "temperature": 190, "servings": 4, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "category": "Lanches", "mainIngredient": "Banana", "minutes": 21, "temperature": 190, "servings": 4, "calories": 286,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 bananas-da-terra verdes", "250 g de carne cozida e desfiada", "1 tomate", "1/4 de cebola roxa", "Coentro, limão e azeite"],
       "pantryKeys": ["banana", "carne", "tomate", "cebola", "limao"],
       "steps": [
-        { "instruction": "Corte as bananas em rodelas grossas e asse até começarem a amaciar.", "minutes": 0 },
-        { "instruction": "Achate cada rodela formando copinhos e recheie com carne desfiada.", "minutes": 0 },
+        { "instruction": "Corte as bananas em rodelas grossas e pincele azeite.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Volte ao cesto até as bordas ficarem crocantes e o recheio aquecer.", "minutes": 23 },
+        { "instruction": "Asse as rodelas até começarem a amaciar.", "minutes": 10 },
+        { "instruction": "Achate cada rodela formando copinhos e recheie com a carne desfiada.", "minutes": 0 },
+        { "instruction": "Volte ao cesto até as bordas ficarem crocantes e o recheio aquecer.", "minutes": 8 },
         { "instruction": "Finalize com tomate, cebola, coentro e limão.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": []
@@ -4253,7 +4274,7 @@
       "id": "bolo-mandioca-coco", "name": "Bolo de mandioca com coco",
       "description": "Bolo úmido de mandioca ralada com coco, dourado nas bordas.",
       "category": "Doces", "mainIngredient": "Mandioca", "minutes": 25, "temperature": 160, "servings": 8, "calories": 310,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["500 g de mandioca crua ralada", "2 ovos", "1/2 lata de leite condensado", "1/2 xícara de coco ralado", "2 colheres (sopa) de manteiga"],
       "pantryKeys": ["mandioca", "ovo", "leite", "coco", "manteiga"],
       "steps": [
@@ -4269,7 +4290,7 @@
       "id": "tartelete-creme-limao", "name": "Tartelete de creme de limão",
       "description": "Mini tortas com base amanteigada e recheio azedinho de limão.",
       "category": "Doces", "mainIngredient": "Limão", "minutes": 18, "temperature": 180, "servings": 6, "calories": 286,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "60 g de manteiga", "1 ovo", "Suco de 2 limões", "Açúcar e raspas de limão"],
       "pantryKeys": ["farinha", "manteiga", "ovo", "limao"],
       "steps": [
@@ -4285,7 +4306,7 @@
       "id": "pessego-baunilha-ricota", "name": "Pêssego assado com baunilha e ricota",
       "description": "Metades de pêssego caramelizadas com baunilha e servidas com ricota fresca.",
       "category": "Doces", "mainIngredient": "Pêssego", "minutes": 18, "temperature": 180, "servings": 4, "calories": 172,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 pêssegos maduros firmes", "2 colheres (sopa) de mel", "1/2 colher (chá) de baunilha", "80 g de ricota", "Raspas de limão"],
       "pantryKeys": ["pessego", "mel", "queijo", "limao"],
       "steps": [
@@ -4308,7 +4329,7 @@
         { "instruction": "Misture farinha, açúcar e fermento biológico em uma tigela.", "minutes": 0 },
         { "instruction": "Junte ovo, leite morno e manteiga e sove até obter uma massa macia.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 180°C.", "minutes": 3 },
-        { "instruction": "Deixe crescer, modele anéis pequenos e asse em lotes até dourarem.", "minutes": 21 },
+        { "instruction": "Deixe crescer, modele anéis pequenos e asse em lotes até dourarem. Vire com cuidado na metade do tempo.", "minutes": 21 },
         { "instruction": "Pincele manteiga derretida e passe em açúcar com canela.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": ["DOCES"], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -4317,7 +4338,7 @@
       "id": "biscoito-amanteigado-limao", "name": "Biscoito amanteigado de limão",
       "description": "Biscoitinhos delicados com manteiga e raspas cítricas para acompanhar o café.",
       "category": "Doces", "mainIngredient": "Farinha", "minutes": 16, "temperature": 160, "servings": 10, "calories": 124,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "70 g de manteiga", "1/3 xícara de açúcar", "Raspas de 1 limão", "Baunilha e pitada de sal"],
       "pantryKeys": ["farinha", "manteiga", "limao"],
       "steps": [
@@ -4333,7 +4354,7 @@
       "id": "alfajor-maizena", "name": "Alfajor de maizena",
       "description": "Biscoitos macios recheados com doce de leite e passados em coco.",
       "category": "Doces", "mainIngredient": "Amido", "minutes": 18, "temperature": 170, "servings": 8, "calories": 226,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1/2 xícara de amido de milho", "1/2 xícara de farinha de trigo", "1 ovo", "60 g de manteiga", "Doce de leite e coco ralado"],
       "pantryKeys": ["amido", "farinha", "ovo", "manteiga", "leite", "coco"],
       "steps": [
@@ -4349,7 +4370,7 @@
       "id": "cookie-pacoca", "name": "Cookie de paçoca",
       "description": "Cookies macios com amendoim torrado e pedaços de paçoca.",
       "category": "Doces", "mainIngredient": "Amendoim", "minutes": 18, "temperature": 170, "servings": 8, "calories": 216,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1 ovo", "1/3 xícara de pasta de amendoim", "2 paçocas esfareladas", "Açúcar mascavo e fermento"],
       "pantryKeys": ["farinha", "ovo", "amendoim"],
       "steps": [
@@ -4365,7 +4386,7 @@
       "id": "figo-mel-ricota", "name": "Figo assado com mel e ricota",
       "description": "Figos maduros aquecidos com mel e servidos sobre ricota cremosa.",
       "category": "Doces", "mainIngredient": "Figo", "minutes": 12, "temperature": 180, "servings": 4, "calories": 168,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["6 figos maduros", "2 colheres (sopa) de mel", "100 g de ricota", "Raspas de limão", "Tomilho fresco"],
       "pantryKeys": ["figo", "mel", "queijo", "limao", "tomilho"],
       "steps": [
@@ -4380,15 +4401,16 @@
     {
       "id": "tortinha-chocolate-cafe", "name": "Tortinha de chocolate e café",
       "description": "Mini tortas com ganache de chocolate amargo e toque de café.",
-      "category": "Doces", "mainIngredient": "Chocolate", "minutes": 20, "temperature": 170, "servings": 6, "calories": 312,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "category": "Doces", "mainIngredient": "Chocolate", "minutes": 18, "temperature": 170, "servings": 6, "calories": 312,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 bases pequenas de massa de farinha de trigo", "100 g de chocolate meio amargo", "1/3 xícara de creme de leite", "1 colher (chá) de café solúvel", "1 ovo e açúcar"],
       "pantryKeys": ["farinha", "chocolate", "leite", "cafe", "ovo"],
       "steps": [
         { "instruction": "Forre forminhas com as bases de massa e fure o fundo com um garfo.", "minutes": 0 },
-        { "instruction": "Asse as bases até ficarem douradas e prepare o recheio derretendo chocolate com creme e café.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 170°C.", "minutes": 3 },
-        { "instruction": "Recheie as bases e asse brevemente até o centro começar a firmar.", "minutes": 17 },
+        { "instruction": "Asse as bases até começarem a dourar.", "minutes": 7 },
+        { "instruction": "Derreta o chocolate com o creme e o café; junte o ovo e o açúcar.", "minutes": 0 },
+        { "instruction": "Recheie as bases e asse até o centro começar a firmar.", "minutes": 8 },
         { "instruction": "Deixe esfriar antes de desenformar.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": ["DOCES"], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -4397,7 +4419,7 @@
       "id": "bolo-abobora-especiarias", "name": "Bolo de abóbora com especiarias",
       "description": "Bolo úmido de abóbora com canela e noz-moscada em forma pequena.",
       "category": "Doces", "mainIngredient": "Abóbora", "minutes": 22, "temperature": 160, "servings": 6, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de purê de abóbora", "1 ovo", "1 xícara de farinha de trigo", "1/2 xícara de açúcar mascavo", "Canela, noz-moscada e fermento"],
       "pantryKeys": ["abobora", "ovo", "farinha", "canela"],
       "steps": [
@@ -4413,7 +4435,7 @@
       "id": "smores-ramequim", "name": "S'mores de ramequim",
       "description": "Chocolate derretido com marshmallow tostado sobre uma base crocante de biscoito.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 12, "temperature": 180, "servings": 4, "calories": 284,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["100 g de biscoito tipo maisena", "100 g de chocolate ao leite", "12 marshmallows", "1 colher (sopa) de manteiga"],
       "pantryKeys": ["biscoito", "chocolate", "manteiga"],
       "steps": [
@@ -4429,7 +4451,7 @@
       "id": "galette-ameixa", "name": "Galette de ameixa",
       "description": "Massa rústica dobrada sobre ameixas maduras com açúcar e canela.",
       "category": "Doces", "mainIngredient": "Ameixa", "minutes": 20, "temperature": 180, "servings": 6, "calories": 268,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 disco de massa de farinha de trigo", "4 ameixas maduras", "2 colheres (sopa) de açúcar", "1 colher (chá) de manteiga", "Canela e raspas de limão"],
       "pantryKeys": ["farinha", "ameixa", "acucar", "manteiga", "limao"],
       "steps": [
@@ -4445,7 +4467,7 @@
       "id": "blondie-chocolate-branco", "name": "Blondie de chocolate branco",
       "description": "Quadradinhos macios de chocolate branco com bordas douradas.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 18, "temperature": 160, "servings": 8, "calories": 312,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["100 g de chocolate branco", "60 g de manteiga", "1 ovo", "1/2 xícara de farinha de trigo", "Açúcar mascavo e baunilha"],
       "pantryKeys": ["chocolate", "manteiga", "ovo", "farinha"],
       "steps": [
@@ -4461,7 +4483,7 @@
       "id": "bolo-batata-doce-coco", "name": "Bolo de batata-doce e coco",
       "description": "Bolo úmido de batata-doce com coco ralado e aroma de canela.",
       "category": "Doces", "mainIngredient": "Batata-doce", "minutes": 24, "temperature": 170, "servings": 6, "calories": 246,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de batata-doce cozida e amassada", "2 ovos", "1/2 xícara de bebida vegetal de coco", "1/2 xícara de polvilho doce", "Coco ralado, açúcar e canela"],
       "pantryKeys": ["batata-doce", "ovo", "coco", "polvilho", "canela"],
       "steps": [
@@ -4477,7 +4499,7 @@
       "id": "folhado-morango-chocolate", "name": "Folhado de morango e chocolate",
       "description": "Massa folhada crocante com morangos e chocolate derretido.",
       "category": "Doces", "mainIngredient": "Morango", "minutes": 16, "temperature": 190, "servings": 6, "calories": 246,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "150 g de morangos", "60 g de chocolate ao leite", "1 gema", "Açúcar para polvilhar"],
       "pantryKeys": ["farinha", "morango", "chocolate", "ovo"],
       "steps": [
@@ -4493,7 +4515,7 @@
       "id": "creme-brulee", "name": "Crème brûlée na Air Fryer",
       "description": "Creme de baunilha aveludado em ramequins com cobertura fina de açúcar caramelizado.",
       "category": "Doces", "mainIngredient": "Leite", "minutes": 25, "temperature": 160, "servings": 4, "calories": 302,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de creme de leite", "3 gemas", "1/4 xícara de açúcar", "1 colher (chá) de baunilha", "Açúcar para caramelizar"],
       "pantryKeys": ["leite", "ovo", "acucar", "baunilha"],
       "steps": [
@@ -4509,7 +4531,7 @@
       "id": "quindim", "name": "Quindim de coco",
       "description": "Docinhos brilhantes de coco e gemas, assados em forminhas individuais.",
       "category": "Doces", "mainIngredient": "Coco", "minutes": 20, "temperature": 170, "servings": 8, "calories": 186,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 gemas", "1 xícara de coco ralado", "3/4 xícara de açúcar", "1 colher (sopa) de manteiga", "Água para banho-maria"],
       "pantryKeys": ["ovo", "coco", "acucar", "manteiga"],
       "steps": [
@@ -4525,7 +4547,7 @@
       "id": "pao-mel-especiarias", "name": "Pão de mel com especiarias",
       "description": "Bolinhos de mel e especiarias com cobertura fina de chocolate.",
       "category": "Doces", "mainIngredient": "Mel", "minutes": 20, "temperature": 170, "servings": 6, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de farinha de trigo", "1/3 xícara de mel", "1 ovo", "1/3 xícara de leite", "Canela, cravo, cacau e fermento"],
       "pantryKeys": ["farinha", "mel", "ovo", "leite", "chocolate"],
       "steps": [
@@ -4541,7 +4563,7 @@
       "id": "pamonha-doce-airfryer", "name": "Pamonha doce assada",
       "description": "Porções de milho fresco e coco assadas em ramequins com textura macia.",
       "category": "Doces", "mainIngredient": "Milho", "minutes": 24, "temperature": 170, "servings": 6, "calories": 210,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 xícaras de milho verde", "2 ovos", "1/2 xícara de bebida vegetal de coco", "1/3 xícara de açúcar", "1 colher (sopa) de óleo de coco e canela"],
       "pantryKeys": ["milho", "ovo", "coco", "acucar", "canela"],
       "steps": [
@@ -4556,16 +4578,16 @@
     {
       "id": "tortinha-frutas-vermelhas", "name": "Tortinha de frutas vermelhas",
       "description": "Mini tortas crocantes com frutas vermelhas e creme leve de baunilha.",
-      "category": "Doces", "mainIngredient": "Frutas vermelhas", "minutes": 20, "temperature": 180, "servings": 6, "calories": 278,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "category": "Doces", "mainIngredient": "Frutas vermelhas", "minutes": 12, "temperature": 180, "servings": 6, "calories": 278,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 bases de massa de farinha de trigo", "1 xícara de frutas vermelhas", "1/2 xícara de creme de confeiteiro", "1 colher (sopa) de açúcar", "Raspas de limão"],
       "pantryKeys": ["farinha", "frutas", "leite", "ovo", "limao"],
       "steps": [
-        { "instruction": "Acomode as bases em forminhas e lave e seque as frutas.", "minutes": 0 },
-        { "instruction": "Asse as bases até dourarem e deixe esfriar completamente.", "minutes": 0 },
+        { "instruction": "Acomode as bases em forminhas, fure o fundo com um garfo e lave e seque as frutas.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 180°C.", "minutes": 3 },
-        { "instruction": "Recheie com creme de baunilha e cubra com frutas vermelhas e raspas de limão.", "minutes": 17 },
-        { "instruction": "Sirva logo após montar para preservar a massa crocante.", "minutes": 0 }
+        { "instruction": "Asse as bases até dourarem.", "minutes": 9 },
+        { "instruction": "Deixe esfriar completamente e recheie com o creme de confeiteiro.", "minutes": 0 },
+        { "instruction": "Cubra com frutas vermelhas, açúcar e raspas de limão e sirva logo.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": ["DOCES"], "allergens": ["GLUTEN", "LEITE", "OVO"]
     },
@@ -4580,7 +4602,7 @@
         { "instruction": "Amasse as batatas cozidas deixando alguns pedaços para dar textura.", "minutes": 0 },
         { "instruction": "Refogue cebola e especiarias, junte ervilhas e batata e deixe o recheio esfriar.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Recheie as folhas formando triângulos, pincele azeite e asse até dourar.", "minutes": 19 },
+        { "instruction": "Recheie as folhas formando triângulos, pincele azeite e asse até dourar. Vire com cuidado na metade do tempo.", "minutes": 19 },
         { "instruction": "Deixe descansar por 2 minutos antes de servir.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN"]
@@ -4589,7 +4611,7 @@
       "id": "jalapeno-poppers", "name": "Jalapeño poppers com bacon",
       "description": "Pimentas recheadas com cream cheese e cobertas com bacon crocante.",
       "category": "Lanches", "mainIngredient": "Pimenta", "minutes": 18, "temperature": 190, "servings": 4, "calories": 286,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["8 pimentas jalapeño", "100 g de cream cheese", "50 g de cheddar ralado", "4 fatias de bacon", "Páprica e pimenta-do-reino"],
       "pantryKeys": ["pimenta", "queijo", "bacon", "paprica"],
       "steps": [
@@ -4612,7 +4634,7 @@
         { "instruction": "Cozinhe o ravioli por 2 minutos menos que o indicado e escorra bem.", "minutes": 0 },
         { "instruction": "Passe no ovo batido e cubra com farinha panko pressionando levemente.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Borrife azeite e asse em uma camada até ficarem dourados e crocantes.", "minutes": 15 },
+        { "instruction": "Borrife azeite e asse em uma camada até ficarem dourados e crocantes. Vire na metade do tempo.", "minutes": 15 },
         { "instruction": "Sirva com molho de tomate aquecido e parmesão.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -4628,7 +4650,7 @@
         { "instruction": "Salteie o espinafre até murchar e esprema para retirar o líquido.", "minutes": 0 },
         { "instruction": "Misture com feta esfarelado, ovo, endro e cebolinha.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Recheie as folhas filo, dobre em triângulos, pincele azeite e asse até dourar.", "minutes": 15 },
+        { "instruction": "Recheie as folhas filo, dobre em triângulos, pincele azeite e asse até dourar. Vire com cuidado na metade do tempo.", "minutes": 15 },
         { "instruction": "Sirva morno com limão.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -4637,7 +4659,7 @@
       "id": "batata-hasselback", "name": "Batata hasselback com alho",
       "description": "Batatas fatiadas em leque com manteiga de alho e alecrim.",
       "category": "Batatas", "mainIngredient": "Batata", "minutes": 28, "temperature": 200, "servings": 4, "calories": 232,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 batatas médias", "2 colheres (sopa) de manteiga", "2 dentes de alho", "Alecrim fresco", "Sal e pimenta"],
       "pantryKeys": ["batata", "manteiga", "alho", "alecrim"],
       "steps": [
@@ -4669,7 +4691,7 @@
       "id": "berinjela-parmegiana-stack", "name": "Berinjela à parmegiana em camadas",
       "description": "Rodelas empanadas com molho de tomate e queijo gratinado em porções individuais.",
       "category": "Vegetarianas", "mainIngredient": "Berinjela", "minutes": 24, "temperature": 190, "servings": 4, "calories": 264,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 berinjela grande", "1 ovo", "1/2 xícara de farinha panko", "1/2 xícara de molho de tomate", "80 g de queijo muçarela e parmesão"],
       "pantryKeys": ["berinjela", "ovo", "farinha", "tomate", "queijo"],
       "steps": [
@@ -4692,7 +4714,7 @@
         { "instruction": "Seque as salsichas e espete palitos curtos de madeira.", "minutes": 0 },
         { "instruction": "Misture fubá, farinha, ovo, leite, fermento e sal até formar uma massa espessa.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Cubra as salsichas com massa e asse em lotes até crescer e dourar.", "minutes": 17 },
+        { "instruction": "Cubra as salsichas com massa e asse em lotes até crescer e dourar. Vire na metade do tempo.", "minutes": 17 },
         { "instruction": "Sirva com mostarda e ketchup.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["GLUTEN", "LEITE", "OVO"]
@@ -4700,15 +4722,16 @@
     {
       "id": "batata-doce-feijao-preto", "name": "Batata-doce com feijão-preto",
       "description": "Batatas assadas recheadas com feijão-preto, milho, abacate e pico de gallo.",
-      "category": "Fit", "mainIngredient": "Batata-doce", "minutes": 22, "temperature": 200, "servings": 2, "calories": 286,
+      "category": "Fit", "mainIngredient": "Batata-doce", "minutes": 42, "temperature": 200, "servings": 2, "calories": 286,
       "difficulty": "Intermediário", "preheat": true, "turn": true,
       "ingredients": ["2 batatas-doces médias", "1/2 xícara de feijão-preto cozido", "1/4 xícara de milho", "1/2 abacate", "Tomate, coentro e limão"],
       "pantryKeys": ["batata-doce", "feijao", "milho", "abacate", "tomate"],
       "steps": [
         { "instruction": "Fure as batatas-doces com um garfo e seque a casca.", "minutes": 0 },
-        { "instruction": "Asse até ficarem macias, abra no comprimento e solte a polpa com um garfo.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Recheie com feijão e milho e volte ao cesto para aquecer por igual.", "minutes": 19 },
+        { "instruction": "Asse as batatas-doces até ficarem macias. Vire na metade do tempo.", "minutes": 35 },
+        { "instruction": "Abra no comprimento, solte a polpa com um garfo e recheie com feijão e milho.", "minutes": 0 },
+        { "instruction": "Volte ao cesto para aquecer por igual.", "minutes": 4 },
         { "instruction": "Finalize com abacate, tomate, coentro e limão.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": []
@@ -4780,15 +4803,15 @@
     {
       "id": "batata-skins-bacon", "name": "Casca de batata com bacon",
       "description": "Cascas de batata recheadas com bacon crocante, cheddar e cebolinha.",
-      "category": "Lanches", "mainIngredient": "Batata", "minutes": 24, "temperature": 200, "servings": 4, "calories": 318,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "category": "Lanches", "mainIngredient": "Batata", "minutes": 11, "temperature": 200, "servings": 4, "calories": 318,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["4 batatas médias assadas", "80 g de bacon em cubos", "60 g de queijo cheddar", "2 colheres (sopa) de creme azedo", "Cebolinha e pimenta"],
       "pantryKeys": ["batata", "bacon", "queijo", "leite", "cebolinha"],
       "steps": [
-        { "instruction": "Asse as batatas até macias, corte ao meio e retire parte da polpa deixando uma borda.", "minutes": 0 },
-        { "instruction": "Doure o bacon e distribua nas cascas com queijo cheddar.", "minutes": 0 },
+        { "instruction": "Corte as batatas já assadas ao meio e retire parte da polpa deixando uma borda.", "minutes": 0 },
+        { "instruction": "Doure o bacon em uma frigideira e distribua nas cascas com o queijo cheddar.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse novamente até a casca ficar firme e o queijo derreter.", "minutes": 21 },
+        { "instruction": "Asse até a casca ficar firme e o queijo derreter.", "minutes": 8 },
         { "instruction": "Finalize com creme azedo, cebolinha e pimenta.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["LEITE"]
@@ -4797,7 +4820,7 @@
       "id": "pesto-pinwheels", "name": "Folhados de pesto",
       "description": "Espirais de massa folhada com pesto e queijo parmesão.",
       "category": "Lanches", "mainIngredient": "Massa", "minutes": 16, "temperature": 190, "servings": 6, "calories": 248,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 folha de massa folhada de trigo", "3 colheres (sopa) de pesto com parmesão", "2 colheres (sopa) de queijo ralado", "1 gema", "Pimenta-do-reino"],
       "pantryKeys": ["farinha", "queijo", "ovo"],
       "steps": [
@@ -4813,7 +4836,7 @@
       "id": "flor-abobrinha-ricota", "name": "Flor de abobrinha com ricota",
       "description": "Flores de abobrinha recheadas com ricota e ervas e envolvidas em massa leve.",
       "category": "Vegetarianas", "mainIngredient": "Abobrinha", "minutes": 22, "temperature": 180, "servings": 4, "calories": 226,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["8 flores de abobrinha", "120 g de ricota", "1 ovo", "1/3 xícara de farinha de trigo", "Manjericão, sal e pimenta"],
       "pantryKeys": ["abobrinha", "queijo", "ovo", "farinha", "manjericao"],
       "steps": [
@@ -4829,7 +4852,7 @@
       "id": "mini-pot-pie-frango", "name": "Mini torta cremosa de frango",
       "description": "Tortinhas individuais de frango e legumes com tampa folhada.",
       "category": "Lanches", "mainIngredient": "Frango", "minutes": 30, "temperature": 180, "servings": 4, "calories": 326,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["250 g de frango cozido e desfiado", "1/2 xícara de ervilhas e cenoura", "1/2 xícara de leite", "1 colher (sopa) de farinha", "Massa folhada de trigo e manteiga"],
       "pantryKeys": ["frango", "ervilha", "cenoura", "leite", "farinha", "manteiga"],
       "steps": [
@@ -4861,7 +4884,7 @@
       "id": "tamaras-bacon-gorgonzola", "name": "Tâmaras com bacon e gorgonzola",
       "description": "Tâmaras macias recheadas com queijo azul e envolvidas em bacon.",
       "category": "Lanches", "mainIngredient": "Tâmara", "minutes": 14, "temperature": 180, "servings": 4, "calories": 286,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["12 tâmaras sem caroço", "50 g de queijo gorgonzola", "6 fatias finas de bacon", "Pimenta-do-reino"],
       "pantryKeys": ["tamara", "queijo", "bacon"],
       "steps": [
@@ -4877,7 +4900,7 @@
       "id": "pretzel-bites", "name": "Bites de pretzel",
       "description": "Pedacinhos de massa de pretzel com sal grosso e manteiga derretida.",
       "category": "Lanches", "mainIngredient": "Farinha", "minutes": 18, "temperature": 190, "servings": 6, "calories": 236,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["300 g de massa de pretzel de farinha de trigo", "1 colher (sopa) de manteiga", "Sal grosso", "Mostarda para acompanhar"],
       "pantryKeys": ["farinha", "manteiga", "mostarda"],
       "steps": [
@@ -4973,7 +4996,7 @@
       "id": "wellington-bites", "name": "Bocados de filé Wellington",
       "description": "Cubos de filé com duxelles de cogumelos envoltos em massa folhada.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 24, "temperature": 190, "servings": 4, "calories": 368,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["300 g de filé mignon em cubos", "150 g de cogumelos picados", "1 folha de massa folhada de trigo", "1 colher (chá) de manteiga", "1 gema, mostarda e sal"],
       "pantryKeys": ["carne", "cogumelo", "farinha", "manteiga", "ovo"],
       "steps": [
@@ -4989,7 +5012,7 @@
       "id": "pimentao-carne-recheado", "name": "Pimentão recheado com carne",
       "description": "Pimentões assados com carne moída, arroz e molho de tomate.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 28, "temperature": 180, "servings": 4, "calories": 296,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 pimentões grandes", "300 g de carne moída refogada", "1/2 xícara de arroz cozido", "1/2 xícara de molho de tomate", "Cebola, orégano e sal"],
       "pantryKeys": ["pimentao", "carne", "arroz", "tomate", "cebola"],
       "steps": [
@@ -5053,7 +5076,7 @@
       "id": "robalo-alcaparras", "name": "Robalo com alcaparras e limão",
       "description": "Filés de robalo com alcaparras, limão e ervas frescas.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 16, "temperature": 180, "servings": 2, "calories": 282,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de robalo", "1 colher (chá) de azeite", "1 colher (sopa) de alcaparras", "Suco e raspas de limão", "Salsinha, sal e pimenta"],
       "pantryKeys": ["peixe", "azeite", "alcaparras", "limao", "salsinha"],
       "steps": [
@@ -5069,7 +5092,7 @@
       "id": "vieiras-alho-manteiga", "name": "Vieiras com alho e manteiga",
       "description": "Vieiras douradas rapidamente em manteiga de alho e limão.",
       "category": "Peixes", "mainIngredient": "Vieira", "minutes": 12, "temperature": 200, "servings": 2, "calories": 246,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["300 g de vieiras limpas", "1 colher (sopa) de manteiga", "1 dente de alho", "Suco de 1/2 limão", "Salsinha, sal e pimenta"],
       "pantryKeys": ["vieira", "manteiga", "alho", "limao", "salsinha"],
       "steps": [
@@ -5092,7 +5115,7 @@
         { "instruction": "Seque os tentáculos de polvo e corte os maiores em pedaços.", "minutes": 0 },
         { "instruction": "Misture com azeite, páprica, alho e uma pitada de sal.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse até as pontas tostarem e o polvo ficar quente sem ressecar.", "minutes": 13 },
+        { "instruction": "Asse até as pontas tostarem e o polvo ficar quente sem ressecar. Agite o cesto na metade do tempo.", "minutes": 13 },
         { "instruction": "Sirva com limão e salsinha.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": [], "allergens": ["MOLUSCOS"]
@@ -5101,7 +5124,7 @@
       "id": "camarao-pesto-tomate", "name": "Camarão ao pesto com tomate",
       "description": "Camarões e tomates-cereja envolvidos em pesto de manjericão.",
       "category": "Peixes", "mainIngredient": "Camarão", "minutes": 14, "temperature": 190, "servings": 3, "calories": 284,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["350 g de camarões grandes limpos", "2 colheres (sopa) de pesto com parmesão", "150 g de tomate-cereja", "1 colher (chá) de azeite", "Pimenta e limão"],
       "pantryKeys": ["camarao", "queijo", "tomate", "azeite", "limao"],
       "steps": [
@@ -5149,7 +5172,7 @@
       "id": "lula-recheada-arroz", "name": "Lula recheada com arroz e ervas",
       "description": "Lulas recheadas com arroz temperado e assadas até ficarem macias.",
       "category": "Peixes", "mainIngredient": "Lula", "minutes": 22, "temperature": 180, "servings": 3, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["6 tubos de lula limpos", "1 xícara de arroz cozido", "Tomate picado", "Salsinha e alho", "Azeite, sal e limão"],
       "pantryKeys": ["lula", "arroz", "tomate", "salsinha", "alho", "azeite"],
       "steps": [
@@ -5204,7 +5227,7 @@
         { "instruction": "Retire nervos aparentes dos corações e seque-os bem.", "minutes": 0 },
         { "instruction": "Misture com cebola, azeite, alho, orégano, limão, sal e pimenta.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse em uma camada mexendo na metade até dourar e cozinhar por completo.", "minutes": 19 },
+        { "instruction": "Asse em uma camada mexendo na metade até atingirem 74°C. Corte um coração para conferir: não pode haver partes cruas nem líquido avermelhado.", "minutes": 19 },
         { "instruction": "Finalize com limão e sirva quente.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": []
@@ -5213,7 +5236,7 @@
       "id": "cuscuz-paulista-airfryer", "name": "Cuscuz paulista na Air Fryer",
       "description": "Cuscuz úmido de milho com atum, ervilhas e tomate em forma pequena.",
       "category": "Acompanhamentos", "mainIngredient": "Milho", "minutes": 24, "temperature": 180, "servings": 6, "calories": 248,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de flocão de milho", "1 lata de atum escorrido", "1/2 xícara de ervilhas", "1 tomate picado", "1 ovo cozido, azeitonas e molho de tomate"],
       "pantryKeys": ["milho", "peixe", "ervilha", "tomate", "ovo", "azeitona"],
       "steps": [
@@ -5229,7 +5252,7 @@
       "id": "shakshuka-ramequins", "name": "Shakshuka em ramequins",
       "description": "Ovos assados sobre tomate, pimentão e páprica em porções individuais.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 16, "temperature": 180, "servings": 4, "calories": 186,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 ovos", "2 tomates picados", "1/2 pimentão", "1/2 cebola", "Cominho, páprica, azeite e salsinha"],
       "pantryKeys": ["ovo", "tomate", "pimentao", "cebola", "paprica"],
       "steps": [
@@ -5245,7 +5268,7 @@
       "id": "camarao-mini-moranga", "name": "Camarão na mini moranga",
       "description": "Mini abóboras recheadas com camarão cremoso e queijo gratinado.",
       "category": "Peixes", "mainIngredient": "Camarão", "minutes": 34, "temperature": 180, "servings": 3, "calories": 326,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 mini morangas", "300 g de camarões limpos", "1/3 xícara de requeijão", "1 tomate", "Alho, queijo ralado, sal e pimenta"],
       "pantryKeys": ["abobora", "camarao", "queijo", "tomate", "alho"],
       "steps": [
@@ -5261,7 +5284,7 @@
       "id": "quinoa-espinafre-feta", "name": "Quinoa com espinafre e feta",
       "description": "Quinoa assada em ramequins com espinafre, tomate e queijo feta.",
       "category": "Vegetarianas", "mainIngredient": "Quinoa", "minutes": 22, "temperature": 180, "servings": 4, "calories": 246,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 xícara de quinoa cozida", "1 xícara de espinafre", "80 g de queijo feta", "1 ovo", "Tomate-cereja, orégano e pimenta"],
       "pantryKeys": ["quinoa", "espinafre", "queijo", "ovo", "tomate"],
       "steps": [
@@ -5277,7 +5300,7 @@
       "id": "charuto-repolho-carne", "name": "Charuto de repolho com carne",
       "description": "Folhas de repolho recheadas com carne moída, arroz e ervas em molho de tomate.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 30, "temperature": 180, "servings": 4, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["8 folhas grandes de repolho", "250 g de carne moída", "1/2 xícara de arroz cozido", "1/2 xícara de molho de tomate", "Cebola, salsinha, sal e pimenta"],
       "pantryKeys": ["repolho", "carne", "arroz", "tomate", "cebola"],
       "steps": [
@@ -5293,7 +5316,7 @@
       "id": "paella-ramequim-frutos-mar", "name": "Paella de frutos do mar em ramequim",
       "description": "Arroz com açafrão, camarão, mexilhões e pimentão em porções individuais.",
       "category": "Peixes", "mainIngredient": "Frutos do mar", "minutes": 26, "temperature": 180, "servings": 4, "calories": 312,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de arroz cozido", "150 g de camarão limpo", "100 g de mexilhões cozidos", "1/2 pimentão", "Açafrão, alho, caldo e ervilhas"],
       "pantryKeys": ["arroz", "camarao", "mexilhao", "pimentao", "ervilha"],
       "steps": [
@@ -5309,7 +5332,7 @@
       "id": "polenta-cogumelo-cups", "name": "Copinhos de polenta com cogumelos",
       "description": "Bases de polenta crocante recheadas com cogumelos salteados e parmesão.",
       "category": "Acompanhamentos", "mainIngredient": "Milho", "minutes": 22, "temperature": 190, "servings": 4, "calories": 224,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["400 g de polenta firme fria", "150 g de cogumelos", "1 dente de alho", "2 colheres (sopa) de parmesão", "Azeite, tomilho e sal"],
       "pantryKeys": ["milho", "cogumelo", "alho", "queijo", "azeite"],
       "steps": [
@@ -5325,7 +5348,7 @@
       "id": "sufle-queijo-ervas", "name": "Suflê de queijo e ervas",
       "description": "Suflês individuais leves com queijo, cebolinha e uma superfície dourada.",
       "category": "Café da manhã", "mainIngredient": "Queijo", "minutes": 20, "temperature": 180, "servings": 4, "calories": 236,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 ovos separados", "1/2 xícara de leite", "1 colher (sopa) de farinha de trigo", "60 g de queijo ralado", "Cebolinha, noz-moscada e sal"],
       "pantryKeys": ["ovo", "leite", "farinha", "queijo", "cebolinha"],
       "steps": [
@@ -5341,7 +5364,7 @@
       "id": "arroz-forno-legumes", "name": "Arroz de forno com legumes",
       "description": "Arroz gratinado com brócolis, cenoura, milho e queijo em forma pequena.",
       "category": "Acompanhamentos", "mainIngredient": "Arroz", "minutes": 22, "temperature": 180, "servings": 4, "calories": 248,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de arroz cozido", "1 xícara de brócolis picado", "1/2 cenoura ralada", "1/2 xícara de milho", "1 ovo, queijo ralado e cebolinha"],
       "pantryKeys": ["arroz", "brocolis", "cenoura", "milho", "ovo", "queijo"],
       "steps": [
@@ -5364,7 +5387,7 @@
         { "instruction": "Corte as cenouras em pedaços diagonais e misture lentilhas cozidas com coentro.", "minutes": 0 },
         { "instruction": "Misture mostarda, azeite, vinagre, mel e sal para formar o vinagrete.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 180°C.", "minutes": 3 },
-        { "instruction": "Tempere a cenoura com azeite e asse até macia e tostada nas bordas.", "minutes": 19 },
+        { "instruction": "Tempere a cenoura com azeite e asse até macia e tostada nas bordas. Mexa na metade do tempo.", "minutes": 19 },
         { "instruction": "Junte cenoura ainda morna às lentilhas e envolva com o vinagrete.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": [], "allergens": []
@@ -5373,7 +5396,7 @@
       "id": "risoto-queijo-cenoura", "name": "Risoto de queijo com cenoura assada",
       "description": "Arroz cremoso com queijo e cenouras tostadas preparadas na Air Fryer.",
       "category": "Acompanhamentos", "mainIngredient": "Arroz", "minutes": 24, "temperature": 190, "servings": 4, "calories": 318,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de risoto de queijo já cozido", "2 cenouras", "1 colher (chá) de azeite", "Parmesão ralado", "Tomilho, sal e pimenta"],
       "pantryKeys": ["arroz", "cenoura", "azeite", "queijo", "tomilho"],
       "steps": [
@@ -5388,15 +5411,16 @@
     {
       "id": "sopa-cenoura-coco", "name": "Sopa de cenoura assada com coco",
       "description": "Cenouras assadas batidas com gengibre e bebida de coco para uma sopa aveludada.",
-      "category": "Fit", "mainIngredient": "Cenoura", "minutes": 28, "temperature": 200, "servings": 4, "calories": 186,
+      "category": "Fit", "mainIngredient": "Cenoura", "minutes": 29, "temperature": 200, "servings": 4, "calories": 186,
       "difficulty": "Intermediário", "preheat": true, "turn": true,
       "ingredients": ["700 g de cenoura", "1 cebola", "1 colher (chá) de gengibre", "1 xícara de bebida de coco", "Caldo de legumes, azeite e sal"],
       "pantryKeys": ["cenoura", "cebola", "gengibre", "coco", "azeite"],
       "steps": [
         { "instruction": "Corte cenouras e cebola em pedaços e misture com azeite e sal.", "minutes": 0 },
-        { "instruction": "Asse os legumes até macios e aromáticos; transfira para o liquidificador com gengibre.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Bata com caldo quente e bebida de coco até ficar lisa e aqueça em forma refratária no cesto.", "minutes": 25 },
+        { "instruction": "Asse os legumes em forma refratária até ficarem macios. Mexa na metade do tempo.", "minutes": 22 },
+        { "instruction": "Bata no liquidificador com gengibre, caldo quente e bebida de coco até ficar lisa.", "minutes": 0 },
+        { "instruction": "Volte à forma refratária e aqueça no cesto.", "minutes": 4 },
         { "instruction": "Ajuste o sal e sirva com coentro.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["FIT", "VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": []
@@ -5421,7 +5445,7 @@
       "id": "minipanetone-airfryer", "name": "Minipanetone na Air Fryer",
       "description": "Pãezinhos doces com frutas cristalizadas, raspas de laranja e baunilha.",
       "category": "Doces", "mainIngredient": "Farinha", "minutes": 34, "temperature": 160, "servings": 6, "calories": 318,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de farinha de trigo", "1 ovo", "1/2 xícara de leite morno", "Frutas cristalizadas e uvas-passas", "Açúcar, fermento, manteiga e raspas de laranja"],
       "pantryKeys": ["farinha", "ovo", "leite", "passas", "manteiga", "laranja"],
       "steps": [
@@ -5437,7 +5461,7 @@
       "id": "bolinho-doce-leite-centro", "name": "Bolinho quente de doce de leite",
       "description": "Bolinhos individuais com casquinha assada e centro cremoso de doce de leite.",
       "category": "Doces", "mainIngredient": "Doce de leite", "minutes": 16, "temperature": 170, "servings": 4, "calories": 322,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 ovo", "1/3 xícara de açúcar", "1/2 xícara de farinha de trigo", "2 colheres (sopa) de manteiga", "Doce de leite para rechear"],
       "pantryKeys": ["ovo", "acucar", "farinha", "manteiga", "leite"],
       "steps": [
@@ -5460,7 +5484,7 @@
         { "instruction": "Corte os pimentões em tiras largas e a cebola em pétalas.", "minutes": 0 },
         { "instruction": "Tempere os vegetais com azeite, sal e pimenta e misture o vinagre com salsinha.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse os pimentões até amaciarem e tostarem nas bordas.", "minutes": 15 },
+        { "instruction": "Asse os pimentões até amaciarem e tostarem nas bordas. Vire na metade do tempo.", "minutes": 15 },
         { "instruction": "Misture com feijão-branco e vinagrete e sirva morno.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": []
@@ -5476,7 +5500,7 @@
         { "instruction": "Retire sementes e corte os pimentões em tiras largas.", "minutes": 0 },
         { "instruction": "Misture mostarda, mel, azeite, sal e pimenta e envolva as tiras.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 190°C.", "minutes": 3 },
-        { "instruction": "Asse em camada única até ficarem macias e levemente caramelizadas.", "minutes": 13 },
+        { "instruction": "Asse em camada única até ficarem macias e levemente caramelizadas. Mexa na metade do tempo.", "minutes": 13 },
         { "instruction": "Finalize com tomilho fresco.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["VEGETARIANA"], "allergens": []
@@ -5501,7 +5525,7 @@
       "id": "peixe-legumes-assados", "name": "Peixe com legumes assados",
       "description": "Filés de peixe assados com batata, cenoura e tomate em uma só forma.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 27, "temperature": 190, "servings": 3, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 filés de tilápia", "2 batatas em cubos pequenos", "1 cenoura", "150 g de tomate-cereja", "Azeite, limão, alho e ervas"],
       "pantryKeys": ["peixe", "batata", "cenoura", "tomate", "azeite", "limao"],
       "steps": [
@@ -5517,7 +5541,7 @@
       "id": "frango-enroladinho-queijo-grao", "name": "Enroladinho de frango com queijo e grão-de-bico",
       "description": "Peito de frango recheado com queijo acompanhado de grão-de-bico e tomate assado.",
       "category": "Frango", "mainIngredient": "Frango", "minutes": 28, "temperature": 180, "servings": 2, "calories": 356,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 peitos de frango finos", "80 g de queijo muçarela", "1 xícara de grão-de-bico cozido", "1 tomate", "Alho, azeite, sal e páprica"],
       "pantryKeys": ["frango", "queijo", "grao-de-bico", "tomate", "alho", "azeite"],
       "steps": [
@@ -5533,7 +5557,7 @@
       "id": "abobrinha-gratinada-grao", "name": "Abobrinha gratinada com grão-de-bico",
       "description": "Abobrinha assada coberta com ensopado de tomate e grão-de-bico.",
       "category": "Vegetarianas", "mainIngredient": "Abobrinha", "minutes": 25, "temperature": 190, "servings": 4, "calories": 226,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 abobrinhas em rodelas grossas", "1 xícara de grão-de-bico cozido", "1 xícara de tomate picado", "1 dente de alho", "Azeite, páprica e salsinha"],
       "pantryKeys": ["abobrinha", "grao-de-bico", "tomate", "alho", "azeite"],
       "steps": [
@@ -5548,15 +5572,16 @@
     {
       "id": "sopa-abobora-airfryer", "name": "Sopa de abóbora assada",
       "description": "Abóbora assada com cebola e alho batida em caldo até ficar cremosa.",
-      "category": "Fit", "mainIngredient": "Abóbora", "minutes": 30, "temperature": 200, "servings": 4, "calories": 174,
+      "category": "Fit", "mainIngredient": "Abóbora", "minutes": 32, "temperature": 200, "servings": 4, "calories": 174,
       "difficulty": "Intermediário", "preheat": true, "turn": true,
       "ingredients": ["700 g de abóbora cabotiá", "1 cebola", "2 dentes de alho", "2 xícaras de caldo de legumes", "Azeite, sal e noz-moscada"],
       "pantryKeys": ["abobora", "cebola", "alho", "caldo", "azeite"],
       "steps": [
-        { "instruction": "Corte a abóbora e a cebola em pedaços e mantenha os dentes de alho com casca.", "minutes": 0 },
-        { "instruction": "Tempere com azeite e sal e asse os vegetais até ficarem macios e dourados.", "minutes": 0 },
+        { "instruction": "Corte a abóbora e a cebola, mantenha o alho com casca e tempere com azeite e sal.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Bata com caldo quente e noz-moscada até obter textura lisa e aqueça em recipiente refratário.", "minutes": 27 },
+        { "instruction": "Asse os vegetais em forma refratária até ficarem macios. Mexa na metade do tempo.", "minutes": 25 },
+        { "instruction": "Descasque o alho e bata tudo com caldo quente e noz-moscada até ficar liso.", "minutes": 0 },
+        { "instruction": "Volte à forma refratária e aqueça no cesto.", "minutes": 4 },
         { "instruction": "Ajuste o sal e sirva com salsinha.", "minutes": 0 }
       ],
       "healthy": true, "imageName": null, "dietaryTags": ["FIT", "VEGETARIANA", "VEGANA", "SEM_LACTOSE", "SEM_GLUTEN"], "allergens": []
@@ -5565,7 +5590,7 @@
       "id": "salmao-brocolis", "name": "Salmão com brócolis",
       "description": "Filé de salmão e floretes de brócolis assados juntos para um jantar prático.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 18, "temperature": 180, "servings": 2, "calories": 338,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 filés de salmão", "250 g de brócolis", "1 colher (chá) de azeite", "Raspas de limão", "Alho, sal e pimenta"],
       "pantryKeys": ["peixe", "brocolis", "azeite", "limao", "alho"],
       "steps": [
@@ -5597,7 +5622,7 @@
       "id": "almondega-frango-tomate", "name": "Almôndegas de frango ao tomate",
       "description": "Almôndegas leves de frango servidas em molho de tomate e manjericão.",
       "category": "Frango", "mainIngredient": "Frango", "minutes": 24, "temperature": 190, "servings": 4, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["500 g de frango moído", "1 ovo", "1/3 xícara de farinha de rosca", "1/2 cebola ralada", "Molho de tomate, alho e manjericão"],
       "pantryKeys": ["frango", "ovo", "farinha", "cebola", "tomate", "alho"],
       "steps": [
@@ -5620,7 +5645,7 @@
         { "instruction": "Seque as tiras de peixe e corte o repolho bem fino.", "minutes": 0 },
         { "instruction": "Passe o peixe no ovo e na panko temperada; misture iogurte com limão para o molho.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Asse as tiras em uma camada até dourar e o centro ficar opaco.", "minutes": 19 },
+        { "instruction": "Asse as tiras em uma camada até dourar e o centro ficar opaco. Vire com cuidado na metade do tempo.", "minutes": 19 },
         { "instruction": "Monte nos tortillas com repolho e molho de limão.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["PEIXES", "GLUTEN", "OVO", "LEITE"]
@@ -5676,15 +5701,16 @@
     {
       "id": "batata-doce-feta-grao", "name": "Batata-doce com feta e grão-de-bico",
       "description": "Batatas-doces recheadas com grão-de-bico condimentado, feta e molho verde.",
-      "category": "Fit", "mainIngredient": "Batata-doce", "minutes": 28, "temperature": 200, "servings": 4, "calories": 312,
+      "category": "Fit", "mainIngredient": "Batata-doce", "minutes": 43, "temperature": 200, "servings": 4, "calories": 312,
       "difficulty": "Intermediário", "preheat": true, "turn": true,
       "ingredients": ["2 batatas-doces grandes", "1 xícara de grão-de-bico cozido", "80 g de queijo feta", "Tahine, limão e salsinha", "Cominho, azeite e sal"],
       "pantryKeys": ["batata-doce", "grao-de-bico", "queijo", "tahine", "limao"],
       "steps": [
         { "instruction": "Fure as batatas-doces e misture o grão-de-bico com cominho, azeite e sal.", "minutes": 0 },
-        { "instruction": "Asse as batatas até ficarem macias e toste o grão-de-bico em uma camada.", "minutes": 0 },
         { "instruction": "Preaqueça a Air Fryer a 200°C.", "minutes": 3 },
-        { "instruction": "Abra as batatas, solte a polpa com um garfo e recheie com grão-de-bico e feta.", "minutes": 25 },
+        { "instruction": "Asse as batatas-doces. Vire na metade do tempo.", "minutes": 30 },
+        { "instruction": "Junte o grão-de-bico em uma forma pequena e asse até as batatas ficarem macias.", "minutes": 10 },
+        { "instruction": "Abra as batatas, solte a polpa com um garfo e recheie com grão-de-bico e feta.", "minutes": 0 },
         { "instruction": "Regue com tahine, limão e salsinha.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["LEITE", "GERGELIM"]
@@ -5693,7 +5719,7 @@
       "id": "bagel-atum-queijo", "name": "Bagel de atum e queijo",
       "description": "Bagel tostado com salada de atum, queijo derretido e cebolinha.",
       "category": "Café da manhã", "mainIngredient": "Peixe", "minutes": 14, "temperature": 180, "servings": 2, "calories": 326,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bagels de trigo", "1 lata de atum escorrido", "2 colheres (sopa) de iogurte", "2 fatias de queijo", "Cebolinha e pimenta"],
       "pantryKeys": ["pao", "peixe", "leite", "queijo", "cebolinha"],
       "steps": [
@@ -5709,7 +5735,7 @@
       "id": "paozinho-parmesao-cebolinha", "name": "Pãozinho de parmesão e cebolinha",
       "description": "Pãezinhos macios recheados com parmesão, cebolinha e manteiga.",
       "category": "Café da manhã", "mainIngredient": "Farinha", "minutes": 26, "temperature": 170, "servings": 6, "calories": 286,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de farinha de trigo", "1 ovo", "1/2 xícara de leite morno", "60 g de parmesão", "Cebolinha, manteiga e fermento"],
       "pantryKeys": ["farinha", "ovo", "leite", "queijo", "cebolinha", "manteiga"],
       "steps": [
@@ -5741,7 +5767,7 @@
       "id": "homus-cenoura-assada", "name": "Homus de cenoura assada",
       "description": "Homus cremoso com cenoura tostada, tahine, limão e cominho.",
       "category": "Fit", "mainIngredient": "Cenoura", "minutes": 22, "temperature": 200, "servings": 6, "calories": 168,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 cenouras", "1 xícara de grão-de-bico cozido", "1 colher (sopa) de tahine de gergelim", "Suco de 1 limão", "Alho, cominho, azeite e sal"],
       "pantryKeys": ["cenoura", "grao-de-bico", "tahine", "limao", "alho"],
       "steps": [
@@ -5757,7 +5783,7 @@
       "id": "muffin-milho-queijo", "name": "Muffin de milho e queijo",
       "description": "Muffins salgados de milho com queijo derretido e cebolinha.",
       "category": "Lanches", "mainIngredient": "Milho", "minutes": 18, "temperature": 180, "servings": 6, "calories": 226,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 lata de milho escorrida", "2 ovos", "1/2 xícara de fubá", "1/4 xícara de farinha de trigo", "80 g de queijo ralado e cebolinha"],
       "pantryKeys": ["milho", "ovo", "fuba", "farinha", "queijo", "cebolinha"],
       "steps": [
@@ -5789,7 +5815,7 @@
       "id": "torrada-mel-airfryer", "name": "Torrada de mel na Air Fryer",
       "description": "Fatias crocantes com manteiga, mel e canela para o café da manhã.",
       "category": "Café da manhã", "mainIngredient": "Pão", "minutes": 10, "temperature": 180, "servings": 2, "calories": 182,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 fatias de pão integral de trigo", "1 colher (sopa) de manteiga", "1 colher (sopa) de mel", "Canela a gosto"],
       "pantryKeys": ["pao", "farinha", "manteiga", "mel", "canela"],
       "steps": [
@@ -5805,7 +5831,7 @@
       "id": "bife-parmegiana", "name": "Bife à parmegiana na Air Fryer",
       "description": "Bifes empanados cobertos com molho de tomate e muçarela gratinada.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 24, "temperature": 190, "servings": 3, "calories": 362,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 bifes finos de patinho", "1 ovo", "1/2 xícara de farinha panko", "1/2 xícara de molho de tomate", "80 g de queijo muçarela e orégano"],
       "pantryKeys": ["carne", "ovo", "farinha", "tomate", "queijo"],
       "steps": [
@@ -5821,7 +5847,7 @@
       "id": "medalhao-berinjela-pesto", "name": "Medalhão de berinjela com pesto",
       "description": "Rodelas grossas de berinjela com pesto e tomate, gratinadas com queijo.",
       "category": "Vegetarianas", "mainIngredient": "Berinjela", "minutes": 20, "temperature": 190, "servings": 3, "calories": 214,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 berinjela grande", "2 colheres (sopa) de pesto com parmesão", "1 tomate", "60 g de queijo muçarela", "Azeite, sal e pimenta"],
       "pantryKeys": ["berinjela", "queijo", "tomate", "azeite"],
       "steps": [
@@ -5869,7 +5895,7 @@
       "id": "bolinho-banana-tapioca", "name": "Bolinho de banana-da-terra e tapioca",
       "description": "Bolinhos macios de banana-da-terra com tapioca e canela.",
       "category": "Doces", "mainIngredient": "Banana", "minutes": 18, "temperature": 180, "servings": 6, "calories": 194,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bananas-da-terra maduras", "1 ovo", "1/2 xícara de tapioca granulada", "2 colheres (sopa) de coco ralado", "Canela e açúcar mascavo"],
       "pantryKeys": ["banana", "ovo", "tapioca", "coco", "canela"],
       "steps": [
@@ -5885,7 +5911,7 @@
       "id": "bombocado-airfryer", "name": "Bombocado na Air Fryer",
       "description": "Bolinhos de coco, queijo e milho com interior úmido e topo dourado.",
       "category": "Doces", "mainIngredient": "Coco", "minutes": 20, "temperature": 170, "servings": 6, "calories": 238,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 ovos", "1/2 xícara de coco ralado", "1/3 xícara de queijo parmesão", "1/2 xícara de fubá", "Leite condensado e fermento"],
       "pantryKeys": ["ovo", "coco", "queijo", "fuba", "leite"],
       "steps": [
@@ -5917,7 +5943,7 @@
       "id": "gammon-mel-mostarda", "name": "Pernil curado com mel e mostarda",
       "description": "Pernil suíno pré-cozido com glaze de mel, mostarda e cravo.",
       "category": "Carnes", "mainIngredient": "Carne suína", "minutes": 38, "temperature": 180, "servings": 5, "calories": 396,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["800 g de pernil suíno pré-cozido", "1 colher (sopa) de mel", "1 colher (sopa) de mostarda", "Suco de laranja", "Cravo e pimenta"],
       "pantryKeys": ["carne", "mel", "mostarda", "laranja"],
       "steps": [
@@ -5949,7 +5975,7 @@
       "id": "rolinho-abobrinha-crocante", "name": "Rolinho crocante de abobrinha",
       "description": "Tiras de abobrinha enroladas com queijo e ervas, assadas até dourar.",
       "category": "Lanches", "mainIngredient": "Abobrinha", "minutes": 18, "temperature": 190, "servings": 4, "calories": 218,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 abobrinhas", "100 g de ricota", "2 colheres (sopa) de parmesão", "Manjericão e alho", "Farinha panko e azeite"],
       "pantryKeys": ["abobrinha", "queijo", "manjericao", "alho", "farinha"],
       "steps": [
@@ -5965,7 +5991,7 @@
       "id": "pao-leite-airfryer", "name": "Pão de leite na Air Fryer",
       "description": "Pãezinhos doces e fofinhos de leite, dourados por fora.",
       "category": "Café da manhã", "mainIngredient": "Farinha", "minutes": 28, "temperature": 170, "servings": 8, "calories": 246,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de farinha de trigo", "1/2 xícara de leite morno", "1 ovo", "2 colheres (sopa) de açúcar", "Fermento biológico e manteiga"],
       "pantryKeys": ["farinha", "leite", "ovo", "acucar", "manteiga"],
       "steps": [
@@ -5981,7 +6007,7 @@
       "id": "ovo-cozido-airfryer", "name": "Ovo cozido na Air Fryer",
       "description": "Ovos cozidos no cesto com tempo ajustado para gema cremosa ou firme.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 18, "temperature": 140, "servings": 4, "calories": 144,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 ovos grandes em temperatura ambiente", "Água gelada para resfriar", "Sal para servir"],
       "pantryKeys": ["ovo", "sal"],
       "steps": [
@@ -5997,7 +6023,7 @@
       "id": "sufle-chocolate-airfryer", "name": "Suflê de chocolate na Air Fryer",
       "description": "Suflês individuais de chocolate, leves e aerados, servidos logo após assar.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 18, "temperature": 170, "servings": 4, "calories": 268,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["100 g de chocolate meio amargo", "3 ovos separados", "2 colheres (sopa) de açúcar", "1 colher (sopa) de farinha de trigo", "Manteiga e cacau para as formas"],
       "pantryKeys": ["chocolate", "ovo", "acucar", "farinha", "manteiga"],
       "steps": [
@@ -6013,7 +6039,7 @@
       "id": "bagel-presunto-ovo", "name": "Bagel de presunto, queijo e ovo",
       "description": "Bagel recheado com ovo, presunto e queijo derretido para um café reforçado.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 16, "temperature": 180, "servings": 2, "calories": 332,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bagels de trigo", "2 ovos", "2 fatias de presunto", "2 fatias de queijo", "Cebolinha e pimenta"],
       "pantryKeys": ["pao", "farinha", "ovo", "presunto", "queijo"],
       "steps": [
@@ -6029,7 +6055,7 @@
       "id": "brie-aperitivo", "name": "Brie assado com mel e nozes",
       "description": "Queijo brie macio com mel, nozes e alecrim, servido como aperitivo.",
       "category": "Lanches", "mainIngredient": "Queijo", "minutes": 12, "temperature": 180, "servings": 4, "calories": 268,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 queijo brie pequeno", "1 colher (sopa) de mel", "2 colheres (sopa) de nozes", "Alecrim fresco", "Maçã fatiada para servir"],
       "pantryKeys": ["queijo", "mel", "nozes", "alecrim", "maca"],
       "steps": [
@@ -6045,7 +6071,7 @@
       "id": "muffin-banana-airfryer", "name": "Muffin de banana na Air Fryer",
       "description": "Muffins de banana e canela com miolo macio para o café da manhã.",
       "category": "Doces", "mainIngredient": "Banana", "minutes": 18, "temperature": 170, "servings": 6, "calories": 224,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bananas maduras", "1 ovo", "3/4 xícara de farinha de trigo", "1/3 xícara de iogurte natural", "Açúcar mascavo, canela e fermento"],
       "pantryKeys": ["banana", "ovo", "farinha", "iogurte", "canela"],
       "steps": [
@@ -6061,7 +6087,7 @@
       "id": "airfryer-fryup", "name": "Café da manhã completo na Air Fryer",
       "description": "Prato de café da manhã com linguiça, tomate, cogumelos e ovo preparados em etapas.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 25, "temperature": 190, "servings": 2, "calories": 386,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 linguiças de café da manhã", "2 tomates", "100 g de cogumelos", "2 ovos", "Feijão cozido, azeite e pimenta"],
       "pantryKeys": ["linguica", "tomate", "cogumelo", "ovo", "feijao"],
       "steps": [
@@ -6077,7 +6103,7 @@
       "id": "endivia-bacon", "name": "Endívia com bacon e queijo azul",
       "description": "Barquinhas de endívia recheadas com queijo azul e bacon crocante.",
       "category": "Lanches", "mainIngredient": "Endívia", "minutes": 16, "temperature": 180, "servings": 4, "calories": 216,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 endívias separadas em folhas", "80 g de queijo azul", "4 fatias de bacon", "Nozes picadas opcionais", "Pimenta-do-reino"],
       "pantryKeys": ["endivia", "queijo", "bacon", "nozes"],
       "steps": [
@@ -6093,7 +6119,7 @@
       "id": "sardinha-recheada-ervas", "name": "Sardinha recheada com ervas",
       "description": "Sardinhas abertas recheadas com farofa de pão, alho e salsinha.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 18, "temperature": 190, "servings": 3, "calories": 286,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["6 sardinhas limpas e abertas", "1/2 xícara de farinha de rosca", "1 dente de alho", "Salsinha e raspas de limão", "Azeite, sal e pimenta"],
       "pantryKeys": ["peixe", "farinha", "alho", "salsinha", "limao"],
       "steps": [
@@ -6109,7 +6135,7 @@
       "id": "arais-airfryer", "name": "Arais na Air Fryer",
       "description": "Pão pita recheado com carne moída temperada e tostado até ficar crocante.",
       "category": "Lanches", "mainIngredient": "Carne", "minutes": 18, "temperature": 190, "servings": 4, "calories": 318,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 pães pita de trigo", "300 g de carne moída", "1/2 cebola ralada", "Salsinha, cominho e pimenta-da-jamaica", "Sal e pimenta"],
       "pantryKeys": ["pao", "farinha", "carne", "cebola", "salsinha"],
       "steps": [
@@ -6125,14 +6151,15 @@
       "id": "pastinha-ovo-airfryer", "name": "Pastinha de ovo cozido",
       "description": "Creme de ovos cozidos com iogurte, mostarda e cebolinha para servir em torradas.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 18, "temperature": 140, "servings": 4, "calories": 196,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 ovos", "2 colheres (sopa) de iogurte natural", "1 colher (chá) de mostarda", "Cebolinha picada", "Sal e pimenta"],
       "pantryKeys": ["ovo", "iogurte", "mostarda", "cebolinha"],
       "steps": [
-        { "instruction": "Disponha os ovos em uma única camada no cesto.", "minutes": 0 },
-        { "instruction": "Asse até ficarem cozidos, transfira para água gelada e descasque.", "minutes": 0 },
+        { "instruction": "Preaqueça a Air Fryer a 140°C.", "minutes": 3 },
+        { "instruction": "Disponha os ovos em uma única camada no cesto e asse até ficarem cozidos.", "minutes": 15 },
+        { "instruction": "Transfira para água gelada e descasque.", "minutes": 0 },
         { "instruction": "Amasse os ovos com iogurte, mostarda, cebolinha, sal e pimenta.", "minutes": 0 },
-        { "instruction": "Sirva sobre torradas ou pão fresco.", "minutes": 18 }
+        { "instruction": "Sirva sobre torradas ou pão fresco.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["LEITE", "OVO"]
     },
@@ -6156,7 +6183,7 @@
       "id": "muffin-milho-queijo", "name": "Muffin de milho e queijo",
       "description": "Muffins salgados de milho com queijo derretido e cebolinha.",
       "category": "Lanches", "mainIngredient": "Milho", "minutes": 18, "temperature": 180, "servings": 6, "calories": 226,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 lata de milho escorrida", "2 ovos", "1/2 xícara de fubá", "1/4 xícara de farinha de trigo", "80 g de queijo ralado e cebolinha"],
       "pantryKeys": ["milho", "ovo", "fuba", "farinha", "queijo", "cebolinha"],
       "steps": [
@@ -6188,7 +6215,7 @@
       "id": "torrada-mel-airfryer", "name": "Torrada de mel na Air Fryer",
       "description": "Fatias crocantes com manteiga, mel e canela para o café da manhã.",
       "category": "Café da manhã", "mainIngredient": "Pão", "minutes": 10, "temperature": 180, "servings": 2, "calories": 182,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 fatias de pão integral de trigo", "1 colher (sopa) de manteiga", "1 colher (sopa) de mel", "Canela a gosto"],
       "pantryKeys": ["pao", "farinha", "manteiga", "mel", "canela"],
       "steps": [
@@ -6204,7 +6231,7 @@
       "id": "bife-parmegiana", "name": "Bife à parmegiana na Air Fryer",
       "description": "Bifes empanados cobertos com molho de tomate e muçarela gratinada.",
       "category": "Carnes", "mainIngredient": "Carne", "minutes": 24, "temperature": 190, "servings": 3, "calories": 362,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["3 bifes finos de patinho", "1 ovo", "1/2 xícara de farinha panko", "1/2 xícara de molho de tomate", "80 g de queijo muçarela e orégano"],
       "pantryKeys": ["carne", "ovo", "farinha", "tomate", "queijo"],
       "steps": [
@@ -6220,7 +6247,7 @@
       "id": "medalhao-berinjela-pesto", "name": "Medalhão de berinjela com pesto",
       "description": "Rodelas grossas de berinjela com pesto e tomate, gratinadas com queijo.",
       "category": "Vegetarianas", "mainIngredient": "Berinjela", "minutes": 20, "temperature": 190, "servings": 3, "calories": 214,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["1 berinjela grande", "2 colheres (sopa) de pesto com parmesão", "1 tomate", "60 g de queijo muçarela", "Azeite, sal e pimenta"],
       "pantryKeys": ["berinjela", "queijo", "tomate", "azeite"],
       "steps": [
@@ -6268,7 +6295,7 @@
       "id": "bolinho-banana-tapioca", "name": "Bolinho de banana-da-terra e tapioca",
       "description": "Bolinhos macios de banana-da-terra com tapioca e canela.",
       "category": "Doces", "mainIngredient": "Banana", "minutes": 18, "temperature": 180, "servings": 6, "calories": 194,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bananas-da-terra maduras", "1 ovo", "1/2 xícara de tapioca granulada", "2 colheres (sopa) de coco ralado", "Canela e açúcar mascavo"],
       "pantryKeys": ["banana", "ovo", "tapioca", "coco", "canela"],
       "steps": [
@@ -6284,7 +6311,7 @@
       "id": "bombocado-airfryer", "name": "Bombocado na Air Fryer",
       "description": "Bolinhos de coco, queijo e milho com interior úmido e topo dourado.",
       "category": "Doces", "mainIngredient": "Coco", "minutes": 20, "temperature": 170, "servings": 6, "calories": 238,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 ovos", "1/2 xícara de coco ralado", "1/3 xícara de queijo parmesão", "1/2 xícara de fubá", "Leite condensado e fermento"],
       "pantryKeys": ["ovo", "coco", "queijo", "fuba", "leite"],
       "steps": [
@@ -6316,7 +6343,7 @@
       "id": "gammon-mel-mostarda", "name": "Pernil curado com mel e mostarda",
       "description": "Pernil suíno pré-cozido com glaze de mel, mostarda e cravo.",
       "category": "Carnes", "mainIngredient": "Carne suína", "minutes": 38, "temperature": 180, "servings": 5, "calories": 396,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["800 g de pernil suíno pré-cozido", "1 colher (sopa) de mel", "1 colher (sopa) de mostarda", "Suco de laranja", "Cravo e pimenta"],
       "pantryKeys": ["carne", "mel", "mostarda", "laranja"],
       "steps": [
@@ -6348,7 +6375,7 @@
       "id": "rolinho-abobrinha-crocante", "name": "Rolinho crocante de abobrinha",
       "description": "Tiras de abobrinha enroladas com queijo e ervas, assadas até dourar.",
       "category": "Lanches", "mainIngredient": "Abobrinha", "minutes": 18, "temperature": 190, "servings": 4, "calories": 218,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 abobrinhas", "100 g de ricota", "2 colheres (sopa) de parmesão", "Manjericão e alho", "Farinha panko e azeite"],
       "pantryKeys": ["abobrinha", "queijo", "manjericao", "alho", "farinha"],
       "steps": [
@@ -6364,7 +6391,7 @@
       "id": "pao-leite-airfryer", "name": "Pão de leite na Air Fryer",
       "description": "Pãezinhos doces e fofinhos de leite, dourados por fora.",
       "category": "Café da manhã", "mainIngredient": "Farinha", "minutes": 28, "temperature": 170, "servings": 8, "calories": 246,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 xícaras de farinha de trigo", "1/2 xícara de leite morno", "1 ovo", "2 colheres (sopa) de açúcar", "Fermento biológico e manteiga"],
       "pantryKeys": ["farinha", "leite", "ovo", "acucar", "manteiga"],
       "steps": [
@@ -6380,7 +6407,7 @@
       "id": "ovo-cozido-airfryer", "name": "Ovo cozido na Air Fryer",
       "description": "Ovos cozidos no cesto com tempo ajustado para gema cremosa ou firme.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 18, "temperature": 140, "servings": 4, "calories": 144,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 ovos grandes em temperatura ambiente", "Água gelada para resfriar", "Sal para servir"],
       "pantryKeys": ["ovo", "sal"],
       "steps": [
@@ -6396,7 +6423,7 @@
       "id": "sufle-chocolate-airfryer", "name": "Suflê de chocolate na Air Fryer",
       "description": "Suflês individuais de chocolate, leves e aerados, servidos logo após assar.",
       "category": "Doces", "mainIngredient": "Chocolate", "minutes": 18, "temperature": 170, "servings": 4, "calories": 268,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["100 g de chocolate meio amargo", "3 ovos separados", "2 colheres (sopa) de açúcar", "1 colher (sopa) de farinha de trigo", "Manteiga e cacau para as formas"],
       "pantryKeys": ["chocolate", "ovo", "acucar", "farinha", "manteiga"],
       "steps": [
@@ -6412,7 +6439,7 @@
       "id": "bagel-presunto-ovo", "name": "Bagel de presunto, queijo e ovo",
       "description": "Bagel recheado com ovo, presunto e queijo derretido para um café reforçado.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 16, "temperature": 180, "servings": 2, "calories": 332,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bagels de trigo", "2 ovos", "2 fatias de presunto", "2 fatias de queijo", "Cebolinha e pimenta"],
       "pantryKeys": ["pao", "farinha", "ovo", "presunto", "queijo"],
       "steps": [
@@ -6428,7 +6455,7 @@
       "id": "brie-aperitivo", "name": "Brie assado com mel e nozes",
       "description": "Queijo brie macio com mel, nozes e alecrim, servido como aperitivo.",
       "category": "Lanches", "mainIngredient": "Queijo", "minutes": 12, "temperature": 180, "servings": 4, "calories": 268,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["1 queijo brie pequeno", "1 colher (sopa) de mel", "2 colheres (sopa) de nozes", "Alecrim fresco", "Maçã fatiada para servir"],
       "pantryKeys": ["queijo", "mel", "nozes", "alecrim", "maca"],
       "steps": [
@@ -6444,7 +6471,7 @@
       "id": "muffin-banana-airfryer", "name": "Muffin de banana na Air Fryer",
       "description": "Muffins de banana e canela com miolo macio para o café da manhã.",
       "category": "Doces", "mainIngredient": "Banana", "minutes": 18, "temperature": 170, "servings": 6, "calories": 224,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 bananas maduras", "1 ovo", "3/4 xícara de farinha de trigo", "1/3 xícara de iogurte natural", "Açúcar mascavo, canela e fermento"],
       "pantryKeys": ["banana", "ovo", "farinha", "iogurte", "canela"],
       "steps": [
@@ -6460,7 +6487,7 @@
       "id": "airfryer-fryup", "name": "Café da manhã completo na Air Fryer",
       "description": "Prato de café da manhã com linguiça, tomate, cogumelos e ovo preparados em etapas.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 25, "temperature": 190, "servings": 2, "calories": 386,
-      "difficulty": "Intermediário", "preheat": true, "turn": true,
+      "difficulty": "Intermediário", "preheat": true, "turn": false,
       "ingredients": ["2 linguiças de café da manhã", "2 tomates", "100 g de cogumelos", "2 ovos", "Feijão cozido, azeite e pimenta"],
       "pantryKeys": ["linguica", "tomate", "cogumelo", "ovo", "feijao"],
       "steps": [
@@ -6476,7 +6503,7 @@
       "id": "endivia-bacon", "name": "Endívia com bacon e queijo azul",
       "description": "Barquinhas de endívia recheadas com queijo azul e bacon crocante.",
       "category": "Lanches", "mainIngredient": "Endívia", "minutes": 16, "temperature": 180, "servings": 4, "calories": 216,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["2 endívias separadas em folhas", "80 g de queijo azul", "4 fatias de bacon", "Nozes picadas opcionais", "Pimenta-do-reino"],
       "pantryKeys": ["endivia", "queijo", "bacon", "nozes"],
       "steps": [
@@ -6492,7 +6519,7 @@
       "id": "sardinha-recheada-ervas", "name": "Sardinha recheada com ervas",
       "description": "Sardinhas abertas recheadas com farofa de pão, alho e salsinha.",
       "category": "Peixes", "mainIngredient": "Peixe", "minutes": 18, "temperature": 190, "servings": 3, "calories": 286,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["6 sardinhas limpas e abertas", "1/2 xícara de farinha de rosca", "1 dente de alho", "Salsinha e raspas de limão", "Azeite, sal e pimenta"],
       "pantryKeys": ["peixe", "farinha", "alho", "salsinha", "limao"],
       "steps": [
@@ -6508,7 +6535,7 @@
       "id": "arais-airfryer", "name": "Arais na Air Fryer",
       "description": "Pão pita recheado com carne moída temperada e tostado até ficar crocante.",
       "category": "Lanches", "mainIngredient": "Carne", "minutes": 18, "temperature": 190, "servings": 4, "calories": 318,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 pães pita de trigo", "300 g de carne moída", "1/2 cebola ralada", "Salsinha, cominho e pimenta-da-jamaica", "Sal e pimenta"],
       "pantryKeys": ["pao", "farinha", "carne", "cebola", "salsinha"],
       "steps": [
@@ -6524,14 +6551,15 @@
       "id": "pastinha-ovo-airfryer", "name": "Pastinha de ovo cozido",
       "description": "Creme de ovos cozidos com iogurte, mostarda e cebolinha para servir em torradas.",
       "category": "Café da manhã", "mainIngredient": "Ovo", "minutes": 18, "temperature": 140, "servings": 4, "calories": 196,
-      "difficulty": "Fácil", "preheat": true, "turn": true,
+      "difficulty": "Fácil", "preheat": true, "turn": false,
       "ingredients": ["4 ovos", "2 colheres (sopa) de iogurte natural", "1 colher (chá) de mostarda", "Cebolinha picada", "Sal e pimenta"],
       "pantryKeys": ["ovo", "iogurte", "mostarda", "cebolinha"],
       "steps": [
-        { "instruction": "Disponha os ovos em uma única camada no cesto.", "minutes": 0 },
-        { "instruction": "Asse até ficarem cozidos, transfira para água gelada e descasque.", "minutes": 0 },
+        { "instruction": "Preaqueça a Air Fryer a 140°C.", "minutes": 3 },
+        { "instruction": "Disponha os ovos em uma única camada no cesto e asse até ficarem cozidos.", "minutes": 15 },
+        { "instruction": "Transfira para água gelada e descasque.", "minutes": 0 },
         { "instruction": "Amasse os ovos com iogurte, mostarda, cebolinha, sal e pimenta.", "minutes": 0 },
-        { "instruction": "Sirva sobre torradas ou pão fresco.", "minutes": 18 }
+        { "instruction": "Sirva sobre torradas ou pão fresco.", "minutes": 0 }
       ],
       "healthy": false, "imageName": null, "dietaryTags": [], "allergens": ["LEITE", "OVO"]
     },

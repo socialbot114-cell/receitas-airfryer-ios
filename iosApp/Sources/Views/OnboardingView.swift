@@ -5,6 +5,7 @@ import SwiftUI
 struct OnboardingView: View {
     @EnvironmentObject private var store: RecipeStore
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let finish: () -> Void
     @State private var page = 0
     private let pageCount = 4
@@ -152,7 +153,7 @@ struct OnboardingView: View {
     private var tastes: some View {
         VStack(alignment: .leading, spacing: 22) {
             title("Do que você gosta?", "Vamos destacar essas receitas no seu início. Escolha quantas quiser.")
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: 12)], spacing: 12) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: dynamicTypeSize.isAccessibilitySize ? 280 : 150), spacing: 12)], spacing: 12) {
                 ForEach(store.repository.categories, id: \.self) { category in
                     tasteTile(category)
                 }
@@ -171,7 +172,8 @@ struct OnboardingView: View {
                 Text(category)
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ink)
-                    .lineLimit(1)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.center)
                     .minimumScaleFactor(0.8)
             }
             .padding(12)

@@ -1,3 +1,4 @@
+import StoreKit
 import SwiftUI
 import UIKit
 import UserNotifications
@@ -11,6 +12,8 @@ struct CookingModeView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.openURL) private var openURL
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @Environment(\.requestReview) private var requestReview
+    @State private var askForReview = false
     @State private var step = 0
     @State private var timer: CookingTimer
     @State private var restoredSession = false
@@ -288,6 +291,14 @@ struct CookingModeView: View {
         }
         .frame(maxWidth: .infinity)
         .padding(.top, 12)
+        .task {
+            guard askForReview else { return }
+            // Let the celebration settle first; leaving the screen cancels this.
+            try? await Task.sleep(for: .seconds(2))
+            guard !Task.isCancelled else { return }
+            askForReview = false
+            requestReview()
+        }
     }
 
     // MARK: State
@@ -321,6 +332,8 @@ struct CookingModeView: View {
             timer.pause(at: Date())
             store.clearCookingSession(for: recipe.id)
             CookingTimerNotifier.cancel(recipeID: recipe.id)
+            let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
+            askForReview = store.registerCompletion(appVersion: version)
             isFinished = true
             UINotificationFeedbackGenerator().notificationOccurred(.success)
             return

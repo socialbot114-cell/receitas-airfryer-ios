@@ -4,6 +4,8 @@ struct RecipeDetailView: View {
     @EnvironmentObject private var store: RecipeStore
     @EnvironmentObject private var router: AppRouter
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @ScaledMetric(relativeTo: .footnote) private var stepBadge: CGFloat = 28
     let recipe: Recipe
     @State private var gathered: Set<Int> = []
 
@@ -90,24 +92,52 @@ struct RecipeDetailView: View {
             FlowLayout(spacing: 8) {
                 tag(recipe.difficulty, systemImage: "chart.bar.fill")
                 tag(recipe.preheat ? "Pré-aqueça" : "Sem pré-aquecer", systemImage: "flame.fill")
-                tag(recipe.turn ? "Vire ou agite" : "Não precisa virar", systemImage: "arrow.triangle.2.circlepath")
+                if recipe.turn {
+                    tag("Vire ou agite", systemImage: "arrow.triangle.2.circlepath")
+                }
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    private var stats: some View {
-        HStack(spacing: 0) {
-            stat("\(recipe.minutes)", unit: "min", label: "Tempo total: \(recipe.minutes) minutos")
-            divider
-            stat("\(recipe.temperature)°C", unit: "temperatura", label: "Temperatura: \(recipe.temperature) graus")
-            divider
-            stat("\(recipe.servings)", unit: "porções", label: "\(recipe.servings) porções")
-            divider
-            stat("\(recipe.calories)", unit: "kcal aprox.", label: "Estimativa de \(recipe.calories) quilocalorias")
+    @ViewBuilder private var stats: some View {
+        if dynamicTypeSize.isAccessibilitySize {
+            // Four columns get unreadable with large text, so use two rows.
+            VStack(spacing: 14) {
+                HStack(spacing: 0) { timeStat; divider; temperatureStat }
+                HStack(spacing: 0) { servingsStat; divider; caloriesStat }
+            }
+            .padding(.vertical, 14)
+            .cardSurface(radius: 18)
+        } else {
+            HStack(spacing: 0) {
+                timeStat
+                divider
+                temperatureStat
+                divider
+                servingsStat
+                divider
+                caloriesStat
+            }
+            .padding(.vertical, 14)
+            .cardSurface(radius: 18)
         }
-        .padding(.vertical, 14)
-        .cardSurface(radius: 18)
+    }
+
+    private var timeStat: some View {
+        stat("\(recipe.minutes)", unit: "min", label: "Tempo total: \(recipe.minutes) minutos")
+    }
+
+    private var temperatureStat: some View {
+        stat("\(recipe.temperature)°C", unit: "temperatura", label: "Temperatura: \(recipe.temperature) graus")
+    }
+
+    private var servingsStat: some View {
+        stat("\(recipe.servings)", unit: "porções", label: "\(recipe.servings) porções")
+    }
+
+    private var caloriesStat: some View {
+        stat("\(recipe.calories)", unit: "kcal aprox.", label: "Estimativa de \(recipe.calories) quilocalorias")
     }
 
     private var divider: some View {
@@ -184,7 +214,7 @@ struct RecipeDetailView: View {
                     Text("\(index + 1)")
                         .font(.footnote.weight(.bold))
                         .foregroundStyle(ReceitasTheme.ember)
-                        .frame(width: 28, height: 28)
+                        .frame(width: stepBadge, height: stepBadge)
                         .background(ReceitasTheme.tint, in: Circle())
                     VStack(alignment: .leading, spacing: 4) {
                         Text(step.instruction)

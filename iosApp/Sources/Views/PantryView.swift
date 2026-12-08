@@ -104,6 +104,7 @@ struct PantryView: View {
 }
 
 private struct PantryMatchRow: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     let match: PantryMatch
 
     private var summary: String {
@@ -114,8 +115,11 @@ private struct PantryMatchRow: View {
     }
 
     var body: some View {
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 10))
+            : AnyLayout(HStackLayout(spacing: 14))
         NavigationLink(value: match.recipe) {
-            HStack(spacing: 14) {
+            layout {
                 RecipeImage(recipe: match.recipe, height: 84).frame(width: 84)
                 VStack(alignment: .leading, spacing: 5) {
                     Text(match.recipe.name)
@@ -129,7 +133,7 @@ private struct PantryMatchRow: View {
                         .multilineTextAlignment(.leading)
                     RecipeMeta(recipe: match.recipe)
                 }
-                Spacer(minLength: 0)
+                .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding(10)
             .cardSurface(radius: 20)

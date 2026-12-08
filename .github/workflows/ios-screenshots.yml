@@ -93,6 +93,7 @@ jobs:
             -scheme ReceitasAirfryer \
             -destination "id=$UDID" \
             -only-testing:ReceitasAirfryerUITests \
+            -skip-testing:ReceitasAirfryerUITests/ReceitasAirfryerScreenshotTests/testTimerNotificationArrivesInBackground \
             -resultBundlePath "$RUNNER_TEMP/dark.xcresult" \
             CODE_SIGNING_ALLOWED=NO
 

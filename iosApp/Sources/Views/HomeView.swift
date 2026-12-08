@@ -6,6 +6,7 @@ struct HomeView: View {
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @State private var showSettings = false
     @State private var today = Date()
+    @ScaledMetric(relativeTo: .caption) private var categoryWidth: CGFloat = 86
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
@@ -148,7 +149,7 @@ struct HomeView: View {
                                     .multilineTextAlignment(.center)
                                     .lineLimit(2)
                             }
-                            .frame(width: 86)
+                            .frame(width: min(categoryWidth, 190))
                         }
                         .buttonStyle(.plain)
                     }
