@@ -21,7 +21,15 @@ on:
         description: Already uploaded App Store build number
         required: true
         type: string
-        default: "8"
+        default: "9"
+      runner:
+        description: macOS runner image for uploads (use macos-15 when macos-26 has no capacity)
+        required: true
+        type: choice
+        options:
+          - macos-26
+          - macos-15
+        default: macos-26
 
 permissions:
   contents: read
@@ -29,10 +37,17 @@ permissions:
 jobs:
   release:
     if: ${{ inputs.action == 'upload' }}
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+
+      - name: Select newest Xcode 26
+        run: |
+          set -euo pipefail
+          xcode=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
 
       - name: Validate required secrets
         env:
@@ -125,10 +140,13 @@ jobs:
           test -f "${app[0]}/Assets.car"
           codesign --verify --deep --strict "${app[0]}"
 
+      # Keeping a copy of the IPA is optional and must not block the upload.
       - uses: actions/upload-artifact@v4
+        continue-on-error: true
         with:
           name: receitas-ios-ipa
           path: ${{ runner.temp }}/export/*.ipa
+          retention-days: 5
 
       - name: Upload TestFlight
         env:
