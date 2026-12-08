@@ -4,6 +4,7 @@ import SwiftUI
 /// choice is optional and stays on the device.
 struct OnboardingView: View {
     @EnvironmentObject private var store: RecipeStore
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     let finish: () -> Void
     @State private var page = 0
     private let pageCount = 4
@@ -15,19 +16,23 @@ struct OnboardingView: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            ScrollView {
-                Group {
-                    switch page {
-                    case 0: welcome
-                    case 1: tastes
-                    case 2: pantry
-                    default: alerts
+            GeometryReader { proxy in
+                ScrollView {
+                    Group {
+                        switch page {
+                        case 0: welcome
+                        case 1: tastes
+                        case 2: pantry
+                        default: alerts
+                        }
                     }
+                    .readableWidth(600)
+                    .padding(.horizontal, 24)
+                    .padding(.top, 12)
+                    .padding(.bottom, 24)
+                    // iPad has room to center each step vertically.
+                    .frame(minHeight: proxy.size.height, alignment: horizontalSizeClass == .regular ? .center : .top)
                 }
-                .readableWidth(600)
-                .padding(.horizontal, 24)
-                .padding(.top, 12)
-                .padding(.bottom, 24)
             }
             .id(page)
             footer
@@ -161,7 +166,7 @@ struct OnboardingView: View {
             store.togglePreferredCategory(category)
         } label: {
             VStack(spacing: 8) {
-                RecipeBundleImage(name: ComponentArtwork.categoryArtwork[category] ?? "")
+                RecipeBundleImage(name: ComponentArtwork.categoryTileArtwork[category] ?? "")
                     .frame(height: 76)
                 Text(category)
                     .font(.subheadline.weight(.semibold))

@@ -18,14 +18,11 @@ enum ComponentArtwork {
     static let recipeDishes: [String: String] = [
         "pao-queijo": "component_dish_pao_queijo",
         "batata-crocante": "component_dish_batata_crocante",
-        "coxinha-asa": "component_dish_coxinha_asa",
+        "coxinha-asa": "component_dish_asas",
         "frango-crocante": "component_dish_frango_assado",
-        "pasteis-banana": "component_dish_pastel",
-        "quibe": "component_dish_bolinhos",
         "legumes-mediterraneos": "component_dish_legumes",
         "torrada-caprese": "component_dish_torrada_caprese",
         "tilapia-limao": "component_dish_tilapia",
-        "brownie-cacau": "component_dish_bolo",
     ]
 
     static let categoryArtwork: [String: String] = [
@@ -72,6 +69,7 @@ enum ComponentArtwork {
             "component_dish_pao_queijo", "component_dish_batata_crocante", "component_dish_coxinha_asa",
             "component_dish_frango_assado", "component_dish_pastel", "component_dish_bolinhos",
             "component_dish_legumes", "component_dish_torrada_caprese", "component_dish_tilapia", "component_dish_bolo",
+            "component_dish_asas", "component_dish_fritas", "component_dish_temperos",
         ]
         return dishes + ingredients.map(\.assetName) + kitchenTools.map(\.assetName)
     }
@@ -86,26 +84,45 @@ enum ComponentArtwork {
         return ingredients.first { normalized.contains($0.searchTerm.normalized) }
     }
 
-    /// Dish artwork that clearly matches a word in the recipe name, used before
-    /// the broader category fallback. Order matters: the first match wins.
+    /// Dish artwork that clearly matches words in a savory recipe name, used
+    /// before the broader category fallback. Order matters: the first match wins.
     private static let nameArtwork: [(words: [String], asset: String)] = [
         (["pao de queijo"], "component_dish_pao_queijo"),
-        (["coxinha"], "component_dish_coxinha_asa"),
-        (["pastel", "empanada", "esfiha"], "component_dish_pastel"),
-        (["pizza", "bruschetta", "torrada"], "component_dish_torrada_caprese"),
-        (["bolinho", "almondega", "quibe", "croquete"], "component_dish_bolinhos"),
-        (["bolo", "brownie", "muffin", "cupcake"], "component_dish_bolo"),
-        (["batata"], "component_dish_batata_crocante"),
+        (["coxinha da asa", "coxinhas da asa", "asa", "asas", "asinhas", "tulipas", "sobrecoxa", "sobrecoxas", "coxa", "coxas"], "component_dish_asas"),
+        (["coxinha", "coxinhas"], "component_dish_coxinha_asa"),
+        (["pastel", "pasteis", "pastelzinho", "empanada de", "empanadas", "esfiha", "esfihas"], "component_dish_pastel"),
+        (["pizza", "pizzas", "bruschetta"], "component_dish_torrada_caprese"),
+        (["bolinho", "bolinhos", "almondega", "almondegas", "croquete", "croquetes"], "component_dish_bolinhos"),
+        (["bolo"], "component_dish_bolo"),
+        (["batata frita", "batatas fritas", "palitos"], "component_dish_fritas"),
+        (["batata", "batatas"], "component_dish_batata_crocante"),
         (["frango", "galeto"], "component_dish_frango_assado"),
         (["tilapia", "salmao", "peixe", "merluza", "bacalhau", "pescada"], "component_dish_tilapia"),
-        (["legumes", "abobrinha", "berinjela", "brocolis", "couve"], "component_dish_legumes"),
+        (["legumes", "abobrinha", "berinjela", "brocolis", "couve", "salada"], "component_dish_legumes"),
+    ]
+
+    /// One distinct picture per category for category shortcuts.
+    static let categoryTileArtwork: [String: String] = [
+        "Acompanhamentos": "component_dish_temperos",
+        "Batatas": "component_dish_fritas",
+        "Café da manhã": "component_ingredient_ovo",
+        "Carnes": "component_dish_bolinhos",
+        "Doces": "component_dish_bolo",
+        "Fit": "component_ingredient_pimentao",
+        "Frango": "component_dish_frango_assado",
+        "Lanches": "component_dish_coxinha_asa",
+        "Peixes": "component_dish_tilapia",
+        "Vegetarianas": "component_dish_legumes",
     ]
 
     static func recipeImageName(for recipe: Recipe) -> String {
         if let dish = recipeDishes[recipe.id] { return dish }
-        let words = " " + recipe.name.normalized.replacingOccurrences(of: "-", with: " ")
-        if let match = nameArtwork.first(where: { entry in entry.words.contains { words.contains(" " + $0) } }) {
-            return match.asset
+        if recipe.category != "Doces" {
+            // Padding both sides makes every entry match whole words only.
+            let name = " " + recipe.name.normalized.replacingOccurrences(of: "-", with: " ") + " "
+            if let match = nameArtwork.first(where: { entry in entry.words.contains { name.contains(" \($0) ") } }) {
+                return match.asset
+            }
         }
         return categoryArtwork[recipe.category] ?? recipe.imageName ?? ""
     }

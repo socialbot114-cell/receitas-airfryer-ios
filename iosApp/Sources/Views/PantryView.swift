@@ -96,7 +96,7 @@ struct PantryView: View {
                     PantryMatchRow(match: match)
                 }
             }
-            Text("Sal, água e temperos a gosto podem não entrar na conta. Confira a lista completa na receita.")
+            Text("Comparamos os ingredientes principais. Sal e água não entram na conta: confira a lista completa na receita.")
                 .font(.footnote)
                 .foregroundStyle(ReceitasTheme.inkSecondary)
         }

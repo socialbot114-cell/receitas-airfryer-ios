@@ -100,7 +100,7 @@ struct RecipeDetailView: View {
         HStack(spacing: 0) {
             stat("\(recipe.minutes)", unit: "min", label: "Tempo total: \(recipe.minutes) minutos")
             divider
-            stat("\(recipe.temperature)°", unit: "celsius", label: "Temperatura: \(recipe.temperature) graus")
+            stat("\(recipe.temperature)°C", unit: "temperatura", label: "Temperatura: \(recipe.temperature) graus")
             divider
             stat("\(recipe.servings)", unit: "porções", label: "\(recipe.servings) porções")
             divider

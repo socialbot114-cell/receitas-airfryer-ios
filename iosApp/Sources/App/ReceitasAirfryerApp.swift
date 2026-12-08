@@ -13,10 +13,18 @@ struct ReceitasAirfryerApp: App {
             RecipeStore.eraseAll()
             UserDefaults.standard.removeObject(forKey: "hasCompletedOnboarding")
         }
+        Self.useSerifLargeTitles()
         let delegate = CookingNotificationDelegate()
         UNUserNotificationCenter.current().delegate = delegate
         _notifications = StateObject(wrappedValue: delegate)
         _store = StateObject(wrappedValue: RecipeStore())
+    }
+
+    /// Navigation titles share the serif face used by the in-content headings.
+    private static func useSerifLargeTitles() {
+        let base = UIFontDescriptor.preferredFontDescriptor(withTextStyle: .largeTitle)
+        guard let descriptor = base.withDesign(.serif)?.withSymbolicTraits(.traitBold) else { return }
+        UINavigationBar.appearance().largeTitleTextAttributes = [.font: UIFont(descriptor: descriptor, size: 0)]
     }
 
     var body: some Scene {

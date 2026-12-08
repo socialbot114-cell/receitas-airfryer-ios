@@ -48,6 +48,10 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["O que vamos preparar?"].waitForExistence(timeout: 10))
         capture(app, named: "05-inicio")
 
+        openTab("Descobrir", in: app)
+        XCTAssertTrue(app.textFields["Buscar receita ou ingrediente"].waitForExistence(timeout: 5))
+        capture(app, named: "06-descobrir")
+
         openTab("Despensa", in: app)
         let choose = app.buttons["Escolher ingredientes"]
         XCTAssertTrue(choose.waitForExistence(timeout: 5))
@@ -80,7 +84,7 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         XCTAssertTrue(recipe.waitForExistence(timeout: 5))
         for _ in 0..<5 where !recipe.isHittable { app.swipeUp() }
         XCTAssertTrue(recipe.isHittable)
-        capture(app, named: "06-descobrir")
+        capture(app, named: "11-busca")
         recipe.tap()
         XCTAssertTrue(app.staticTexts["Batata-doce em palitos"].waitForExistence(timeout: 5))
         capture(app, named: "07-receita")

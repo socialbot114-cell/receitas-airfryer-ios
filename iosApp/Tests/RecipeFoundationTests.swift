@@ -276,4 +276,24 @@ final class RecipeFoundationTests: XCTestCase {
         XCTAssertEqual(restored.recentRecipeIDs, ["quibe", "batata-crocante"])
         XCTAssertEqual(restored.activeCooking?.recipe.id, "quibe")
     }
+
+    func testCategoryTilesAreDistinctAndBundled() {
+        let bundle = Bundle(for: Self.self)
+        let repository = RecipeRepository(bundle: bundle)
+        let names = repository.categories.compactMap { ComponentArtwork.categoryTileArtwork[$0] }
+        XCTAssertEqual(names.count, repository.categories.count)
+        XCTAssertEqual(Set(names).count, names.count)
+        XCTAssertTrue(names.allSatisfy { RecipeBundleImage.load(name: $0, bundle: bundle) != nil })
+    }
+
+    func testNameArtworkMatchesWholeWordsOnly() throws {
+        let repository = RecipeRepository(bundle: Bundle(for: Self.self))
+        for recipe in repository.payload.recipes where recipe.name.normalized.contains("bolonhesa") {
+            XCTAssertNotEqual(ComponentArtwork.recipeImageName(for: recipe), "component_dish_bolo", recipe.id)
+        }
+        let eggplant = repository.payload.recipes.first { $0.name == "Berinjela empanada" }
+        XCTAssertEqual(ComponentArtwork.recipeImageName(for: try XCTUnwrap(eggplant)), "component_dish_legumes")
+        let wings = try XCTUnwrap(repository.recipe(id: "coxinha-asa"))
+        XCTAssertEqual(ComponentArtwork.recipeImageName(for: wings), "component_dish_asas")
+    }
 }

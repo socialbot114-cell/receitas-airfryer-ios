@@ -64,13 +64,17 @@ struct RecipeRepository {
         payload.recipes.first { $0.id == id }
     }
 
+    /// Every kitchen has these, so they never count as missing.
+    private static let assumedPantryKeys: Set<String> = ["sal", "agua"]
+
     /// Recipes using at least one owned ingredient, fewest missing ingredients first.
     func pantryMatches(_ pantry: Set<String>) -> [PantryMatch] {
         guard !pantry.isEmpty else { return [] }
         let matches: [PantryMatch] = payload.recipes.compactMap { recipe in
-            let owned = recipe.pantryKeys.filter { pantry.contains($0) }.count
+            let required = recipe.pantryKeys.filter { !Self.assumedPantryKeys.contains($0) }
+            let owned = required.filter { pantry.contains($0) }.count
             guard owned > 0 else { return nil }
-            return PantryMatch(recipe: recipe, ownedCount: owned, missingKeys: recipe.pantryKeys.filter { !pantry.contains($0) })
+            return PantryMatch(recipe: recipe, ownedCount: owned, missingKeys: required.filter { !pantry.contains($0) })
         }
         return matches.sorted { lhs, rhs in
             if lhs.missingKeys.count != rhs.missingKeys.count { return lhs.missingKeys.count < rhs.missingKeys.count }

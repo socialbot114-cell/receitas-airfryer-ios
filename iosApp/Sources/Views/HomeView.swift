@@ -138,7 +138,7 @@ struct HomeView: View {
                             router.discover(DiscoverFilter(category: category))
                         } label: {
                             VStack(spacing: 8) {
-                                RecipeBundleImage(name: ComponentArtwork.categoryArtwork[category] ?? "")
+                                RecipeBundleImage(name: ComponentArtwork.categoryTileArtwork[category] ?? "")
                                     .padding(8)
                                     .frame(width: 76, height: 76)
                                     .background(ReceitasTheme.tint, in: Circle())
