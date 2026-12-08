@@ -52,6 +52,7 @@ RELEASE_NOTES = {
         "reviewed, and screens now adapt to large text sizes."
     ),
 }
+RELEASE_AFTER_APPROVAL = "AFTER_APPROVAL"
 
 
 def make_token() -> str:
@@ -346,6 +347,38 @@ def write_summary(lines: list[str]) -> None:
             summary.write(message + "\n")
 
 
+def configure_automatic_release(token: str, app_version: dict) -> str:
+    state = app_version.get("attributes", {}).get("appStoreState", "UNKNOWN")
+    if state != "PREPARE_FOR_SUBMISSION":
+        raise RuntimeError(
+            f"Cannot set automatic release while version {app_version['attributes'].get('versionString')} "
+            f"is {state}; no new review submission was created."
+        )
+    current = app_version.get("attributes", {}).get("releaseType")
+    if current == RELEASE_AFTER_APPROVAL:
+        return current
+    updated = api_request(
+        token,
+        f"/appStoreVersions/{app_version['id']}",
+        method="PATCH",
+        body={
+            "data": {
+                "type": "appStoreVersions",
+                "id": app_version["id"],
+                "attributes": {"releaseType": RELEASE_AFTER_APPROVAL},
+            }
+        },
+    )
+    configured = updated.get("data", {}).get("attributes", {}).get("releaseType")
+    if configured != RELEASE_AFTER_APPROVAL:
+        raise RuntimeError(
+            f"App Store Connect did not confirm automatic release (reported {configured or 'unknown'}); "
+            "no new review submission was created."
+        )
+    write_summary(["Configured this version to release automatically after App Review approval."])
+    return configured
+
+
 def submit_review(token: str, app_version: dict, build: dict, submissions: list[tuple[dict, list[dict]]]) -> str:
     target_version_id = app_version["id"]
     target_submission: tuple[dict, list[dict]] | None = None
@@ -375,6 +408,8 @@ def submit_review(token: str, app_version: dict, build: dict, submissions: list[
             f"Version already belongs to submission {target_submission[0]['id']} "
             f"with state {target_submission[0].get('attributes', {}).get('state')}."
         )
+
+    release_type = configure_automatic_release(token, app_version)
 
     attached_build_id = (
         app_version.get("relationships", {}).get("build", {}).get("data", {}) or {}
@@ -459,7 +494,11 @@ def submit_review(token: str, app_version: dict, build: dict, submissions: list[
             f"Apple accepted the submission request but reported state {new_state!r}. "
             f"Check submission {submission_id} in App Store Connect."
         )
-    return f"Submitted App Store version {app_version['attributes']['versionString']} (build {build['attributes']['version']}) to App Review. Submission state: {new_state}."
+    return (
+        f"Submitted App Store version {app_version['attributes']['versionString']} "
+        f"(build {build['attributes']['version']}) to App Review. Submission state: {new_state}. "
+        f"Release option: {release_type}."
+    )
 
 
 def main() -> None:
@@ -519,6 +558,7 @@ def main() -> None:
     lines = [
         f"App: {app.get('attributes', {}).get('name', 'Receitas Airfryer')} ({BUNDLE_ID})",
         f"App Store version: {version_string} — state {version_state}",
+        f"Release option: {version.get('attributes', {}).get('releaseType', 'unknown')}",
         f"Build: {build_number} — processing {build['attributes'].get('processingState')} — id {build['id']}",
         f"Attached to version: {'yes' if attached_build == build['id'] else 'no'}",
         f"Active iOS review submissions: {active_summary}",
