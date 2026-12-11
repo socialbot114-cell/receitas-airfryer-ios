@@ -226,7 +226,8 @@ struct RecipeMeta: View {
         .labelStyle(CompactLabelStyle())
         .font(.footnote.weight(.medium))
         .foregroundStyle(ReceitasTheme.inkSecondary)
-        .lineLimit(1)
+        // Wrap instead of truncating: a cut-off "190°C" hides the one number a cook needs.
+        .fixedSize(horizontal: false, vertical: true)
     }
 }
 
@@ -257,9 +258,8 @@ struct RecipeCard: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ink)
                     .multilineTextAlignment(.leading)
-                    // Two-column cards reserve both lines to stay aligned; large text
-                    // uses one column, where that would only leave a gap.
-                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? 4 : 2, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
+                    // Show the full name, wrapping as needed, instead of truncating it.
+                    .fixedSize(horizontal: false, vertical: true)
                 RecipeMeta(recipe: recipe)
             }
             .padding(10)

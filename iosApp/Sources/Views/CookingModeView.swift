@@ -90,7 +90,8 @@ struct CookingModeView: View {
                 Text(recipe.name)
                     .font(.headline)
                     .foregroundStyle(ReceitasTheme.ink)
-                    .lineLimit(1)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
                     .frame(maxWidth: .infinity)
                 Button { confirmEnd = true } label: {
                     Image(systemName: "stop.fill")

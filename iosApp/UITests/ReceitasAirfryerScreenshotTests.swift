@@ -213,19 +213,20 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         continueAfterFailure = true
         let app = launch(skippingOnboarding: true, largeText: largeText)
         XCTAssertTrue(app.staticTexts["O que vamos preparar?"].waitForExistence(timeout: 10))
-        audit(app, "Início")
+        let shot = largeText ? "7" : "6"
+        audit(app, "Início", shot: "\(shot)0-auditoria-inicio")
 
         openTab("Descobrir", in: app)
         XCTAssertTrue(app.textFields["Buscar receita ou ingrediente"].waitForExistence(timeout: 5))
-        audit(app, "Descobrir")
+        audit(app, "Descobrir", shot: "\(shot)1-auditoria-descobrir")
 
         openTab("Despensa", in: app)
         XCTAssertTrue(app.buttons["Escolher ingredientes"].waitForExistence(timeout: 5))
-        audit(app, "Despensa")
+        audit(app, "Despensa", shot: "\(shot)2-auditoria-despensa")
 
         openTab("Guia", in: app)
         XCTAssertTrue(app.navigationBars["Quanto tempo?"].waitForExistence(timeout: 5))
-        audit(app, "Guia")
+        audit(app, "Guia", shot: "\(shot)3-auditoria-guia")
 
         openTab("Descobrir", in: app)
         let searchField = app.textFields["Buscar receita ou ingrediente"]
@@ -236,15 +237,16 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         XCTAssertTrue(recipe.waitForExistence(timeout: 5))
         recipe.tap()
         XCTAssertTrue(app.buttons["Começar a cozinhar"].waitForExistence(timeout: 5))
-        audit(app, "Receita")
+        audit(app, "Receita", shot: "\(shot)4-auditoria-receita")
 
         app.buttons["Começar a cozinhar"].tap()
         XCTAssertTrue(app.staticTexts["Passo 1 de 5"].waitForExistence(timeout: 5))
-        audit(app, "Modo cozinhar")
+        audit(app, "Modo cozinhar", shot: "\(shot)5-auditoria-cozinhar")
     }
 
     /// Reports every issue with its element, so the CI log shows what to fix.
-    private func audit(_ app: XCUIApplication, _ screen: String) {
+    private func audit(_ app: XCUIApplication, _ screen: String, shot: String) {
+        capture(app, named: shot)
         XCTContext.runActivity(named: "Auditoria de acessibilidade: \(screen)") { _ in
             do {
                 try app.performAccessibilityAudit { issue in
