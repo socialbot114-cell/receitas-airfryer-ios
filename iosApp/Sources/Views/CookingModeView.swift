@@ -112,6 +112,9 @@ struct CookingModeView: View {
                             .frame(height: 5)
                     }
                 }
+                // A 5pt bar is too small to tap or hit-test; the frame gives it a 44pt target.
+                .frame(height: 44)
+                .contentShape(Rectangle())
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("Progresso da receita")
                 .accessibilityValue("Passo \(step + 1) de \(recipe.steps.count)")

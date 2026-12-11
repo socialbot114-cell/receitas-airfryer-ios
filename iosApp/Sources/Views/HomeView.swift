@@ -243,7 +243,6 @@ private struct FeaturedRecipeCard: View {
                 .font(.subheadline)
                 .foregroundStyle(ReceitasTheme.inkSecondary)
                 .multilineTextAlignment(.leading)
-                .lineLimit(3)
             RecipeMeta(recipe: recipe)
         }
         .frame(maxWidth: .infinity, alignment: .leading)

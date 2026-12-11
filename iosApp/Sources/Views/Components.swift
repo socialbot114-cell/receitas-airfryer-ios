@@ -117,6 +117,8 @@ struct SectionHeader: View {
                 Button(actionTitle, action: action)
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ember)
+                    .frame(minHeight: 44)
+                    .contentShape(Rectangle())
             }
         }
     }
