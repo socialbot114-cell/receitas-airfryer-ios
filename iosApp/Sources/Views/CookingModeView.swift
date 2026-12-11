@@ -325,6 +325,11 @@ struct CookingModeView: View {
         timer = CookingTimer(duration: recipe.steps[newStep].minutes * 60)
         saveSession()
         syncNotification()
+        // The button keeps VoiceOver focus, so the new step must be spoken explicitly.
+        UIAccessibility.post(
+            notification: .announcement,
+            argument: "Passo \(newStep + 1) de \(recipe.steps.count). \(recipe.steps[newStep].instruction)"
+        )
     }
 
     private func advance() {
@@ -336,6 +341,7 @@ struct CookingModeView: View {
             askForReview = store.registerCompletion(appVersion: version)
             isFinished = true
             UINotificationFeedbackGenerator().notificationOccurred(.success)
+            UIAccessibility.post(notification: .announcement, argument: "Receita concluída. Bom apetite!")
             return
         }
         move(to: step + 1)

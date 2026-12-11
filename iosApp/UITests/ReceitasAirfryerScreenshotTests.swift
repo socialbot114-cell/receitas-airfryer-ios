@@ -198,6 +198,61 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         XCTAssertTrue(app.buttons["Começar a cozinhar"].waitForExistence(timeout: 5))
     }
 
+    /// Xcode's accessibility audit on the main screens: missing labels, small or
+    /// overlapping hit targets, clipped text, contrast and Dynamic Type.
+    func testAccessibilityAuditOnMainScreens() {
+        runAccessibilityAudit(largeText: false)
+    }
+
+    func testAccessibilityAuditWithLargeText() {
+        runAccessibilityAudit(largeText: true)
+    }
+
+    private func runAccessibilityAudit(largeText: Bool) {
+        // Keep going after a failing screen so one run lists every problem.
+        continueAfterFailure = true
+        let app = launch(skippingOnboarding: true, largeText: largeText)
+        XCTAssertTrue(app.staticTexts["O que vamos preparar?"].waitForExistence(timeout: 10))
+        audit(app, "Início")
+
+        openTab("Descobrir", in: app)
+        XCTAssertTrue(app.textFields["Buscar receita ou ingrediente"].waitForExistence(timeout: 5))
+        audit(app, "Descobrir")
+
+        openTab("Despensa", in: app)
+        XCTAssertTrue(app.buttons["Escolher ingredientes"].waitForExistence(timeout: 5))
+        audit(app, "Despensa")
+
+        openTab("Guia", in: app)
+        XCTAssertTrue(app.navigationBars["Quanto tempo?"].waitForExistence(timeout: 5))
+        audit(app, "Guia")
+
+        openTab("Descobrir", in: app)
+        let searchField = app.textFields["Buscar receita ou ingrediente"]
+        XCTAssertTrue(searchField.waitForExistence(timeout: 5))
+        searchField.tap()
+        searchField.typeText("batata crocante\n")
+        let recipe = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] %@", "Batata crocante,")).firstMatch
+        XCTAssertTrue(recipe.waitForExistence(timeout: 5))
+        recipe.tap()
+        XCTAssertTrue(app.buttons["Começar a cozinhar"].waitForExistence(timeout: 5))
+        audit(app, "Receita")
+
+        app.buttons["Começar a cozinhar"].tap()
+        XCTAssertTrue(app.staticTexts["Passo 1 de 5"].waitForExistence(timeout: 5))
+        audit(app, "Modo cozinhar")
+    }
+
+    private func audit(_ app: XCUIApplication, _ screen: String) {
+        XCTContext.runActivity(named: "Auditoria de acessibilidade: \(screen)") { _ in
+            do {
+                try app.performAccessibilityAudit()
+            } catch {
+                XCTFail("\(screen): \(error.localizedDescription)")
+            }
+        }
+    }
+
     private func openTab(_ name: String, in app: XCUIApplication) {
         let tabBarButton = app.tabBars.buttons[name]
         if tabBarButton.waitForExistence(timeout: 3) {

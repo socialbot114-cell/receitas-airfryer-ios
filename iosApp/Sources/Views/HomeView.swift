@@ -123,7 +123,7 @@ struct HomeView: View {
             router.discover()
         } label: {
             HStack(spacing: 10) {
-                Image(systemName: "magnifyingglass").foregroundStyle(ReceitasTheme.ember)
+                Image(systemName: "magnifyingglass").foregroundStyle(ReceitasTheme.ember).accessibilityHidden(true)
                 Text("Busque receita ou ingrediente").foregroundStyle(ReceitasTheme.inkSecondary)
                 Spacer(minLength: 0)
             }
@@ -188,12 +188,13 @@ struct HomeView: View {
                     .foregroundStyle(ReceitasTheme.ember)
                     .frame(width: 50, height: 50)
                     .background(ReceitasTheme.tint, in: RoundedRectangle(cornerRadius: 15, style: .continuous))
+                    .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 3) {
                     Text(title).font(.headline).foregroundStyle(ReceitasTheme.ink)
                     Text(detail).font(.subheadline).foregroundStyle(ReceitasTheme.inkSecondary)
                 }
                 Spacer(minLength: 0)
-                Image(systemName: "chevron.right").foregroundStyle(ReceitasTheme.inkSecondary)
+                Image(systemName: "chevron.right").foregroundStyle(ReceitasTheme.inkSecondary).accessibilityHidden(true)
             }
             .padding(14)
             .cardSurface(radius: 20)

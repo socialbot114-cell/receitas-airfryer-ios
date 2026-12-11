@@ -183,6 +183,7 @@ struct RecipeDetailView: View {
                         Image(systemName: isGathered ? "checkmark.circle.fill" : "circle")
                             .font(.title3)
                             .foregroundStyle(isGathered ? ReceitasTheme.herb : ReceitasTheme.hairline)
+                            .accessibilityHidden(true)
                         Text(ingredient)
                             .strikethrough(isGathered)
                             .foregroundStyle(isGathered ? ReceitasTheme.inkSecondary : ReceitasTheme.ink)
@@ -199,6 +200,7 @@ struct RecipeDetailView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(isGathered ? .isSelected : [])
+                .accessibilityHint(isGathered ? "Toque para desmarcar" : "Toque para marcar como separado")
             }
         }
         .padding(18)

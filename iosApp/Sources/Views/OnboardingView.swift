@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Four short steps shown once: welcome, tastes, pantry and timer alerts. Every
 /// choice is optional and stays on the device.
@@ -101,7 +102,9 @@ struct OnboardingView: View {
     }
 
     private func go(to newPage: Int) {
-        withAnimation(.easeInOut(duration: 0.25)) { page = min(max(0, newPage), pageCount - 1) }
+        let target = min(max(0, newPage), pageCount - 1)
+        withAnimation(.easeInOut(duration: 0.25)) { page = target }
+        UIAccessibility.post(notification: .announcement, argument: "Etapa \(target + 1) de \(pageCount)")
     }
 
     // MARK: Pages
@@ -188,6 +191,7 @@ struct OnboardingView: View {
                     Image(systemName: "checkmark.circle.fill")
                         .foregroundStyle(ReceitasTheme.ember)
                         .padding(8)
+                        .accessibilityHidden(true)
                 }
             }
         }

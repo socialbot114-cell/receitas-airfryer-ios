@@ -79,11 +79,14 @@ struct DiscoverView: View {
 
     private var searchField: some View {
         HStack(spacing: 10) {
-            Image(systemName: "magnifyingglass").foregroundStyle(ReceitasTheme.ember)
+            Image(systemName: "magnifyingglass")
+                .foregroundStyle(ReceitasTheme.ember)
+                .accessibilityHidden(true)
             TextField("Buscar receita ou ingrediente", text: $router.filter.query)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .submitLabel(.search)
+                .accessibilityLabel("Buscar receita ou ingrediente")
             if !router.filter.query.isEmpty {
                 Button { router.filter.query = "" } label: {
                     Image(systemName: "xmark.circle.fill").foregroundStyle(ReceitasTheme.inkSecondary)

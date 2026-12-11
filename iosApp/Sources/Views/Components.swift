@@ -140,6 +140,8 @@ struct RecipeBundleImage: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
         }
+        // Every use is decorative: the text beside it already names the recipe or category.
+        .accessibilityHidden(true)
     }
 
     static func load(name: String, bundle: Bundle = .main) -> UIImage? {
