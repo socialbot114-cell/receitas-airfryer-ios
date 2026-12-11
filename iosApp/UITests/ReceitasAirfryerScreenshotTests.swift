@@ -243,12 +243,17 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
         audit(app, "Modo cozinhar")
     }
 
+    /// Reports every issue with its element, so the CI log shows what to fix.
     private func audit(_ app: XCUIApplication, _ screen: String) {
         XCTContext.runActivity(named: "Auditoria de acessibilidade: \(screen)") { _ in
             do {
-                try app.performAccessibilityAudit()
+                try app.performAccessibilityAudit { issue in
+                    let element = issue.element.map { "\($0.elementType) rótulo=\"\($0.label)\" frame=\($0.frame)" } ?? "sem elemento"
+                    XCTFail("AUDITORIA [\(screen)] \(issue.compactDescription) · \(element)")
+                    return true
+                }
             } catch {
-                XCTFail("\(screen): \(error.localizedDescription)")
+                XCTFail("AUDITORIA [\(screen)] \(error.localizedDescription)")
             }
         }
     }
