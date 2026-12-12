@@ -82,11 +82,20 @@ struct DiscoverView: View {
             Image(systemName: "magnifyingglass")
                 .foregroundStyle(ReceitasTheme.ember)
                 .accessibilityHidden(true)
-            TextField("Buscar receita ou ingrediente", text: $router.filter.query)
+            TextField("", text: $router.filter.query)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .submitLabel(.search)
                 .accessibilityLabel("Buscar receita ou ingrediente")
+                // The system placeholder is too faint on white, so draw it in the theme color.
+                .overlay(alignment: .leading) {
+                    if router.filter.query.isEmpty {
+                        Text("Buscar receita ou ingrediente")
+                            .foregroundStyle(ReceitasTheme.inkSecondary)
+                            .allowsHitTesting(false)
+                            .accessibilityHidden(true)
+                    }
+                }
             if !router.filter.query.isEmpty {
                 Button { router.filter.query = "" } label: {
                     Image(systemName: "xmark.circle.fill").foregroundStyle(ReceitasTheme.inkSecondary)

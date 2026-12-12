@@ -258,8 +258,10 @@ struct RecipeCard: View {
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(ReceitasTheme.ink)
                     .multilineTextAlignment(.leading)
-                    // Show the full name, wrapping as needed, instead of truncating it.
-                    .fixedSize(horizontal: false, vertical: true)
+                    // Standard text reserves two lines so cards in a row stay the same height.
+                    // Large text shows the full name instead of truncating it.
+                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
+                    .fixedSize(horizontal: false, vertical: dynamicTypeSize.isAccessibilitySize)
                 RecipeMeta(recipe: recipe)
             }
             .padding(10)
