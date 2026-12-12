@@ -250,6 +250,8 @@ struct RecipeCard: View {
         self.imageHeight = imageHeight
     }
 
+    private var titleLineLimit: Int? { dynamicTypeSize.isAccessibilitySize ? nil : 2 }
+
     var body: some View {
         NavigationLink(value: recipe) {
             VStack(alignment: .leading, spacing: 8) {
@@ -260,7 +262,7 @@ struct RecipeCard: View {
                     .multilineTextAlignment(.leading)
                     // Standard text reserves two lines so cards in a row stay the same height.
                     // Large text shows the full name instead of truncating it.
-                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
+                    .lineLimit(titleLineLimit, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
                     .fixedSize(horizontal: false, vertical: dynamicTypeSize.isAccessibilitySize)
                 RecipeMeta(recipe: recipe)
             }
