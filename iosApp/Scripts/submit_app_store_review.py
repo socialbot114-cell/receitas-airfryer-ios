@@ -35,21 +35,19 @@ VERSION_LOCALIZATION_FIELDS = (
 )
 RELEASE_NOTES = {
     "pt-BR": (
-        "Receitas Airfryer 2.0: visual totalmente novo e mais elegante, com modo escuro.\n\n"
-        "• Nova introdução para deixar o app do seu jeito.\n"
-        "• Despensa: marque o que tem em casa e veja o que dá para fazer.\n"
-        "• Novo modo cozinhar em tela cheia, com timer circular, botão +1 minuto e tela sempre acesa.\n"
-        "• Continue de onde parou direto pela tela inicial.\n"
-        "• Busca melhor, novos filtros, lista de ingredientes marcável e compartilhamento de receitas.\n"
-        "• Receitas revisadas: tempos e instruções de preparo corrigidos.\n"
-        "• Telas adaptadas para quem usa letra grande."
+        "Receitas Airfryer 2.1: mais fácil de ler e de usar.\n\n"
+        "• Textos não são mais cortados quando você aumenta a letra do aparelho.\n"
+        "• O modo cozinhar anuncia cada passo para o VoiceOver.\n"
+        "• Lista de ingredientes com dicas de toque mais claras.\n"
+        "• Botões pequenos ficaram mais fáceis de tocar.\n"
+        "• Cores de texto mais fortes para ler com mais conforto."
     ),
     "en-US": (
-        "Receitas Airfryer 2.0: a completely refreshed, more elegant design with dark mode. "
-        "New onboarding, a pantry that suggests recipes from what you have, a full-screen cooking "
-        "mode with a circular timer and +1 minute, resume where you left off, better search and "
-        "filters, an ingredient checklist and recipe sharing. Recipe times and instructions were "
-        "reviewed, and screens now adapt to large text sizes."
+        "Receitas Airfryer 2.1: easier to read and to use. "
+        "Text is no longer cut off when you use a larger text size. "
+        "Cooking mode announces each step for VoiceOver. "
+        "Clearer hints in the ingredient checklist, larger tap areas on small buttons, "
+        "and stronger text colors for more comfortable reading."
     ),
 }
 RELEASE_AFTER_APPROVAL = "AFTER_APPROVAL"

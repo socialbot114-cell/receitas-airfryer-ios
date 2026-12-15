@@ -113,7 +113,7 @@ jobs:
             PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
             DEVELOPMENT_TEAM="$TEAM_ID" \
             CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
-            MARKETING_VERSION=2.0.0
+            MARKETING_VERSION="${{ inputs.app_version }}"
 
       - name: Export IPA
         run: |
