@@ -80,7 +80,8 @@ release = (ROOT.parent / ".github/workflows/ios-release.yml").read_text(encoding
 assert "xcodebuild test" in ci
 assert 'CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER"' in release
 marketing_version = re.search(r"MARKETING_VERSION: ([0-9.]+)", project).group(1)
-assert f"MARKETING_VERSION={marketing_version}" in release
+assert 'MARKETING_VERSION="${{ inputs.app_version }}"' in release
+assert f'description: App Store version to inspect or submit\n        required: true\n        type: string\n        default: "{marketing_version}"' in release
 assert re.search(r"CURRENT_PROJECT_VERSION: (\d+)", project)
 assert "workflow_dispatch:" in ci and "run_xcode_cloud" in ci
 xcode_cloud = (ROOT / "Scripts/trigger_xcode_cloud_build.py").read_text(encoding="utf-8")
