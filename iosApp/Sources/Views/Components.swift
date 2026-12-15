@@ -105,9 +105,13 @@ struct SectionHeader: View {
                 Text(title)
                     .font(ReceitasTheme.serif(.title2))
                     .foregroundStyle(ReceitasTheme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
                     .accessibilityAddTraits(.isHeader)
                 if let subtitle {
-                    Text(subtitle).font(.subheadline).foregroundStyle(ReceitasTheme.inkSecondary)
+                    Text(subtitle)
+                        .font(.subheadline)
+                        .foregroundStyle(ReceitasTheme.inkSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
             }
             if !dynamicTypeSize.isAccessibilitySize {
@@ -260,6 +264,8 @@ struct RecipeCard: View {
                     // Standard text reserves two lines so cards in a row stay the same height.
                     // Large text may use up to four lines.
                     .lineLimit(dynamicTypeSize.isAccessibilitySize ? 4 : 2, reservesSpace: !dynamicTypeSize.isAccessibilitySize)
+                    // Take the height the lines need, so large text is never cut off.
+                    .fixedSize(horizontal: false, vertical: true)
                 RecipeMeta(recipe: recipe)
             }
             .padding(10)

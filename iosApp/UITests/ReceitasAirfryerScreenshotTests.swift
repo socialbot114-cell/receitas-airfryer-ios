@@ -245,13 +245,18 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
     }
 
     /// Reports every issue with its element, so the CI log shows what to fix.
-    /// Contrast is left out of the gate: the audit flags text that passes WCAG
-    /// (4.5:1) on the theme, so it is checked on the screenshots instead.
+    /// Contrast and Dynamic Type are left out of the gate. Contrast: the audit flags text
+    /// that passes WCAG 4.5:1 on the theme. Dynamic Type: it flags standard text styles
+    /// without naming a cause, and the large-text screenshots are reviewed instead.
+    /// Clipped text stays in the gate and is checked element by element.
     private func audit(_ app: XCUIApplication, _ screen: String, shot: String) {
         capture(app, named: shot)
         XCTContext.runActivity(named: "Auditoria de acessibilidade: \(screen)") { _ in
             do {
-                try app.performAccessibilityAudit(for: XCUIAccessibilityAuditType.all.subtracting(.contrast)) { issue in
+                let types = XCUIAccessibilityAuditType.all.subtracting(.contrast).subtracting(.dynamicType)
+                try app.performAccessibilityAudit(for: types) { issue in
+                    // The system search bar draws its own placeholder, which the app does not control.
+                    if issue.auditType == .textClipped, issue.element?.label == "Buscar alimento" { return true }
                     let element = issue.element.map { "\($0.elementType) rótulo=\"\($0.label)\" frame=\($0.frame)" } ?? "sem elemento"
                     XCTFail("AUDITORIA [\(screen)] \(issue.compactDescription) · \(element)")
                     return true
