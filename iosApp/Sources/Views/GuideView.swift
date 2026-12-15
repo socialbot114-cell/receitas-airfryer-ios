@@ -64,9 +64,11 @@ private struct GuideCard: View {
                 Text(item.name)
                     .font(ReceitasTheme.serif(.title3))
                     .foregroundStyle(ReceitasTheme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
                 Text(item.cut)
                     .font(.subheadline)
                     .foregroundStyle(ReceitasTheme.inkSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             let layout = dynamicTypeSize.isAccessibilitySize
                 ? AnyLayout(VStackLayout(spacing: 10))
@@ -91,8 +93,7 @@ private struct GuideCard: View {
             Text(text)
                 .font(.system(.title2, design: .rounded, weight: .bold))
                 .foregroundStyle(color)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
+                .fixedSize(horizontal: false, vertical: true)
             Text(caption)
                 .font(.caption)
                 .foregroundStyle(ReceitasTheme.inkSecondary)

@@ -153,8 +153,7 @@ struct RecipeDetailView: View {
                 .font(.caption)
                 .foregroundStyle(ReceitasTheme.inkSecondary)
         }
-        .lineLimit(1)
-        .minimumScaleFactor(0.7)
+        .fixedSize(horizontal: false, vertical: true)
         .frame(maxWidth: .infinity)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(label)
