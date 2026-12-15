@@ -252,17 +252,24 @@ final class ReceitasAirfryerScreenshotTests: XCTestCase {
     private func audit(_ app: XCUIApplication, _ screen: String, shot: String) {
         capture(app, named: shot)
         XCTContext.runActivity(named: "Auditoria de acessibilidade: \(screen)") { _ in
-            do {
-                let types = XCUIAccessibilityAuditType.all.subtracting(.contrast).subtracting(.dynamicType)
-                try app.performAccessibilityAudit(for: types) { issue in
-                    // The system search bar draws its own placeholder, which the app does not control.
-                    if issue.auditType == .textClipped, issue.element?.label == "Buscar alimento" { return true }
-                    let element = issue.element.map { "\($0.elementType) rótulo=\"\($0.label)\" frame=\($0.frame)" } ?? "sem elemento"
-                    XCTFail("AUDITORIA [\(screen)] \(issue.compactDescription) · \(element)")
-                    return true
+            let types = XCUIAccessibilityAuditType.all.subtracting(.contrast).subtracting(.dynamicType)
+            // XCUI sometimes gives up on a large screen ("failed to complete in time") without
+            // reporting any element. Retry those, and only report a failure if every attempt gives up.
+            for attempt in 1...3 {
+                do {
+                    try app.performAccessibilityAudit(for: types) { issue in
+                        // The system search bar draws its own placeholder, which the app does not control.
+                        if issue.auditType == .textClipped, issue.element?.label == "Buscar alimento" { return true }
+                        let element = issue.element.map { "\($0.elementType) rótulo=\"\($0.label)\" frame=\($0.frame)" } ?? "sem elemento"
+                        XCTFail("AUDITORIA [\(screen)] \(issue.compactDescription) · \(element)")
+                        return true
+                    }
+                    return
+                } catch {
+                    if attempt == 3 {
+                        XCTFail("AUDITORIA [\(screen)] \(error.localizedDescription) (tentativas: 3)")
+                    }
                 }
-            } catch {
-                XCTFail("AUDITORIA [\(screen)] \(error.localizedDescription)")
             }
         }
     }
